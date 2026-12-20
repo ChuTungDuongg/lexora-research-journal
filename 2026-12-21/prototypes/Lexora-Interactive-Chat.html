@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexora · Hiểu CI/CD qua kiểm thử</title>
+<style>
+*{box-sizing:border-box}
+body{--ink:#1e2538;--muted:#586479;--bg:#fafbfe;--panel:#fff;--line:#dee3ec;--brand:#454bc0;--soft:#eef0ff;--ok:#137552;--mint:#e1f6ee;--bad:#af3737;--rose:#ffebec;--grid:#dfe4f044;background:var(--bg);color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif;margin:0}
+body.dark{--ink:#f3f4fb;--muted:#b0bbd1;--bg:#11141c;--panel:#191e2b;--line:#343d51;--brand:#b5bcff;--soft:#2c3253;--ok:#8ce8c4;--mint:#163e36;--bad:#ffa4ac;--rose:#43262d;--grid:#82869f19}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 13px;transition:background .14s}
+button:hover{border-color:var(--brand);color:var(--brand)}
+:focus-visible{outline:3px solid #8792ff;outline-offset:2px}
+header,.row,nav,.foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{height:62px;background:var(--panel);border-bottom:1px solid var(--line);padding:0 4vw}
+header strong{font-size:21px;letter-spacing:-.7px}
+header span{padding-left:16px;border-left:1px solid var(--line)}
+header button{margin-left:auto;border-radius:25px}
+header span,header button,.foot,small,.tag{font-size:13px;color:var(--muted)}
+main{width:min(1010px,94vw);margin:26px auto 50px}
+.prompt{background:var(--soft);max-width:fit-content;margin:0 0 18px auto;padding:12px 20px;border-radius:20px 20px 4px 20px}
+h1{font-size:clamp(21px,3vw,27px);letter-spacing:-.7px;line-height:1.3;margin:6px 0 8px}
+h2{font-size:18px;line-height:1.35;margin:8px 0}
+p{margin:0 0 14px}
+.brand{color:var(--brand);font-weight:650}
+.shell{background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 5px 20px #13254f06;overflow:hidden}
+nav{padding:12px 15px;border-bottom:1px solid var(--line);gap:4px}
+nav button{border-color:transparent;font-size:14px;font-weight:600;color:var(--muted)}
+button[aria-pressed=true]{background:var(--soft);color:var(--brand);border-color:var(--brand)}
+nav button[aria-pressed=true]{border-color:transparent}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 305px}
+aside{padding:22px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px;font-size:14px}
+aside p{color:var(--muted)}
+#hint{border-top:1px solid var(--line);padding-top:16px}
+#hint strong{display:block;margin:0 0 7px}
+#detail{flex:1}
+#stage{background:radial-gradient(var(--grid) 1px,transparent 1.1px) 0 0 / 14px 14px;display:flex;align-items:center;justify-content:center;min-height:392px;padding:20px 24px;text-align:center}
+#stage>div{width:100%}
+.foot{border-top:1px solid var(--line);padding:10px 19px;justify-content:space-between}
+.tag{font-weight:600;letter-spacing:.25px;color:var(--brand)}
+.arrow{height:25px;line-height:25px;color:var(--muted);font-size:19px}
+.group{margin:auto;max-width:480px;padding:11px;border-radius:14px;background:var(--soft)}
+.tiles,.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+.tiles button{font-size:14px;padding:6px}
+.tiles button[aria-pressed=true]{background:#484db9;color:white}
+.pair{margin:auto;max-width:480px;gap:14px}
+.pair button{font-weight:600;padding:10px 4px}
+.pair .active.ok{background:var(--mint);color:var(--ok);border-color:var(--ok)}
+.pair .active.bad{background:var(--rose);color:var(--bad);border-color:var(--bad)}
+.pair button:not(.active){color:var(--muted)}
+.switch{display:flex;gap:6px;margin:12px 0 0}
+.switch button{flex:1;padding:8px;font-size:14px}
+svg{max-width:100%;vertical-align:middle}
+.layer{cursor:pointer;outline:none}
+.layer text{fill:white;font-weight:600;text-anchor:middle;pointer-events:none}
+.layer[aria-pressed=true] path,.layer:hover path,.layer:focus-visible path{stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.layer:focus-visible path{stroke-dasharray:6}
+.answer{display:block;width:100%;text-align:left;margin:8px 0}
+.answer.good{background:var(--mint);color:var(--ok);border-color:var(--ok)}
+.answer.wrong{background:var(--rose);color:var(--bad);border-color:var(--bad)}
+#stage .quiz{text-align:left;max-width:505px}
+.big{font-size:32px;letter-spacing:-1px;line-height:1.5;color:var(--brand);font-weight:700}
+input{width:100%;accent-color:var(--brand);cursor:pointer}
+#quote{margin-top:15px;border-left:3px solid var(--brand);padding:10px 14px;background:var(--soft);border-radius:4px 12px 12px 4px}
+#quote button{float:right;padding:0 8px;margin-left:4px}
+textarea{font:inherit;resize:vertical;padding:9px 14px;width:100%;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+#ask{font-weight:600;color:var(--brand);padding:10px 8px}
+@media(max-width:750px){.grid{grid-template-columns:1fr}aside{border:0;border-top:1px solid var(--line);padding:16px}#stage{min-height:0;padding:16px 12px}.tiles button,nav button{font-size:13px;padding:6px}nav{padding:9px;display:grid;grid-template-columns:1fr 1fr}header{padding:0 12px}header span{padding-left:9px}.pair button{font-size:13px}main{margin-top:15px}.foot{gap:6px}#hint{padding-top:10px}.prompt{font-size:14px}.group{padding:8px}}
+</style>
+<header><svg width="29" height="29" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#4c52c4"/><path d="M8 8v15h10m-5-15v10h10V8" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Lexora</strong><span>Chat AI</span><button id="theme">Giao diện tối</button></header>
+<main>
+<div class="prompt">CI/CD hoạt động thế nào? Cho mình thử khi một bài kiểm thử bị lỗi.</div>
+<div class="row brand"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></svg>Lexora AI</div>
+<h1>Khi nào một thay đổi được phép triển khai?</h1>
+<p>Trong ví dụ này, cả bốn bước kiểm tra phải đạt trước khi nhóm có thể duyệt và gộp mã.</p>
+<section class="shell" aria-label="Bài học tương tác">
+<nav aria-label="Chọn góc nhìn"><button>Quy trình CI/CD</button><button>Tháp kiểm thử</button><button>Đồ thị thời gian</button><button>Tự kiểm tra</button></nav>
+<div class="grid"><div id="stage"></div><aside><div id="detail" aria-live="polite"></div><div id="hint"></div><button id="ask">＋ Hỏi về phần này</button></aside></div>
+<div class="foot"><span>Mô phỏng cục bộ · Dữ liệu minh họa</span><button id="reset">↺ Đặt lại bài học</button></div>
+</section>
+<div id="quote" hidden><button aria-label="Bỏ đoạn chọn" id="remove">×</button><strong id="qtitle"></strong><br><span id="qtext"></span><textarea rows="2" aria-label="Câu hỏi tiếp theo"></textarea><small>Bản nháp minh họa · Chưa kết nối AI</small></div>
+</main>
+<script>
+const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
+const tabs=all('nav button'),stage=$('#stage'),detail=$('#detail'),hint=$('#hint');
+let tab=0, selected=1, fail=-1, tier=1, parallel=2, choice=-1, subject='', explanation='';
+const lessons=[
+ ['Unit Test','Kiểm tra một đơn vị nhỏ như hàm tính token. Dùng dữ liệu giả để cô lập hành vi.','Hàm trừ 300 token từ 1.000 phải trả lại 700.'],
+ ['Integration Test','Kiểm tra các thành phần khi chúng làm việc cùng nhau. Lỗi có thể xuất hiện dù từng hàm đều chạy đúng.','Gửi lại cùng một yêu cầu dịch đến API. PostgreSQL chỉ được ghi một lần trừ token.'],
+ ['E2E','Mô phỏng hành trình người dùng qua giao diện, API, worker và kho dữ liệu.','Đăng nhập, tải PDF, xác nhận dịch và mở hai cột. Nhấp câu dịch để kiểm tra vị trí gốc.'],
+ ['Build Check','Thử tạo bản dựng từ mã nguồn và các phụ thuộc đã khai báo.','Phát hiện một thư viện chỉ có trên máy lập trình viên khiến bản dựng mới bị lỗi.']
+];
+function show(label,title,text,more){
+ subject=title;explanation=text;
+ detail.innerHTML='<div class="tag">'+label+'</div><h2>'+title+'</h2><p>'+text+'</p>';
+ hint.innerHTML=more;
+}
+function describe(){
+ const [name,text,example]=lessons[selected];
+ show('Bước kiểm tra', name, text,'<strong>Thử thay đổi kết quả</strong>'+example+'<div class="switch"><button id="pass" aria-pressed="'+(fail!==selected)+'">Đạt</button><button id="fail" aria-pressed="'+(fail===selected)+'">Gây lỗi</button></div>');
+ $('#pass').onclick=()=>{if(fail===selected)fail=-1;flow();$('#pass').focus()};
+ $('#fail').onclick=()=>{fail=selected;flow();$('#fail').focus()};
+}
+function flow(){
+ const ok=fail<0;
+ stage.innerHTML='<div><button id="pr">Mở Pull Request</button><div class="arrow">↓</div><div class="group"><strong>CI · Kiểm tra tự động</strong><div class="tiles">'+lessons.map(([n],i)=>'<button aria-pressed="'+(selected===i)+'">'+(fail===i?'✕ ':'✓ ')+n+'</button>').join('')+'</div></div><div class="arrow">↓</div><strong>CI Gate · '+(ok?'4/4 đạt':'3/4 đạt')+'</strong><div class="arrow">↙　 ↘</div><div class="pair"><button class="bad '+(!ok?'active':'')+'">✕ Chặn gộp mã</button><button class="ok '+(ok?'active':'')+'">✓ Cho phép duyệt</button></div><div class="arrow">↓</div><div style="color:var(--'+(ok?'ok':'bad')+');font-weight:600">'+(ok?'Sau khi duyệt và gộp → CD → Staging':'Dừng triển khai · Sửa '+lessons[fail][0]+' và chạy lại')+'</div></div>';
+ describe();
+ all('.tiles button').forEach((b,i)=>b.onclick=()=>{selected=i;flow();all('.tiles button')[i].focus()});
+ $('#pr').onclick=()=>show('Điểm bắt đầu','Pull Request','Đề nghị đưa thay đổi vào nhánh chính. Nhóm có thể xem diff và kết quả tự động trước khi duyệt.','Chọn một bài kiểm tra để thử tình huống lỗi.');
+ $('.pair .bad').onclick=()=>{fail=selected;flow();$('.pair .bad').focus()};
+ $('.pair .ok').onclick=()=>{fail=-1;flow();$('.pair .ok').focus()};
+}
+function pyramid(){
+ const paths=['M95 235H465L539 342H21Z','M184 113H376L456 224H104Z','M280 8L368 102H192Z'];
+ const names=['Unit Test','Integration Test','E2E'], colors=['#087765','#315da9','#995310'];
+ stage.innerHTML='<div><svg width="505" viewBox="0 0 560 362" aria-label="Tháp ba tầng kiểm thử">'+paths.map((d,i)=>'<g tabindex="0" class="layer" role="button" aria-label="'+names[i]+'" aria-pressed="'+(tier===i)+'"><path d="'+d+'" fill="'+colors[i]+'"/><text x="280" y="'+[296,177,83][i]+'" font-size="25">'+names[i]+'</text></g>').join('')+'</svg><br><small>Chọn một tầng để xem ví dụ trong Lexora.</small></div>';
+ all('.layer').forEach((g,i)=>{g.onclick=()=>{tier=i;pyramid();all('.layer')[i].focus()};g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();g.onclick()}}});
+ const [name,text,example]=lessons[tier];
+ show('Tầng '+(tier+1)+' / 3',name,text,'<strong>Ví dụ trong Lexora</strong>'+example+'<p style="margin-top:10px">Độ rộng minh họa phân bố thường gặp, không biểu diễn tỷ lệ bắt buộc.</p>');
+}
+const points=Array.from({length:8},(_,i)=>2+Math.ceil(24/(i+1)));
+function graph(){
+ stage.innerHTML='<div><strong>Thời gian CI theo số worker</strong><div id="chart"></div><label for="workers">Số worker chạy song song · <b id="num"></b></label><input type="range" min="1" max="8" step="1" id="workers" value="'+parallel+'"><small>Kéo thanh hoặc chọn một điểm trên đường biểu diễn.</small></div>';
+ $('#workers').oninput=e=>{parallel=+e.target.value;plot()};plot();
+}
+function plot(){
+ const x=i=>52+i*63,y=v=>242-v*7.6,coords=points.map((v,i)=>x(i)+','+y(v)).join(' ');
+ $('#num').textContent=parallel;$('#workers').value=parallel;
+ $('#chart').innerHTML='<svg width="540" viewBox="0 0 540 288" aria-label="Thời gian tính theo phút"><text x="9" y="20" fill="var(--muted)" font-size="16">Phút</text>'+[0,5,10,15,20,25].map(v=>'<path stroke="var(--line)" d="M47 '+y(v)+'H510"/><text fill="var(--muted)" x="36" text-anchor="end" y="'+(y(v)+5)+'" font-size="16">'+v+'</text>').join('')+'<polygon points="52,242 '+coords+' 493,242" fill="var(--soft)"/><polyline fill="none" stroke="var(--brand)" stroke-width="3" points="'+coords+'"/>'+points.map((v,i)=>'<g data-p="'+i+'" style="cursor:pointer"><circle cx="'+x(i)+'" cy="'+y(v)+'" r="20" fill="transparent"/><circle cx="'+x(i)+'" cy="'+y(v)+'" r="'+(i===parallel-1?9:5)+'" fill="'+(i===parallel-1?'var(--brand)':'var(--panel)')+'" stroke="var(--brand)" stroke-width="3"/><text x="'+x(i)+'" y="268" fill="var(--ink)" font-size="17" text-anchor="middle">'+(i+1)+'</text></g>').join('')+'</svg>';
+ all('[data-p]').forEach((g,i)=>g.onclick=()=>{parallel=i+1;plot()});
+ const v=points[parallel-1];
+ show('Mô hình minh họa',parallel+' worker chạy song song','<span class="big">'+v+' phút</span><br>'+(parallel===1?'Mốc so sánh với một worker.':'Tiết kiệm '+(26-v)+' phút so với một worker.'),'<strong>Cách tính</strong>2 phút khởi động + 24 bài kiểm tra độc lập, mỗi bài 1 phút. Mỗi worker chạy một bài mỗi lần.<br><br>2 + ⌈24 ÷ '+parallel+'⌉ = '+v+' phút. Chưa tính chi phí điều phối.');
+}
+function quiz(){
+ stage.innerHTML='<div class="quiz"><small>Câu hỏi thực hành</small><h2>Bạn cần kiểm tra API và PostgreSQL phối hợp ra sao khi gửi lại cùng một yêu cầu. Chọn bài kiểm tra sát nhất.</h2>'+lessons.slice(0,3).map(([n],i)=>'<button class="answer '+(choice===i?(i===1?'good':'wrong'):'')+'">'+String.fromCharCode(65+i)+'. '+n+(choice===i?(i===1?' ✓':' ✕'):'')+'</button>').join('')+'</div>';
+ const why=['Unit test có thể cô lập một hàm nhưng sẽ bỏ qua kết nối thật với cơ sở dữ liệu.','Integration test kiểm tra trực tiếp API và cơ sở dữ liệu. Hãy xác nhận chỉ có một bút toán cho hai lần gửi cùng mã.','E2E cũng có thể kiểm được, nhưng giao diện không cần thiết cho câu hỏi này.'];
+ show('Kiểm tra kiến thức',choice<0?'Bạn chọn cách nào?':choice===1?'Chính xác!':'Thử lại nhé',choice<0?'Xác định những thành phần cần chạy cùng nhau trước khi chọn.':why[choice],'<button id="review">Xem lại tháp kiểm thử</button>');
+ $('#review').onclick=()=>{tier=1;render(1)};
+ all('.answer').forEach((b,i)=>b.onclick=()=>{choice=i;quiz();all('.answer')[i].focus()});
+}
+function render(i){tab=i;tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===tab));[flow,pyramid,graph,quiz][i]()}
+tabs.forEach((b,i)=>b.onclick=()=>render(i));
+$('#theme').onclick=e=>{e.target.textContent=document.body.classList.toggle('dark')?'Giao diện sáng':'Giao diện tối'};
+$('#reset').onclick=()=>{selected=1;fail=-1;tier=1;parallel=2;choice=-1;$('#quote').hidden=true;render(0)};
+$('#ask').onclick=()=>{let quote=$('#quote');quote.hidden=false;$('#qtitle').textContent=tabs[tab].textContent+' · '+subject;$('#qtext').textContent=detail.querySelector('p').innerText;let box=$('textarea');box.value='Giải thích kỹ hơn về '+subject+' bằng một ví dụ khác.';quote.scrollIntoView({block:'nearest'});box.focus()};
+$('#remove').onclick=()=>{$('#quote').hidden=true;$('#ask').focus()};
+render(0)
+</script>
+</html>

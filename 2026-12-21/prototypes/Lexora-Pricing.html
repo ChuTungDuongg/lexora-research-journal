@@ -1,0 +1,59 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexora • Thử giá thuê bao</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f5f6;color:#15334c;font:15px/1.5 'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1130px;padding:25px;margin:auto}header,section{padding:24px 28px;border-radius:15px;margin-bottom:17px}section{border:1px solid #d5e2e4;background:white}header{background:#102e48;color:white}h1{font-size:32px;letter-spacing:-1px;margin:6px 0 18px}small,header aside{color:#78e5cb;font-weight:650;letter-spacing:1.7px}h2{font-size:19px;margin:0 0 14px}p{color:#4a6574;margin:12px 0 0}button{border-radius:7px;border:1px solid #aec6c9;background:white;color:#163850;padding:9px 13px;font:inherit;cursor:pointer;margin:3px}button:hover,button.on{background:#006c66;border-color:#006c66;color:white}header aside{float:right}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.grid b{display:block;font-size:25px;letter-spacing:-.5px}.grid span{color:#bdcfd9;font-size:14px}label{font-size:13px;font-weight:600}input,select{margin-top:4px;font:inherit;font-size:15px;color:#0f3752;background:#f6fafa;padding:9px;border:1px solid #c0d4d6;border-radius:6px;width:100%}input:invalid{border-color:#c0522c}input:focus{outline:2px solid #099583}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}td,th{padding:10px;border-bottom:1px solid #e1eaee}td:first-child,th:first-child{text-align:left}th{font-size:13px;background:#e8f3f3}#bar{display:flex;height:15px;border-radius:6px;overflow:hidden;margin-top:20px}.key{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;margin:8px 0}.key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.loss{color:#af3c23}.pos{color:#007269}summary{color:#007269;font-weight:650;cursor:pointer;margin:14px 0}a{color:teal}#notice{font-weight:bold;color:#912e14}#presets{margin:-2px 0 15px}#note{color:#e0edee;font-size:13px}.highlight{border-left:4px solid #009080;padding:7px 13px;background:#eff9f7;margin-top:14px}@media(max-width:780px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}header,section{padding:15px}main{padding:10px}.grid b{font-size:21px}h1{font-size:25px}header aside{display:none}button{font-size:13px}}@media print{#presets{display:none}body{background:white}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style><main>
+<header><aside>C10 + C11 &nbsp; / &nbsp; VND</aside><small>LEXORA &nbsp; / &nbsp; MÔ PHỎNG THEO THÁNG</small><h1>Thử giá thuê bao</h1>
+<div class="grid" id="result" aria-live="polite"></div><p id="note">Dự toán trước thuế. Phần hỗ trợ Free đã tính vào chi phí API. Các chi phí chưa nhập được coi là 0.</p></header>
+<div id="presets"><button data-case="0">Dùng một phần</button><button data-case="1">Dùng hết như C9</button><button data-case="2">Cận đầu ra</button><button data-case="3">Thêm 15 triệu tiền công</button><button data-case="5">250 Free vượt mức</button><button data-case="6">Ưu đãi Plus 29.000</button><button data-case="4">Đặt lại</button></div>
+<section><h2>01 &nbsp; Tài khoản và mức sử dụng</h2><div class="grid" id="inputs"></div><p id="overage" class="highlight"></p><div id="notice" role="alert"></div>
+<details><summary>Chỉnh tỷ giá, phí và ngân sách vận hành</summary><div class="grid" id="extras"></div></details>
+<p>Các nút kịch bản thay giá Plus, tỷ lệ sử dụng, tỷ lệ đầu ra, số người vượt mức và tiền công. Nhấn “Đặt lại” để khôi phục toàn bộ giả định của báo cáo.</p></section>
+<section><h2>02 &nbsp; Kết quả từng gói theo tháng</h2><div class="scroll"><table><thead><tr><th>Gói</th><th>Giá bán</th><th>API / người</th><th>Biến phí / người</th><th>Còn / người</th><th>Tỷ lệ</th><th>Tổng còn lại</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="bar"></div><div id="legend" class="key"></div><p id="break" class="highlight"></p>
+<p>Điểm hòa vốn tính theo từng nhóm 6 Plus, 3 Pro và 1 Ultra, giữ nguyên số tài khoản Free. Bảng kết quả dùng đúng số người đã nhập. Các khoản dưới 1 đồng được làm tròn khi hiển thị.</p>
+</section>
+<section><h2>03 &nbsp; Chi phí một tài liệu</h2><div id="docinputs" class="grid"></div><p id="doc" class="highlight"></p>
+<p>Phần này tính riêng chi phí văn bản theo số đo mỗi tệp. Số token đầu ra đã bao gồm suy luận nếu có. Không gửi dữ liệu ra ngoài.</p>
+<details open><summary>Giả định về mô hình</summary>
+<p>Free có 200.000 token và Plus có 800.000 token trên Lexora AI. Gói Pro có 2 triệu token, trong đó tối đa 100.000 token Lexora AI Pro. Gói Ultra có 10 triệu, trong đó tối đa 400.000 token Lexora AI Pro và 100.000 token Lexora AI Ultra. Phần còn lại dùng Lexora AI. So sánh giá đề xuất 39.000 và ưu đãi 29.000 bằng nút “Ưu đãi Plus 29.000”. Tỷ lệ sử dụng áp dụng đồng đều cho từng phần trừ khi chọn ưu tiên mô hình giá cao.</p>
+<p>Giá đầu vào và đầu ra lần lượt là 0,10 và 0,50 USD cho Lexora AI, 1 và 5 USD cho Lexora AI Pro, 2 và 10 USD cho Lexora AI Ultra, tính trên một triệu token. Mức Standard ngắn ngày 18/12/2026. Chưa tính riêng bộ nhớ đệm, phụ phí hay công cụ. Có thể nhập chênh lệch trong phần điều chỉnh chi phí API. <a href="https://developers.openai.com/api/docs/pricing">Đối chiếu bảng giá OpenAI</a>.</p></details></section>
+</main><script>
+const $=x=>document.getElementById(x), val=k=>Number($(k).value), fmt=x=>Math.round(x).toLocaleString('vi-VN'),money=x=>fmt(x)+' đ'
+function fields(id,defs){
+for(const [k,name,value,max=1e10,step=1] of defs){const label=document.createElement('label');label.textContent=name;const input=document.createElement('input');Object.assign(input,{type:'number',id:k,min:0,max,step,required:true,defaultValue:value});label.append(input);$(id).append(label)}
+}
+fields('inputs',[['nf','Tài khoản Free',1000],['nl','Thuê bao Plus',60],['np','Thuê bao Pro',30],['nm','Thuê bao Ultra',10],['fixed','Chi phí cố định (đ)',3000000],['uf','Free sử dụng (%)',100,100,'any'],['up','Gói trả phí sử dụng (%)',100,100,'any'],['pl','Giá Plus (đ)',39000],['pp','Giá Pro (đ)',99000],['pm','Giá Ultra (đ)',449000],['wage','Tiền công (đ)',0],['ads','Tiếp thị và chi khác (đ)',0],['out','Token đầu ra (%)',54.166667,100,'any'],['exusers','Số tài khoản Free vượt mức',0],['extok','Token vượt trung bình / người',40000]])
+$('inputs').insertAdjacentHTML('beforeend','<label>Cách dùng mô hình<select id="mode"><option value="proportional">Theo tỷ lệ từng phần</option><option value="first">Ưu tiên AI Ultra và AI Pro</option><option value="luna">Chỉ dùng Lexora AI</option></select></label>')
+fields('extras',[['fx','Đồng / USD',27000],['fee','Phí và hoàn tiền (%)',5,100,'any'],['vf','Vận hành / Free (đ)',1000],['vl','Vận hành / Plus (đ)',4000],['vp','Vận hành / Pro (đ)',10000],['vm','Vận hành / Ultra (đ)',35000],['extra','Dự phòng thêm cho API (%)',0,1000,'any']])
+fields('docinputs',[['inDoc','Token đầu vào',55000],['outDoc','Token đầu ra',65000]])
+function calc(){
+const ok=[...document.querySelectorAll('input')].every(x=>x.checkValidity())
+$('notice').textContent=ok?'':'Vui lòng nhập số hợp lệ vào các ô đánh dấu.'
+for(const id of ['result','rows','legend','bar','break','doc','overage'])$(id).innerHTML=''
+if(!ok)return
+if(val('exusers')>val('nf') || val('nf')*val('uf')/100+1e-8 < val('exusers')){$('notice').textContent='Số người vượt phải nhỏ hơn hoặc bằng số tài khoản Free đã dùng đủ hạn mức. Tăng tỷ lệ sử dụng Free hoặc giảm số người vượt.';return}
+const q=val('out')===54.166667?65/120:val('out')/100,fx=val('fx')*(1+val('extra')/100), unit=fx*(.1+.4*q), count=[val('nf'),val('nl'),val('np'),val('nm')], price=[0,val('pl'),val('pp'),val('pm')],variable=[val('vf'),val('vl'),val('vp'),val('vm')],fixed=val('fixed')+val('wage')+val('ads')
+let api=[.2,.8,2,10].map((cap,i)=>{
+let u=val(i?'up':'uf')/100, total=cap*u, t=[0,0,.1,.4][i],s=[0,0,0,.1][i],mode=$('mode').value
+if(mode==='luna')s=t=0
+if(mode==='first'){s=Math.min(s,total);t=Math.min(t,total-s)}else{t*=u;s*=u}
+return unit*(total+9*t+19*s)})
+let over=val('exusers')*val('extok')/1e6*unit
+if(count[0])api[0]+=over/count[0]
+$('overage').textContent='Đã cộng '+money(over)+' tiền API để hoàn tất các bản dịch Free vượt hạn mức. Tối đa 3 PDF mỗi tháng khi còn token. Số token vượt dùng cùng tỷ lệ đầu ra như các tác vụ khác.'
+let sum=a=>a.reduce((n,x,i)=>n+count[i]*x,0),rev=sum(price),fee=rev*val('fee')/100,contrib=price.map((p,i)=>p*(1-val('fee')/100)-variable[i]-api[i]),net=sum(contrib)-fixed
+$('result').innerHTML=['Doanh thu','Chi phí API','Tổng chi phí','Còn lại trước thuế'].map((s,i)=>'<div><span>'+s+'</span><b style="color:'+(i===3?(net<0?'#ffb39f':'#7de0ca'):'white')+'">'+money([rev,sum(api),rev-net,net][i])+'</b></div>').join('')
+$('rows').innerHTML=price.map((p,i)=>'<tr><td>'+['Free','Plus','Pro','Ultra'][i]+'</td><td>'+fmt(p)+'</td><td>'+fmt(api[i])+'</td><td>'+fmt(p-contrib[i])+'</td><td>'+fmt(contrib[i])+'</td><td>'+(p?(100*contrib[i]/p).toLocaleString('vi-VN',{maximumFractionDigits:1})+'%':'')+'</td><td class="'+(contrib[i]<0?'loss':'pos')+'">'+fmt(count[i]*contrib[i])+'</td></tr>').join('')
+let group=6*contrib[1]+3*contrib[2]+contrib[3],need=fixed-count[0]*contrib[0],n=group>0?Math.ceil(need/group-1e-10):null
+$('break').textContent=n===null?'Nhóm trả phí không tạo đủ số dư để bù chi phí.':'Hòa vốn với '+fmt(10*n)+' khách trả phí gồm '+fmt(6*n)+' Plus, '+fmt(3*n)+' Pro và '+fmt(n)+' Ultra. Mỗi nhóm mười khách đóng góp '+money(group)+'.'
+;[sum(api),sum(variable),fee,fixed].forEach((x,i)=>{const c=['#0c8278','#214969','#c57034','#8299b1'][i];$('bar').innerHTML+='<div style="background:'+c+';width:'+100*x/(rev-net||1)+'%"></div>';$('legend').innerHTML+='<span><i style="background:'+c+'"></i>'+['API','Vận hành','Phí','Cố định và chi khác'][i]+' '+money(x)+'</span>'})
+$('doc').textContent=['Lexora AI','Lexora AI Pro','Lexora AI Ultra'].map((s,i)=>s+' '+money((val('inDoc')*.1+val('outDoc')*.5)*fx/1e6*[1,10,20][i])).join('   •   ')
+}
+function setCase(i){
+if(i===4){for(const el of document.querySelectorAll('input'))el.value=el.defaultValue;i=1}
+$('pl').value=i===6?29000:39000;$('uf').value=i===0?20:100;$('up').value=i===0?50:100;$('out').value=i===2?100:54.166667;$('wage').value=i===3?15000000:0;$('mode').selectedIndex=0;$('exusers').value=i===5?Math.min(250,val('nf')):0;$('extok').value=40000
+document.querySelectorAll('button').forEach(b=>b.classList.toggle('on',Number(b.dataset.case)===i));calc()}
+document.addEventListener('input',()=>{document.querySelectorAll('button').forEach(b=>b.classList.remove('on'));calc()})
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>setCase(+b.dataset.case));setCase(1)
+</script></html>

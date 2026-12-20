@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "started": "2026-12-20T22:25:35.5891630+07:00",
+  "finished": "2026-12-20T22:33:45.1572903+07:00",
+  "provider": "mock",
+  "online_budget_tokens": 0,
+  "database": "isolated PostgreSQL 17",
+  "test_files": 36,
+  "revision": "503a129cd4a7b48f7e7733653a55416d36d1e5f535b8bc2fa547a5ea65dd6d32"
+}

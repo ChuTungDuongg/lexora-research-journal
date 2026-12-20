@@ -1,0 +1,91 @@
+{
+  "reviewed_at": "2026-12-20",
+  "source_revision": "503a129cd4a7b48f7e7733653a55416d36d1e5f535b8bc2fa547a5ea65dd6d32",
+  "basis": "Tài liệu chính thức và mã Lexora. Chưa chạy thử nghiệm đối chứng.",
+  "products": [
+    {
+      "name": "Notion / Notion AI",
+      "focus": "Tổ chức trang, cơ sở dữ liệu và công việc. AI có dịch nội dung và tìm câu trả lời kèm nguồn.",
+      "lexora": "Tập trung trình đọc PDF gốc và bản dịch cạnh nhau, hỏi rồi mở vùng nguồn.",
+      "sources": [
+        [
+          "Notion · trang và dữ liệu",
+          "https://www.notion.com/help/what-is-a-database"
+        ],
+        [
+          "Notion AI · dịch nội dung",
+          "https://www.notion.com/help/notion-ai-faqs"
+        ],
+        [
+          "Notion AI · tìm kiếm có trích dẫn",
+          "https://www.notion.com/help/enterprise-search"
+        ]
+      ]
+    },
+    {
+      "name": "NotebookLM / Gemini Notebook",
+      "focus": "Hỏi theo nguồn, mở trích dẫn và tạo học liệu như câu hỏi ôn tập.",
+      "lexora": "Ưu tiên đối chiếu Anh–Việt trong trình đọc. Desktop có dịch cục bộ và hiệu đính.",
+      "sources": [
+        [
+          "Google · hỏi đáp theo nguồn",
+          "https://support.google.com/gemininotebook/answer/16179559?hl=en"
+        ],
+        [
+          "Google · học liệu và notebook",
+          "https://support.google.com/gemininotebook/answer/16206563?hl=en"
+        ]
+      ]
+    },
+    {
+      "name": "DeepL",
+      "focus": "Dịch tài liệu và giữ định dạng, có hỗ trợ PDF.",
+      "lexora": "Nối bản dịch với hỏi đáp, mở nguồn và bài tập theo tài liệu.",
+      "sources": [
+        [
+          "DeepL · dịch tài liệu",
+          "https://www.deepl.com/en/products/translator"
+        ]
+      ]
+    },
+    {
+      "name": "ChatPDF",
+      "focus": "Hỏi PDF bằng nhiều ngôn ngữ, xem tài liệu cạnh hội thoại và mở trích dẫn.",
+      "lexora": "Ưu tiên bố cục gốc, bản dịch và trợ lý trong cùng trình đọc.",
+      "sources": [
+        [
+          "ChatPDF · mô tả chính thức",
+          "https://www.chatpdf.com/"
+        ]
+      ]
+    }
+  ],
+  "lexora_priorities": [
+    [
+      "Đọc song ngữ",
+      "Reader Web đặt PDF gốc cạnh bản dịch, có hỏi theo tài liệu.",
+      "Có mã và ảnh demo đã lưu."
+    ],
+    [
+      "Kiểm chứng nguồn",
+      "Trích dẫn gắn phiên bản, trang và vùng văn bản, có kiểm quyền.",
+      "Có mã và kiểm thử kỹ thuật, chưa đảm bảo mọi câu AI đều đúng."
+    ],
+    [
+      "Học từ PDF",
+      "Bài tập có lựa chọn đáp án, giải thích và nguồn.",
+      "Có mã tương tác, chất lượng nội dung phải chấm riêng."
+    ],
+    [
+      "Lựa chọn cục bộ",
+      "Desktop Windows dịch ngoại tuyến bằng VinAI, hiệu đính và xuất PDF.",
+      "Có trong Desktop. Hiệu đính trực tiếp trên Web còn thuộc P1."
+    ]
+  ],
+  "not_proven": [
+    "Độ đúng cao hơn đối thủ",
+    "Tốc độ nhanh hơn đối thủ",
+    "Chi phí thấp hơn cho cùng chất lượng",
+    "Chất lượng đại diện cho mọi ngành"
+  ]
+}

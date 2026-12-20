@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/ChuTungDuongg/Lexora-notebook",
+  "revision": "503a129cd4a7b48f7e7733653a55416d36d1e5f535b8bc2fa547a5ea65dd6d32",
+  "branch": "main",
+  "verified_at": "2026-12-20T22:47:46",
+  "pytest": {
+    "passed": 721,
+    "skipped": 2,
+    "failed": 0,
+    "provider": "mock",
+    "online_budget_tokens": 0
+  },
+  "pdf_compiler": "pdfLaTeX",
+  "pages": {
+    "report_pages": 188,
+    "mindmap_pages": 65,
+    "dev_pages": 12
+  },
+  "document_edition": "mentor-comparison",
+  "documents_updated_at": "2026-12-21T00:07:00",
+  "comparison_reviewed_at": "2026-12-20",
+  "comparison_basis": "official product documentation, no controlled benchmark"
+}

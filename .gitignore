@@ -1,0 +1,13 @@
+# Local tools and generated scratch data
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.tmp
+*.aux
+*.toc
+*.out
+*.synctex.gz

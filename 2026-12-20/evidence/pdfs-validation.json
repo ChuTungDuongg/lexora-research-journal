@@ -1,0 +1,18 @@
+{
+  "revision": "503a129",
+  "topics": 1408,
+  "branches": 63,
+  "stairs": 30,
+  "report_pages": 186,
+  "mindmap_pages": 65,
+  "dev_pages": 11,
+  "forms": 15,
+  "missing_text": [],
+  "geometry": [],
+  "bad_links": [],
+  "latex_warnings": {
+    "report": [],
+    "mindmap": [],
+    "dev": []
+  }
+}

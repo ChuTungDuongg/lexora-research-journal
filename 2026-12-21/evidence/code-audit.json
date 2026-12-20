@@ -1,0 +1,158 @@
+{
+  "revision": "503a129cd4a7b48f7e7733653a55416d36d1e5f535b8bc2fa547a5ea65dd6d32",
+  "line_definition": "Tracked py/ts/tsx/js/css/sql/html files, no generated or minified files, physical includes comments and blank lines.",
+  "groups": {
+    "backend": {
+      "files": 100,
+      "physical": 17707,
+      "nonblank": 16025
+    },
+    "desktop": {
+      "files": 31,
+      "physical": 6870,
+      "nonblank": 6281
+    },
+    "web": {
+      "files": 108,
+      "physical": 45189,
+      "nonblank": 42972
+    },
+    "installer": {
+      "files": 6,
+      "physical": 749,
+      "nonblank": 659
+    },
+    "scripts": {
+      "files": 50,
+      "physical": 9461,
+      "nonblank": 8665
+    },
+    "tests": {
+      "files": 68,
+      "physical": 15161,
+      "nonblank": 13178
+    }
+  },
+  "largest_functions": [
+    {
+      "file": "backend/translation/worker.py",
+      "line": 233,
+      "name": "process_one_job",
+      "lines": 244
+    },
+    {
+      "file": "backend/chat/content.py",
+      "line": 315,
+      "name": "payload",
+      "lines": 222
+    },
+    {
+      "file": "backend/ingestion/service.py",
+      "line": 62,
+      "name": "upload",
+      "lines": 215
+    },
+    {
+      "file": "backend/ingestion/worker.py",
+      "line": 101,
+      "name": "process_one_job",
+      "lines": 214
+    },
+    {
+      "file": "backend/chat/content.py",
+      "line": 681,
+      "name": "verify",
+      "lines": 213
+    },
+    {
+      "file": "backend/chat/service.py",
+      "line": 122,
+      "name": "accept",
+      "lines": 192
+    },
+    {
+      "file": "backend/database.py",
+      "line": 206,
+      "name": "seed_dev_fixtures",
+      "lines": 188
+    },
+    {
+      "file": "backend/auth_router.py",
+      "line": 285,
+      "name": "auth_callback",
+      "lines": 175
+    },
+    {
+      "file": "backend/chat/service.py",
+      "line": 395,
+      "name": "execute",
+      "lines": 171
+    },
+    {
+      "file": "backend/translation/service.py",
+      "line": 237,
+      "name": "admit_in_tx",
+      "lines": 162
+    },
+    {
+      "file": "backend/ai/service.py",
+      "line": 320,
+      "name": "dispatch_held_operation",
+      "lines": 150
+    },
+    {
+      "file": "backend/ai/service.py",
+      "line": 182,
+      "name": "create_and_dispatch",
+      "lines": 137
+    },
+    {
+      "file": "backend/chat/grounded.py",
+      "line": 215,
+      "name": "render",
+      "lines": 135
+    },
+    {
+      "file": "backend/ai/repository.py",
+      "line": 523,
+      "name": "_record",
+      "lines": 134
+    },
+    {
+      "file": "backend/ai/repository.py",
+      "line": 276,
+      "name": "reserve_operation",
+      "lines": 133
+    },
+    {
+      "file": "backend/qa/service.py",
+      "line": 81,
+      "name": "ask",
+      "lines": 131
+    },
+    {
+      "file": "backend/app.py",
+      "line": 37,
+      "name": "create_web_app",
+      "lines": 126
+    },
+    {
+      "file": "backend/ingestion/extraction.py",
+      "line": 216,
+      "name": "extract_page",
+      "lines": 126
+    },
+    {
+      "file": "backend/qa/proof.py",
+      "line": 180,
+      "name": "prove",
+      "lines": 123
+    },
+    {
+      "file": "backend/qa/proof.py",
+      "line": 56,
+      "name": "sales_facts",
+      "lines": 122
+    }
+  ]
+}

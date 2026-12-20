@@ -1,0 +1,2171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Lexora — AI Research Workspace</title>
+  </head>
+  <body>
+    <outline text="Lexora — AI Research Workspace" _id="LX" _note="Đối chiếu main 503a129 ngày 20/12/2026. Mỗi nhánh có trạng thái để phân biệt mã hiện có với kế hoạch.">
+      <outline text="00. Chú giải · Bắt đầu tại đây" _id="G" _note="CHÚ GIẢI · Đọc ngang để hiểu chủ đề. Đọc bậc thang để nối nhu cầu với quyết định và phép thử. Trạng thái theo main 503a129.">
+        <outline text="01 đến 06 · Xanh ngọc" _id="G.01">
+          <outline text="Sản phẩm phục vụ ai và người dùng cần làm gì?" _id="G.01a" />
+        </outline>
+        <outline text="07 đến 13 · Xanh lam" _id="G.02">
+          <outline text="Tài liệu đi đâu, AI xử lý thế nào và ai có quyền xem?" _id="G.02a" />
+        </outline>
+        <outline text="14 đến 26 · Tím" _id="G.03">
+          <outline text="Kỹ thuật, vận hành và lộ trình. F27 và F28 bổ sung Chat và trạng thái main." _id="G.03a" />
+        </outline>
+        <outline text="Các tình huống màu cam" _id="G.04">
+          <outline text="C1 đến C27 giữ mã cũ. C28 đến C30 bổ sung Chat, học tập và công cụ." _id="G.04a" />
+        </outline>
+        <outline text="Các chủ đề · Đọc từ trái sang phải" _id="G.05">
+          <outline text="Chủ đề bên trái, mục cần hiểu ở giữa, giải thích ở bên phải." _id="G.05a" />
+        </outline>
+        <outline text="Ví dụ · Nhánh F09" _id="G.06">
+          <outline text="RRF gộp thứ hạng từ nhiều nhánh tìm kiếm. Embedding chưa có trên main." _id="G.06a" />
+        </outline>
+        <outline text="Các mục cùng cấp" _id="G.07">
+          <outline text="Mỗi mục là một phần của chủ đề, có thể đọc độc lập." _id="G.07a" />
+        </outline>
+        <outline text="Các ca C · Đọc từ trên xuống" _id="G.08">
+          <outline text="Mỗi bậc nối nhu cầu với quyết định ở bước tiếp theo." _id="G.08a" />
+        </outline>
+        <outline text="Ô bên phải của từng bậc" _id="G.09">
+          <outline text="Trong XMind, mở nhánh ngắn để xem ví dụ của bậc đó." _id="G.09a" />
+        </outline>
+        <outline text="Ví dụ · C2.03 và C2.03a" _id="G.10">
+          <outline text="Bậc 3 cho phép mở nguồn. Ô bên phải chỉ bảng ở trang 7." _id="G.10a" />
+        </outline>
+        <outline text="Ba ô màu cam đậm" _id="G.11">
+          <outline text="Bậc 1 nêu mục tiêu, bậc 5 chọn kiến trúc, bậc 10 kiểm kết quả." _id="G.11a" />
+        </outline>
+        <outline text="Trạng thái và giai đoạn" _id="G.12">
+          <outline text="Có mã, đã kiểm thử, giới hạn, kế hoạch. P0 đến P3 là thứ tự ưu tiên." _id="G.12a" />
+        </outline>
+        <outline text="Ví dụ C2 · Mở nhánh trong XMind" _id="G.13">
+          <outline text="Mỗi bậc trả lời câu hỏi nào?" _id="G.13a" _note="Ví dụ C2 bắt đầu bằng câu hỏi “Mức giảm 12% được tính so với năm nào?” và kết thúc bằng cách kiểm tra trích dẫn.">
+            <outline text="Tầm nhìn · Người đọc muốn đạt điều gì?" _id="T01">
+              <outline text="Hiểu đúng con số trong báo cáo tiếng Anh." _id="T01a" />
+            </outline>
+            <outline text="Nghiệp vụ · Cần bảo đảm giá trị gì?" _id="T02">
+              <outline text="Mỗi nhận định có bằng chứng kiểm tra được." _id="T02a" />
+            </outline>
+            <outline text="Chức năng · Người dùng có thể làm gì?" _id="T03">
+              <outline text="Nhấp trích dẫn để mở bảng gốc." _id="T03a" />
+            </outline>
+            <outline text="Ràng buộc · Kết quả phải thỏa điều kiện nào?" _id="T04">
+              <outline text="Đúng phiên bản, đúng vùng và còn quyền đọc." _id="T04a" />
+            </outline>
+            <outline text="Kiến trúc · Chọn cách giải quyết nào?" _id="T05">
+              <outline text="Tìm đoạn theo từ và nghĩa, sau đó kiểm tra nguồn." _id="T05a" />
+            </outline>
+            <outline text="Phân hệ · Bộ phận nào chịu trách nhiệm?" _id="T06">
+              <outline text="Phân hệ nghiên cứu tìm nguồn, trình đọc hiển thị." _id="T06a" />
+            </outline>
+            <outline text="Mô đun · Đơn vị nào xử lý từng việc?" _id="T07">
+              <outline text="Mô đun ghép ngữ cảnh và mô đun định vị trên trang." _id="T07a" />
+            </outline>
+            <outline text="Thành phần · Dùng dữ liệu hoặc công cụ gì?" _id="T08">
+              <outline text="Mã đoạn, số trang và tọa độ của hai ô liên quan." _id="T08a" />
+            </outline>
+            <outline text="Công việc · Cần xây dựng và thử những gì?" _id="T09">
+              <outline text="Nối mã với vùng chữ và thử trên trang xoay 90 độ." _id="T09a" />
+            </outline>
+            <outline text="Nghiệm thu · Dựa vào đâu để kết luận đã đạt?" _id="T10">
+              <outline text="Tô đúng ô 12% và năm gốc, báo thiếu nếu mất tiêu đề." _id="T10a" />
+            </outline>
+          </outline>
+        </outline>
+      </outline>
+      <outline text="01. Tầm nhìn · Product Vision" _id="F01" _note="MỤC TIÊU · Web và Desktop đã có. Mở rộng đa ngành cần đánh giá trên bộ nguồn đại diện.">
+        <outline text="Problem Statement" _id="F01.01">
+          <outline text="Bản dịch rời làm mất vị trí và ngữ cảnh" _id="F01.01a" />
+        </outline>
+        <outline text="Product Goals" _id="F01.02">
+          <outline text="Đọc tiếng Việt và kiểm tra bằng chứng tiếng Anh" _id="F01.02a" />
+        </outline>
+        <outline text="Target Users" _id="F01.03">
+          <outline text="Sinh viên, người hiệu đính và nhóm nghiên cứu" _id="F01.03a" />
+        </outline>
+        <outline text="Value Proposition" _id="F01.04">
+          <outline text="Mở lại đoạn gốc từ mỗi nhận định" _id="F01.04a" />
+        </outline>
+        <outline text="Product Differentiation" _id="F01.05">
+          <outline text="Giữ liên kết hai chiều qua từng lần sửa" _id="F01.05a" />
+        </outline>
+        <outline text="Product Scope" _id="F01.06">
+          <outline text="Ưu tiên Web, tùy chọn cài Desktop" _id="F01.06a" />
+        </outline>
+      </outline>
+      <outline text="02. Nghiên cứu người dùng · Product Research" _id="F02" _note="MỘT PHẦN · Đối chiếu Notion, NotebookLM, DeepL và ChatPDF. Lexora ưu tiên đọc song ngữ, chưa có phép thử chứng minh hơn đối thủ.">
+        <outline text="NotebookLM" _id="F02.01">
+          <outline text="Chọn nguồn và mở trích dẫn ngay trong hội thoại" _id="F02.01a" />
+        </outline>
+        <outline text="Competitive Analysis" _id="F02.02">
+          <outline text="So sánh Zotero và Projects theo công việc" _id="F02.02a" />
+        </outline>
+        <outline text="User Personas" _id="F02.03">
+          <outline text="Sinh viên kiểm số liệu, biên tập viên sửa thuật ngữ" _id="F02.03a" />
+        </outline>
+        <outline text="User Needs" _id="F02.04">
+          <outline text="Đọc đúng đơn vị và biết dữ liệu gửi đi đâu" _id="F02.04a" />
+        </outline>
+        <outline text="User Journey" _id="F02.05">
+          <outline text="Tải PDF, đặt câu hỏi, kiểm nguồn và lưu ghi chú" _id="F02.05a" />
+        </outline>
+        <outline text="Product Limitations" _id="F02.06">
+          <outline text="Chưa khảo sát người dùng hoặc đo trên tài liệu thật" _id="F02.06a" />
+        </outline>
+        <outline text="Notion / Notion AI" _id="F02.07" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="Trang, dữ liệu, dịch và tìm câu trả lời có nguồn." _id="F02.07a" />
+        </outline>
+        <outline text="NotebookLM có học liệu" _id="F02.08" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="Có trích dẫn và câu hỏi ôn tập, không phải điểm độc quyền." _id="F02.08a" />
+        </outline>
+        <outline text="DeepL và ChatPDF" _id="F02.09" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="DeepL dịch tài liệu. ChatPDF hỏi và mở nguồn PDF." _id="F02.09a" />
+        </outline>
+        <outline text="Lexora tập trung vào đâu?" _id="F02.10" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="Đọc gốc và dịch cạnh nhau, hỏi rồi kiểm vùng nguồn." _id="F02.10a" />
+        </outline>
+        <outline text="Giá trị đã có và giới hạn" _id="F02.11" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="Desktop dịch tại máy. Hiệu đính trực tiếp trên Web còn P1." _id="F02.11a" />
+        </outline>
+        <outline text="Kiểm chứng P0 đến P3" _id="F02.12" _note="Đọc mục So sánh sản phẩm trong proposal và docs/vsf/research/competitive-comparison.md.">
+          <outline text="P0 minh họa; P1 thử cùng PDF; P2 đa ngành; P3 đo rộng hơn." _id="F02.12a" />
+        </outline>
+      </outline>
+      <outline text="03. Nhu cầu nghiệp vụ · Business Requirements" _id="F03" _note="MÃ VÀ ĐỀ XUẤT · Gói và token đã có mã. Giá bán và lợi nhuận là giả định ngày 18/12, chưa bán thuê bao.">
+        <outline text="Bilingual Research" _id="F03.01">
+          <outline text="Hỏi bằng tiếng Việt trên tài liệu tiếng Anh" _id="F03.01a" />
+        </outline>
+        <outline text="Document Intelligence" _id="F03.02">
+          <outline text="Bảo toàn trang, đoạn và thứ tự đọc" _id="F03.02a" />
+        </outline>
+        <outline text="SaaS Business Model" _id="F03.03">
+          <outline text="Theo dõi chi phí phục vụ từng tài khoản" _id="F03.03a" />
+        </outline>
+        <outline text="Subscription" _id="F03.04">
+          <outline text="Cấp quyền theo phiên bản gói" _id="F03.04a" />
+        </outline>
+        <outline text="Privacy" _id="F03.05">
+          <outline text="Người đọc quyết định khi nào gửi dữ liệu" _id="F03.05a" />
+        </outline>
+        <outline text="Success Metrics" _id="F03.06">
+          <outline text="Đo tỷ lệ mở đúng nguồn và chi phí mỗi câu" _id="F03.06a" />
+        </outline>
+        <outline text="Free · 0 đồng" _id="F03.07">
+          <outline text="200.000 token Lexora AI, tối đa 3 PDF mỗi tháng." _id="F03.07a" />
+        </outline>
+        <outline text="Plus · 39.000 đồng/tháng" _id="F03.08" _note="Plus đề xuất 39.000 đồng mỗi tháng. Mức 29.000 đồng chỉ là kịch bản khuyến mại. Với giá đề xuất, mỗi nhóm 6 Plus, 3 Pro và 1 Ultra còn 594.050 đồng sau biến phí.">
+          <outline text="800.000 token Lexora AI, không còn trần 3 PDF." _id="F03.08a" />
+        </outline>
+        <outline text="Pro · 99.000 đồng/tháng" _id="F03.09">
+          <outline text="2 triệu token, tối đa 100.000 cho Lexora AI Pro." _id="F03.09a" />
+        </outline>
+        <outline text="Ultra · 449.000 đồng/tháng" _id="F03.10">
+          <outline text="10 triệu, tối đa 400.000 Lexora AI Pro và 100.000 Lexora AI Ultra." _id="F03.10a" />
+        </outline>
+        <outline text="Ước lượng PDF 100 trang" _id="F03.11">
+          <outline text="Kịch bản 55.000 vào, 65.000 ra. Giá giả định từ ngày 18/12." _id="F03.11a" />
+        </outline>
+        <outline text="Biến phí khi dùng đủ" _id="F03.12">
+          <outline text="Giả định tài chính, chưa là mức chi API đo trên người dùng thật." _id="F03.12a" />
+        </outline>
+        <outline text="Hòa vốn · Xem C10" _id="F03.13" _note="Mốc 100 hoặc 110 khách chưa gồm nhân sự, thuế và phần vượt. Nếu dự trù thêm 15 triệu đồng tiền công, cần 350 hoặc 390 khách tương ứng.">
+          <outline text="Kịch bản tài chính, chưa là dự báo lợi nhuận đã kiểm chứng." _id="F03.13a" />
+        </outline>
+        <outline text="Hỗ trợ Free · Xem C11" _id="F03.14">
+          <outline text="Dịch hết tệp đã nhận rồi chặn lượt tải mới." _id="F03.14a" />
+        </outline>
+      </outline>
+      <outline text="04. Chức năng · Functional Requirements" _id="F04" _note="MỘT PHẦN · Web có thư viện, dịch, Reader, Chat, nguồn và hạn mức. Mỗi nhóm cần nghiệm thu riêng.">
+        <outline text="Authentication" _id="F04.01">
+          <outline text="Đăng nhập và thu hồi phiên" _id="F04.01a" />
+        </outline>
+        <outline text="Notebook Management" _id="F04.02">
+          <outline text="Tạo sổ theo tài khoản" _id="F04.02a" />
+        </outline>
+        <outline text="Document Management" _id="F04.03">
+          <outline text="Nhập và xóa nguồn theo quyền" _id="F04.03a" />
+        </outline>
+        <outline text="PDF Processing" _id="F04.04">
+          <outline text="Nhận tiến độ của từng công việc" _id="F04.04a" />
+        </outline>
+        <outline text="Bilingual Reading" _id="F04.05">
+          <outline text="Chọn đoạn ở một bên để tìm bên kia" _id="F04.05a" />
+        </outline>
+        <outline text="Translation" _id="F04.06">
+          <outline text="Dịch đoạn trong ngân sách đã giữ" _id="F04.06a" />
+        </outline>
+        <outline text="Manual Correction" _id="F04.07">
+          <outline text="P1 giữ bản sửa theo phiên bản" _id="F04.07a" />
+        </outline>
+        <outline text="AI Research Chat" _id="F04.08">
+          <outline text="Chat chung hoặc theo PDF, trang, đoạn. Có bộ nhớ và bài học." _id="F04.08a" />
+        </outline>
+        <outline text="Citation Grounding" _id="F04.09">
+          <outline text="Chỉ tô đoạn thuộc bản được phép" _id="F04.09a" />
+        </outline>
+        <outline text="Notes" _id="F04.10">
+          <outline text="Lưu kết luận kèm đường về nguồn" _id="F04.10a" />
+        </outline>
+        <outline text="Subscription Management" _id="F04.11">
+          <outline text="Xem số dư token và thời điểm bắt đầu kỳ mới" _id="F04.11a" />
+        </outline>
+        <outline text="Usage Management" _id="F04.12">
+          <outline text="Phân biệt phần đã dùng và đang giữ" _id="F04.12a" />
+        </outline>
+        <outline text="Administration" _id="F04.13">
+          <outline text="Quản trị mô hình, chi phí, quyền và tài khoản." _id="F04.13a" />
+        </outline>
+        <outline text="Ba màn hình chính" _id="F04.14">
+          <outline text="Người dùng, quản trị viên và nhân viên hệ thống." _id="F04.14a" />
+        </outline>
+      </outline>
+      <outline text="05. Chất lượng · Non-functional Requirements" _id="F05" _note="CẦN ĐO THÊM · Có kiểm thử hành vi. Chưa xác nhận SLA, tải lớn hoặc mức sẵn sàng Production.">
+        <outline text="Performance" _id="F05.01">
+          <outline text="Đo độ trễ đầu ra ở phân vị 95" _id="F05.01a" />
+        </outline>
+        <outline text="Scalability" _id="F05.02">
+          <outline text="Tăng worker theo tuổi hàng đợi" _id="F05.02a" />
+        </outline>
+        <outline text="Reliability" _id="F05.03">
+          <outline text="Thử dừng tiến trình trước khi công bố" _id="F05.03a" />
+        </outline>
+        <outline text="Security" _id="F05.04">
+          <outline text="Kiểm tra quyền mỗi lần mở tệp" _id="F05.04a" />
+        </outline>
+        <outline text="Privacy" _id="F05.05">
+          <outline text="Lọc dữ liệu nhạy cảm khỏi log" _id="F05.05a" />
+        </outline>
+        <outline text="Maintainability" _id="F05.06">
+          <outline text="Kiểm thử hợp đồng từng cổng" _id="F05.06a" />
+        </outline>
+        <outline text="Observability" _id="F05.07">
+          <outline text="Truy vết theo mã thao tác" _id="F05.07a" />
+        </outline>
+        <outline text="Cost Efficiency" _id="F05.08">
+          <outline text="Đối soát số đo với hóa đơn" _id="F05.08a" />
+        </outline>
+        <outline text="Usability" _id="F05.09">
+          <outline text="Thử mở lại đoạn bằng bàn phím" _id="F05.09a" />
+        </outline>
+      </outline>
+      <outline text="06. Sản phẩm chính · Lexora Web" _id="F06" _note="ĐÃ CÓ MÃ · Next.js phục vụ Library, Reader, Chat AI, Admin và Staff. Ảnh Admin dùng dữ liệu mẫu.">
+        <outline text="Landing Page" _id="F06.01">
+          <outline text="Giới thiệu nơi xử lý PDF" _id="F06.01a" />
+        </outline>
+        <outline text="Authentication" _id="F06.02">
+          <outline text="Đăng ký hoặc tiếp tục phiên" _id="F06.02a" />
+        </outline>
+        <outline text="Dashboard" _id="F06.03">
+          <outline text="Mở sổ gần nhất và thư viện" _id="F06.03a" />
+        </outline>
+        <outline text="Research Workspace" _id="F06.04">
+          <outline text="Nguồn, trang song ngữ và hội thoại" _id="F06.04a" />
+        </outline>
+        <outline text="Bilingual PDF Reader" _id="F06.05">
+          <outline text="Đồng bộ vị trí theo mã đoạn" _id="F06.05a" />
+        </outline>
+        <outline text="AI Research Chat" _id="F06.06">
+          <outline text="Chọn trích dẫn để quay về nguồn" _id="F06.06a" />
+        </outline>
+        <outline text="Subscription" _id="F06.07">
+          <outline text="Hiện số token còn lại và dự toán trước khi dịch" _id="F06.07a" />
+        </outline>
+        <outline text="Usage Dashboard" _id="F06.08">
+          <outline text="Hiện phần giữ và ngày làm mới" _id="F06.08a" />
+        </outline>
+        <outline text="Settings" _id="F06.09">
+          <outline text="Quản lý phiên và lựa chọn dữ liệu" _id="F06.09a" />
+        </outline>
+        <outline text="Download Desktop" _id="F06.10">
+          <outline text="Tải ứng dụng khi cần làm việc offline" _id="F06.10a" />
+        </outline>
+        <outline text="P2 · Tìm bài báo" _id="F06.11">
+          <outline text="Xem tác giả, năm và DOI trước khi chọn lưu vào sổ" _id="F06.11a" />
+        </outline>
+        <outline text="Chọn mô hình" _id="F06.12" _note="Dịch và hỏi đáp dùng cùng bảng ánh xạ với Agentic RAG và trợ lý MCP ở P2. Quyền theo gói quyết định mức được dùng. Xem F16 và C15.">
+          <outline text="Dùng chung ba mức AI cho dịch, RAG và MCP." _id="F06.12a" />
+        </outline>
+        <outline text="Tải PDF trên Free" _id="F06.13">
+          <outline text="Còn token và chưa đủ 3 PDF mới được tải tiếp." _id="F06.13a" />
+        </outline>
+        <outline text="Gợi ý nâng cấp" _id="F06.14">
+          <outline text="Chọn Plus, Pro, Ultra hoặc chờ tháng sau." _id="F06.14a" />
+        </outline>
+      </outline>
+      <outline text="07. Kiến trúc hệ thống · System Architecture" _id="F07" _note="ĐÃ CÓ MÃ · FastAPI, PostgreSQL, worker riêng và kho tệp cục bộ. Redis, S3 và vector còn kế hoạch.">
+        <outline text="Frontend" _id="F07.01">
+          <outline text="Next.js hiển thị PDF và tiến độ" _id="F07.01a" />
+        </outline>
+        <outline text="Backend" _id="F07.02">
+          <outline text="FastAPI kiểm quyền và nhận tác vụ" _id="F07.02a" />
+        </outline>
+        <outline text="Shared Domain Core" _id="F07.03">
+          <outline text="Tách quy tắc khỏi I/O" _id="F07.03a" />
+        </outline>
+        <outline text="Background Workers" _id="F07.04">
+          <outline text="Xử lý việc lâu ở nền và lưu tiến độ để chạy tiếp" _id="F07.04a" />
+        </outline>
+        <outline text="AI Gateway" _id="F07.05">
+          <outline text="Kiểm quyền và ngân sách trước mọi lần gọi AI có phí" _id="F07.05a" />
+        </outline>
+        <outline text="AI Serving" _id="F07.06">
+          <outline text="Đang dùng provider ngoài qua máy chủ. Tự serving là phương án mở rộng." _id="F07.06a" />
+        </outline>
+        <outline text="Data Storage" _id="F07.07">
+          <outline text="PostgreSQL giữ trạng thái, kho riêng giữ PDF" _id="F07.07a" />
+        </outline>
+        <outline text="Caching · Kế hoạch" _id="F07.08">
+          <outline text="Main chưa có Redis. DB giữ trạng thái job, phiên và ledger." _id="F07.08a" />
+        </outline>
+        <outline text="Infrastructure" _id="F07.09">
+          <outline text="Dùng Compose trong môi trường thử" _id="F07.09a" />
+        </outline>
+        <outline text="MCP · Kết nối công cụ" _id="F07.10">
+          <outline text="Có MCP metadata qua fixture hoặc Crossref, cần xác nhận từ khóa." _id="F07.10a" />
+        </outline>
+      </outline>
+      <outline text="08. Xử lý tài liệu · Document Intelligence" _id="F08" _note="MỘT PHẦN · PyMuPDF, ingestion, dịch và dàn PDF đã có. Scan và bảng phức tạp cần kiểm riêng.">
+        <outline text="PDF Parsing" _id="F08.01">
+          <outline text="Trích lớp chữ trước khi dùng OCR" _id="F08.01a" />
+        </outline>
+        <outline text="OCR" _id="F08.02">
+          <outline text="Nhận dạng chữ trong ảnh và đánh dấu chỗ khó đọc" _id="F08.02a" />
+        </outline>
+        <outline text="Layout Analysis" _id="F08.03">
+          <outline text="Nhận diện cột, bảng và tiêu đề" _id="F08.03a" />
+        </outline>
+        <outline text="Block Extraction" _id="F08.04">
+          <outline text="Gắn mã đoạn với vùng trên trang" _id="F08.04a" />
+        </outline>
+        <outline text="Translation" _id="F08.05">
+          <outline text="Giữ hiệu đính còn khớp trước khi dịch" _id="F08.05a" />
+        </outline>
+        <outline text="Bilingual Alignment" _id="F08.06">
+          <outline text="Nối hai ngôn ngữ qua đoạn gốc" _id="F08.06a" />
+        </outline>
+        <outline text="Quality Checking" _id="F08.07">
+          <outline text="So số, đơn vị và phủ định" _id="F08.07a" />
+        </outline>
+        <outline text="Translation Memory" _id="F08.08">
+          <outline text="Giới hạn theo chủ sở hữu và thuật ngữ" _id="F08.08a" />
+        </outline>
+        <outline text="Export" _id="F08.09">
+          <outline text="Kiểm tra chữ, font và thứ tự trang" _id="F08.09a" />
+        </outline>
+      </outline>
+      <outline text="09. Hỏi đáp có căn cứ · Advanced RAG" _id="F09" _note="MÃ VÀ GIỚI HẠN · Tìm toàn văn PostgreSQL và RRF. Chưa có embedding, pgvector hoặc reranker.">
+        <outline text="Document Ingestion" _id="F09.01">
+          <outline text="Đọc tệp, gắn phiên bản rồi đưa nội dung vào kho tìm kiếm" _id="F09.01a" />
+        </outline>
+        <outline text="Chunking" _id="F09.02">
+          <outline text="Chia tài liệu thành đoạn nhỏ, giữ vị trí trên trang" _id="F09.02a" />
+        </outline>
+        <outline text="Embedding · Chưa có" _id="F09.03">
+          <outline text="Kế hoạch. Main chưa sinh vector cho các đoạn." _id="F09.03a" />
+        </outline>
+        <outline text="Vector Search · Chưa có" _id="F09.04">
+          <outline text="Kế hoạch. Main chưa dùng pgvector." _id="F09.04a" />
+        </outline>
+        <outline text="Keyword Search" _id="F09.05">
+          <outline text="Tìm chính xác tên riêng, ký hiệu hoặc cụm từ" _id="F09.05a" />
+        </outline>
+        <outline text="Nhiều nhánh toàn văn" _id="F09.06">
+          <outline text="Gộp nhánh từ khóa gốc, từ điển và bản dịch. Chưa có nhánh vector." _id="F09.06a" />
+        </outline>
+        <outline text="RRF" _id="F09.07">
+          <outline text="Gộp các danh sách theo thứ hạng để chọn đoạn ưu tiên" _id="F09.07a" />
+        </outline>
+        <outline text="Reranking · Chưa có" _id="F09.08">
+          <outline text="Kế hoạch. Chưa có reranker được đánh giá trên main." _id="F09.08a" />
+        </outline>
+        <outline text="Context Assembly" _id="F09.09">
+          <outline text="Ghép đoạn đã chọn với tiêu đề và phần cần để hiểu câu" _id="F09.09a" />
+        </outline>
+        <outline text="Answer Generation" _id="F09.10">
+          <outline text="Gắn mã bằng chứng cho từng nhận định" _id="F09.10a" />
+        </outline>
+        <outline text="Citation Verification" _id="F09.11">
+          <outline text="Kiểm tra nguồn có thực sự chứng minh nhận định" _id="F09.11a" />
+        </outline>
+        <outline text="Citation Highlighting" _id="F09.12">
+          <outline text="Tô đúng đoạn gốc kể cả khi xoay hoặc phóng to trang" _id="F09.12a" />
+        </outline>
+        <outline text="Agentic RAG · Bản giới hạn" _id="F09.13">
+          <outline text="Đã có graph giới hạn và cờ bật. P2 mở rộng corpus và đánh giá." _id="F09.13a" />
+        </outline>
+        <outline text="MCP · Metadata có xác nhận" _id="F09.14">
+          <outline text="Có công cụ tra DOI và tiêu đề. Chưa xác minh toàn văn." _id="F09.14a" />
+        </outline>
+      </outline>
+      <outline text="10. Hạn mức token AI · Gateway và FinOps" _id="F10" _note="ĐÃ CÓ KIỂM THỬ · Hold, dispatch, settle, release và UNKNOWN có mã. Trạng thái chưa rõ phải chờ đối soát.">
+        <outline text="Provider Abstraction" _id="F10.01">
+          <outline text="Dùng cùng một cách báo lỗi và đo cho các nhà cung cấp" _id="F10.01a" />
+        </outline>
+        <outline text="Model Routing" _id="F10.02">
+          <outline text="Tra mức AI, phiên bản và khả năng theo tác vụ." _id="F10.02a" />
+        </outline>
+        <outline text="Entitlement" _id="F10.03">
+          <outline text="Xác định tính năng và mô hình mà gói cho phép dùng" _id="F10.03a" />
+        </outline>
+        <outline text="Rate Limiting" _id="F10.04">
+          <outline text="Giới hạn tần suất và số việc đồng thời" _id="F10.04a" />
+        </outline>
+        <outline text="Quota Reservation" _id="F10.05">
+          <outline text="Tạm giữ trần token trước khi gọi mô hình" _id="F10.05a" />
+        </outline>
+        <outline text="Usage Metering" _id="F10.06">
+          <outline text="Cộng token vào và ra, loại số đo trùng" _id="F10.06a" />
+        </outline>
+        <outline text="Settlement" _id="F10.07">
+          <outline text="Trừ token đã dùng và trả phần dư" _id="F10.07a" />
+        </outline>
+        <outline text="Reconciliation" _id="F10.08">
+          <outline text="Có xử lý UNKNOWN và đối soát trễ. Chưa tự đối soát hóa đơn provider." _id="F10.08a" />
+        </outline>
+        <outline text="Retry and Fallback" _id="F10.09">
+          <outline text="Chỉ thử lại khi chắc chắn chưa tiêu thụ" _id="F10.09a" />
+        </outline>
+        <outline text="Cost Accounting" _id="F10.10">
+          <outline text="Nhân lượng dùng với giá có hiệu lực khi gọi mô hình" _id="F10.10a" />
+        </outline>
+        <outline text="Observability" _id="F10.11">
+          <outline text="Theo dõi độ trễ và khoản giữ lâu" _id="F10.11a" />
+        </outline>
+        <outline text="Hạn mức dùng chung" _id="F10.12">
+          <outline text="Web và Desktop cùng trừ vào số dư token của tài khoản" _id="F10.12a" />
+        </outline>
+        <outline text="Dịch PDF 100 trang · C9" _id="F10.13">
+          <outline text="55.000 token vào cộng 65.000 ra bằng 120.000." _id="F10.13a" />
+        </outline>
+        <outline text="Giữ và trả token" _id="F10.14">
+          <outline text="Giữ 135.000, dùng 120.000, trả lại 15.000." _id="F10.14a" />
+        </outline>
+      </outline>
+      <outline text="11. Tổ chức dữ liệu · Data Architecture" _id="F11" _note="ĐÃ CÓ MÃ · PostgreSQL và tám revision 001 đến 008 giữ Web, ledger và checkpoint Chat.">
+        <outline text="User Data" _id="F11.01">
+          <outline text="Định danh theo nơi cấp và chủ thể" _id="F11.01a" />
+        </outline>
+        <outline text="Notebook Data" _id="F11.02">
+          <outline text="Một sổ thuộc một chủ tài khoản" _id="F11.02a" />
+        </outline>
+        <outline text="Document Data" _id="F11.03">
+          <outline text="Phiên bản cố định giữ trang và đoạn" _id="F11.03a" />
+        </outline>
+        <outline text="Translation Data" _id="F11.04">
+          <outline text="Gắn bản sửa với đoạn gốc" _id="F11.04a" />
+        </outline>
+        <outline text="Research Data" _id="F11.05">
+          <outline text="Nối tin nhắn, ghi chú và trích dẫn" _id="F11.05a" />
+        </outline>
+        <outline text="Vector Data" _id="F11.06">
+          <outline text="Theo dõi phiên bản embedding" _id="F11.06a" />
+        </outline>
+        <outline text="Subscription Data" _id="F11.07">
+          <outline text="Tách gói, quyền và kỳ hiệu lực" _id="F11.07a" />
+        </outline>
+        <outline text="Usage Ledger" _id="F11.08">
+          <outline text="Sổ ghi từng lần giữ, sử dụng và hoàn hạn mức" _id="F11.08a" />
+        </outline>
+      </outline>
+      <outline text="12. Bảo mật và quyền riêng tư · Security và Privacy" _id="F12" _note="MÃ VÀ KIỂM THỬ · Kiểm phiên, owner, version và CSRF. Production và tải thực tế cần đánh giá riêng.">
+        <outline text="Authentication" _id="F12.01">
+          <outline text="Phiên có hạn và có thể thu hồi" _id="F12.01a" />
+        </outline>
+        <outline text="Authorization" _id="F12.02">
+          <outline text="Kiểm lại khi tải và khi mở trích dẫn" _id="F12.02a" />
+        </outline>
+        <outline text="Tenant Isolation" _id="F12.03">
+          <outline text="Khóa ngoại ghép theo chủ sở hữu" _id="F12.03a" />
+        </outline>
+        <outline text="Data Encryption" _id="F12.04">
+          <outline text="TLS khi truyền và mã hóa kho lưu" _id="F12.04a" />
+        </outline>
+        <outline text="API Key Management" _id="F12.05">
+          <outline text="Khi áp dụng thuê bao, chỉ máy chủ giữ khóa nhà cung cấp" _id="F12.05a" />
+        </outline>
+        <outline text="Data Retention" _id="F12.06">
+          <outline text="Giới hạn tuổi dữ liệu tạm và bản sao" _id="F12.06a" />
+        </outline>
+        <outline text="Data Deletion" _id="F12.07">
+          <outline text="Thu hồi trước khi dọn chỉ mục" _id="F12.07a" />
+        </outline>
+        <outline text="User Consent" _id="F12.08">
+          <outline text="Xác nhận phạm vi trước khi gửi" _id="F12.08a" />
+        </outline>
+        <outline text="Audit Logging" _id="F12.09">
+          <outline text="Lưu người thao tác và lý do" _id="F12.09a" />
+        </outline>
+        <outline text="Dữ liệu tìm kiếm bên ngoài" _id="F12.10">
+          <outline text="Chỉ gửi truy vấn và bộ lọc người dùng đã duyệt" _id="F12.10a" />
+        </outline>
+        <outline text="Quản trị viên hệ thống" _id="F12.11">
+          <outline text="Quyền cao nhất. Cấp quyền, đổi giá và mô hình." _id="F12.11a" />
+        </outline>
+        <outline text="Nhân viên hệ thống" _id="F12.12">
+          <outline text="Hỗ trợ, vận hành, đánh giá theo việc và thời hạn." _id="F12.12a" />
+        </outline>
+        <outline text="Đình chỉ và vô hiệu hóa" _id="F12.13">
+          <outline text="Chặn theo hạn hoặc đến khi được mở lại. Xem C14." _id="F12.13a" />
+        </outline>
+        <outline text="Khôi phục tài khoản" _id="F12.14">
+          <outline text="Đăng nhập mới, giữ số dư và chặn phiên cũ." _id="F12.14a" />
+        </outline>
+      </outline>
+      <outline text="13. Bản cài tùy chọn · Lexora Desktop" _id="F13" _note="ĐÃ CÓ MÃ · Desktop dùng songngu và frontend/desktop. Giữ thư viện và AppId tương thích 1.2.0.">
+        <outline text="Windows Installer" _id="F13.01">
+          <outline text="Tải bộ cài riêng từ website" _id="F13.01a" />
+        </outline>
+        <outline text="Local Backend" _id="F13.02">
+          <outline text="Giữ phiên trên loopback" _id="F13.02a" />
+        </outline>
+        <outline text="Local Storage" _id="F13.03">
+          <outline text="PDF và bản sửa nằm trong thư viện riêng" _id="F13.03a" />
+        </outline>
+        <outline text="Offline Translation" _id="F13.04">
+          <outline text="Dịch bằng VinAI khi đã có tài nguyên" _id="F13.04a" />
+        </outline>
+        <outline text="Local AI Inference" _id="F13.05">
+          <outline text="Dịch trên máy không trừ token của gói" _id="F13.05a" />
+        </outline>
+        <outline text="Private Documents" _id="F13.06">
+          <outline text="Chặn gửi nội dung trong chế độ cục bộ" _id="F13.06a" />
+        </outline>
+        <outline text="Optional Cloud AI" _id="F13.07">
+          <outline text="Xem trước đoạn và nhà cung cấp" _id="F13.07a" />
+        </outline>
+        <outline text="Backup and Restore" _id="F13.08">
+          <outline text="Kiểm tra ZIP trước khi khôi phục" _id="F13.08a" />
+        </outline>
+        <outline text="Future Synchronization" _id="F13.09">
+          <outline text="Chọn bản sao và giải quyết xung đột" _id="F13.09a" />
+        </outline>
+        <outline text="Giai đoạn chuyển tiếp" _id="F13.10">
+          <outline text="Tạm cho nhập khóa API cá nhân trên Desktop" _id="F13.10a" />
+        </outline>
+        <outline text="Khi áp dụng thuê bao" _id="F13.11">
+          <outline text="Bỏ ô nhập khóa, mọi yêu cầu AI trực tuyến qua Gateway" _id="F13.11a" />
+        </outline>
+        <outline text="Khi hết hạn mức" _id="F13.12">
+          <outline text="Dừng gọi AI trực tuyến, vẫn đọc và dịch tại máy" _id="F13.12a" />
+        </outline>
+        <outline text="Quản lý phiên bản · F25" _id="F13.13">
+          <outline text="Admin chọn bản, kênh, phạm vi và mức hỗ trợ tối thiểu." _id="F13.13a" />
+        </outline>
+        <outline text="Cập nhật Desktop · F26" _id="F13.14">
+          <outline text="Kiểm tra, tải, xác minh, cài đặt và phục hồi." _id="F13.14a" />
+        </outline>
+      </outline>
+      <outline text="14. Thiết kế phần mềm · Software Engineering" _id="F14" _note="ĐÃ ĐÁNH GIÁ · SOLID áp dụng từng phần. Có Strategy, Adapter và Command. Factory Method chưa có theo GoF.">
+        <outline text="Clean Code" _id="F14.01">
+          <outline text="Tên rõ, kiểu dữ liệu tại biên và tách hàm theo bất biến. Xem F31." _id="F14.01a" />
+        </outline>
+        <outline text="Code Quality" _id="F14.02">
+          <outline text="Ruff đạt. Chạy lại 721 đạt, 2 bỏ qua. Coverage mới chưa đo. Xem F32." _id="F14.02a" />
+        </outline>
+        <outline text="SOLID Principles" _id="F14.03">
+          <outline text="Áp dụng từng phần. Có Protocol, còn Any và private repo. Xem F29." _id="F14.03a" />
+        </outline>
+        <outline text="10 Design Patterns" _id="F14.04">
+          <outline text="Đối chiếu đủ mười mẫu, chỉ ghi nhận mẫu có căn cứ. Xem F30." _id="F14.04a" />
+        </outline>
+        <outline text="Architecture Decisions" _id="F14.05">
+          <outline text="Giữ lịch sử sáu ADR và tách đề xuất" _id="F14.05a" />
+        </outline>
+        <outline text="Technical Debt" _id="F14.06">
+          <outline text="Ưu tiên worker dài và ranh giới giao dịch, không tách tùy ý." _id="F14.06a" />
+        </outline>
+        <outline text="Documentation" _id="F14.07">
+          <outline text="Gắn kết luận với mã và phép thử" _id="F14.07a" />
+        </outline>
+      </outline>
+      <outline text="15. Kiểm thử và đánh giá · Testing" _id="F15" _note="CÓ BẰNG CHỨNG · Bộ kỹ thuật và báo cáo AI tách riêng. DEV v6 vẫn DEV_FAIL, HELDOUT_LOCKED.">
+        <outline text="Unit Testing" _id="F15.01">
+          <outline text="Kiểm luật giữ sửa tay" _id="F15.01a" />
+        </outline>
+        <outline text="Integration Testing" _id="F15.02">
+          <outline text="Thử giao dịch trên PostgreSQL" _id="F15.02a" />
+        </outline>
+        <outline text="Contract Testing" _id="F15.03">
+          <outline text="Mô phỏng lỗi và số đo nhà cung cấp" _id="F15.03a" />
+        </outline>
+        <outline text="E2E Testing" _id="F15.04">
+          <outline text="Tải PDF và mở nguồn ở phiên khác" _id="F15.04a" />
+        </outline>
+        <outline text="Security Testing" _id="F15.05">
+          <outline text="Thử hai chủ sở hữu tách biệt" _id="F15.05a" />
+        </outline>
+        <outline text="Concurrency Testing" _id="F15.06">
+          <outline text="Mười yêu cầu cùng giữ hạn mức" _id="F15.06a" />
+        </outline>
+        <outline text="Fault Injection" _id="F15.07">
+          <outline text="Dừng worker ngay sau dấu gửi" _id="F15.07a" />
+        </outline>
+        <outline text="Load Testing" _id="F15.08">
+          <outline text="Chưa có SLA. Đo p95 theo số phiên và độ dài tài liệu." _id="F15.08a" />
+        </outline>
+        <outline text="Retrieval Evaluation" _id="F15.09">
+          <outline text="Đo số đoạn đúng tìm được và vị trí kết quả đúng đầu tiên" _id="F15.09a" />
+        </outline>
+        <outline text="Citation Evaluation" _id="F15.10">
+          <outline text="Chấm từng cặp nhận định và đoạn gốc" _id="F15.10a" />
+        </outline>
+        <outline text="Cost Evaluation" _id="F15.11">
+          <outline text="Tính cả truy vấn thất bại" _id="F15.11a" />
+        </outline>
+        <outline text="Kiểm tra quyền" _id="F15.12">
+          <outline text="Thu hồi quyền giữa phiên rồi thử lại qua API." _id="F15.12a" />
+        </outline>
+        <outline text="So sánh phiên bản" _id="F15.13">
+          <outline text="DEV v6 có 300 ca, còn abstain và review. Heldout vẫn khóa." _id="F15.13a" />
+        </outline>
+        <outline text="Kiểm tra AI đa tác vụ" _id="F15.14">
+          <outline text="Luna có báo cáo DEV. Ba model cho mọi tác vụ chưa được nghiệm thu." _id="F15.14a" />
+        </outline>
+      </outline>
+      <outline text="16. Giám sát và MLOps · Vận hành AI" _id="F16" _note="MỘT PHẦN · Có API FinOps, monitoring, MLOps và chat metrics. Chưa có hệ trace phân tán.">
+        <outline text="Docker" _id="F16.01">
+          <outline text="Đóng gói cùng phiên bản mã" _id="F16.01a" />
+        </outline>
+        <outline text="CI/CD" _id="F16.02">
+          <outline text="Chặn phát hành nếu kiểm quyền thất bại" _id="F16.02a" />
+        </outline>
+        <outline text="Cloud Deployment" _id="F16.03">
+          <outline text="Dùng dữ liệu mẫu ở staging" _id="F16.03a" />
+        </outline>
+        <outline text="Monitoring" _id="F16.04">
+          <outline text="Cảnh báo tuổi hàng đợi và lỗi" _id="F16.04a" />
+        </outline>
+        <outline text="Logging" _id="F16.05">
+          <outline text="Loại văn bản nguồn khỏi nhật ký" _id="F16.05a" />
+        </outline>
+        <outline text="Tracing" _id="F16.06">
+          <outline text="Nối API và worker bằng mã thao tác" _id="F16.06a" />
+        </outline>
+        <outline text="Recovery" _id="F16.07">
+          <outline text="Thử phục hồi rồi kiểm tra sổ sử dụng" _id="F16.07a" />
+        </outline>
+        <outline text="Lexora AI · base" _id="F16.08">
+          <outline text="Luna 6.0 · gpt-6-luna. Free chỉ dùng Luna." _id="F16.08a" />
+        </outline>
+        <outline text="Lexora AI Pro · pro" _id="F16.09">
+          <outline text="Terra 6.1 · gpt-6.1-terra. Gói Pro và Ultra." _id="F16.09a" />
+        </outline>
+        <outline text="Lexora AI Ultra · ultra" _id="F16.10">
+          <outline text="Sol 6.2 · gpt-6.2-sol. Chỉ gói Ultra." _id="F16.10a" />
+        </outline>
+        <outline text="Bảng ánh xạ dùng chung" _id="F16.11" _note="Admin kiểm tra tương thích trước khi kích hoạt. Giữ phiên bản của việc đang chạy và đơn giá từng lần gọi.">
+          <outline text="Đổi mã đích cho dịch, hỏi đáp, Agentic RAG và MCP." _id="F16.11a" />
+        </outline>
+        <outline text="MLOps · Đánh giá" _id="F16.12">
+          <outline text="Lưu phiên bản dữ liệu, chỉ dẫn, chỉ mục và kết quả." _id="F16.12a" />
+        </outline>
+        <outline text="Phát hành và phục hồi" _id="F16.13">
+          <outline text="Thử 5%, theo dõi và quay lại bản đã duyệt khi cần." _id="F16.13a" />
+        </outline>
+        <outline text="Giám sát chi phí" _id="F16.14">
+          <outline text="Báo ở 80% ngân sách. Đối soát ngay nếu trừ trùng." _id="F16.14a" />
+        </outline>
+      </outline>
+      <outline text="17. Phân chia công việc · WBS" _id="F17" _note="LỊCH THAM CHIẾU · Nhiều hạng mục Day02 đến Day09 đã gộp sớm. Từ 21/12 ưu tiên gate nghiệm thu.">
+        <outline text="Engineering Tasks" _id="F17.01">
+          <outline text="Xây một luồng PDF hoàn chỉnh" _id="F17.01a" />
+        </outline>
+        <outline text="Dependencies" _id="F17.02">
+          <outline text="Có quyền và ngân sách trước khi gọi AI" _id="F17.02a" />
+        </outline>
+        <outline text="Priorities" _id="F17.03">
+          <outline text="P0 làm MVP, P1 thử Beta, P2 nghiên cứu, P3 mở rộng." _id="F17.03a" />
+        </outline>
+        <outline text="Deliverables" _id="F17.04">
+          <outline text="Bản thử, log và tập câu hỏi có nhãn" _id="F17.04a" />
+        </outline>
+        <outline text="Milestones" _id="F17.05">
+          <outline text="Ngày 5 đọc được, ngày 8 kiểm được nguồn" _id="F17.05a" />
+        </outline>
+        <outline text="Acceptance Criteria" _id="F17.06">
+          <outline text="Chặn demo trực tuyến khi có lỗi cách ly" _id="F17.06a" />
+        </outline>
+      </outline>
+      <outline text="18. Tự chủ trong công việc · Autonomy at Work" _id="F18" _note="CẦN GHI BẰNG CHỨNG · Chốt revision, phạm vi kiểm tra và quyết định dựa trên log. Không suy giờ công từ số dòng.">
+        <outline text="Ownership" _id="F18.01">
+          <outline text="Theo dõi lỗi đến khi có bằng chứng" _id="F18.01a" />
+        </outline>
+        <outline text="Research" _id="F18.02">
+          <outline text="Ghi nguồn và giới hạn suy luận" _id="F18.02a" />
+        </outline>
+        <outline text="Decision Making" _id="F18.03">
+          <outline text="So phương án bằng cùng tiêu chí" _id="F18.03a" />
+        </outline>
+        <outline text="Planning" _id="F18.04">
+          <outline text="Chia việc theo phụ thuộc" _id="F18.04a" />
+        </outline>
+        <outline text="Risk Management" _id="F18.05">
+          <outline text="Cắt số loại PDF nếu chậm" _id="F18.05a" />
+        </outline>
+        <outline text="Verification" _id="F18.06">
+          <outline text="Dùng ca phản chứng trước khi kết luận" _id="F18.06a" />
+        </outline>
+        <outline text="Communication" _id="F18.07">
+          <outline text="Báo rõ phần đã đo và phần còn mở" _id="F18.07a" />
+        </outline>
+        <outline text="Continuous Improvement" _id="F18.08">
+          <outline text="Cập nhật ADR sau khi có số liệu" _id="F18.08a" />
+        </outline>
+      </outline>
+      <outline text="19. Lộ trình sản phẩm · Product Roadmap" _id="F19" _note="ĐÃ ĐIỀU CHỈNH · P0 chốt nghiệm thu. P1 hoàn thiện vận hành. P2 mở rộng công cụ đang có bản giới hạn.">
+        <outline text="Existing Desktop Foundation" _id="F19.01">
+          <outline text="Giữ quy tắc dịch và thư viện Windows" _id="F19.01a" />
+        </outline>
+        <outline text="P0 · Thử trong mười ngày" _id="F19.02">
+          <outline text="Nhiều phần đã có mã. Ưu tiên chốt các gate DEV và heldout." _id="F19.02a" />
+        </outline>
+        <outline text="P1 · Vận hành Beta" _id="F19.03">
+          <outline text="Kiểm tải, khôi phục và quyền trước khi mở" _id="F19.03a" />
+        </outline>
+        <outline text="P1 · Thanh toán" _id="F19.04">
+          <outline text="Chỉ thu phí sau khi đối soát ổn định" _id="F19.04a" />
+        </outline>
+        <outline text="P2 · Tác nhân nghiên cứu" _id="F19.05">
+          <outline text="Graph giới hạn đã có. P2 mở rộng và đánh giá độc lập." _id="F19.05a" />
+        </outline>
+        <outline text="Desktop Enhancement" _id="F19.06">
+          <outline text="Nghiên cứu RAG cục bộ và đồng bộ tự chọn" _id="F19.06a" />
+        </outline>
+        <outline text="P3 · Phục vụ tổ chức" _id="F19.07">
+          <outline text="Tách dữ liệu nhóm, quản lý chi phí và nhiều nhà cung cấp." _id="F19.07a" />
+        </outline>
+        <outline text="P2 · Khám phá tài liệu qua MCP" _id="F19.08">
+          <outline text="Có MCP metadata. P2 mở rộng nguồn và xác minh toàn văn." _id="F19.08a" />
+        </outline>
+        <outline text="Chuyển sang thuê bao" _id="F19.09">
+          <outline text="Ngừng sử dụng khóa cá nhân khi Desktop dùng gói Lexora" _id="F19.09a" />
+        </outline>
+        <outline text="P2 · Agentic RAG" _id="F19.10">
+          <outline text="Graph và checkpoint có mã, còn giới hạn và cờ bật." _id="F19.10a" />
+        </outline>
+        <outline text="Cuối P0 · Demo" _id="F19.11">
+          <outline text="Đăng ký hoặc nhận tài khoản Free, Plus. Chỉ dùng Luna." _id="F19.11a" />
+        </outline>
+        <outline text="Phạm vi toàn Lexora" _id="F19.12">
+          <outline text="Mọi lĩnh vực. Ngành mới dùng cấu hình tổng quát." _id="F19.12a" />
+        </outline>
+      </outline>
+      <outline text="20. Quản lý tri thức" _id="F20" _note="KẾ HOẠCH P2 · Chưa nghiệm thu bảng bằng chứng 20 công trình hoặc đồ thị nghiên cứu toàn văn.">
+        <outline text="Phạm vi tìm kiếm" _id="F20.01">
+          <outline text="Chọn nguồn, notebook hoặc thư viện còn quyền." _id="F20.01a" />
+        </outline>
+        <outline text="Tìm kiếm ngữ nghĩa" _id="F20.02">
+          <outline text="Ghép từ khóa với vector rồi xếp hạng theo câu hỏi." _id="F20.02a" />
+        </outline>
+        <outline text="Từ điển cá nhân" _id="F20.03">
+          <outline text="Ưu tiên bản dịch đã duyệt của notebook hiện tại." _id="F20.03a" />
+        </outline>
+        <outline text="Bộ nhớ AI" _id="F20.04">
+          <outline text="Mặc định tắt. Người đọc chọn mục được lưu và xóa." _id="F20.04a" />
+        </outline>
+        <outline text="Lịch sử nghiên cứu" _id="F20.05">
+          <outline text="Mở lại bộ lọc và các nguồn còn được phép đọc." _id="F20.05a" />
+        </outline>
+        <outline text="Đối chiếu nhiều tài liệu" _id="F20.06">
+          <outline text="Duyệt danh sách bài và dự toán trước khi chạy." _id="F20.06a" />
+        </outline>
+        <outline text="Bảng nghiên cứu" _id="F20.07">
+          <outline text="Mỗi ô có chỉ số, đơn vị, đoạn gốc và trạng thái duyệt." _id="F20.07a" />
+        </outline>
+        <outline text="Khoảng trống nghiên cứu" _id="F20.08">
+          <outline text="Nêu câu hỏi còn mở trong phạm vi đã khảo sát." _id="F20.08a" />
+        </outline>
+        <outline text="Đồ thị tri thức" _id="F20.09">
+          <outline text="Nối bài, khái niệm và dữ liệu bằng quan hệ có nguồn." _id="F20.09a" />
+        </outline>
+        <outline text="Gộp theo DOI" _id="F20.10">
+          <outline text="Giữ các phiên bản, duyệt tên gần giống trước khi gộp." _id="F20.10a" />
+        </outline>
+        <outline text="Xuất trích dẫn" _id="F20.11">
+          <outline text="BibTeX và RIS để trao đổi. APA và IEEE để trình bày." _id="F20.11a" />
+        </outline>
+        <outline text="Thu hồi nguồn" _id="F20.12">
+          <outline text="Kiểm tra lại bảng, đồ thị và bản xuất. Xem C17." _id="F20.12a" />
+        </outline>
+      </outline>
+      <outline text="21. Thanh toán và chi phí" _id="F21" _note="KẾ HOẠCH P1 · Có sổ token. Thanh toán, webhook, hóa đơn và nâng gói tính tiền còn kế hoạch.">
+        <outline text="Đơn hàng và ưu đãi" _id="F21.01">
+          <outline text="Lưu giá, mã giảm, kỳ và tiền phải trả trước khi thu." _id="F21.01a" />
+        </outline>
+        <outline text="Gia hạn tự động" _id="F21.02">
+          <outline text="Chỉ thu khi người dùng đồng ý. Nhắc trước kỳ sau." _id="F21.02a" />
+        </outline>
+        <outline text="Thu thất bại" _id="F21.03">
+          <outline text="Đề xuất 72 giờ cập nhật. Đọc cũ, chưa cấp token mới." _id="F21.03a" />
+        </outline>
+        <outline text="Nâng giữa kỳ" _id="F21.04">
+          <outline text="Tính phần còn lại và cấp chênh lệch một lần. Xem C18." _id="F21.04a" />
+        </outline>
+        <outline text="Hủy gia hạn và hạ gói" _id="F21.05">
+          <outline text="Giữ quyền hết kỳ. Quá dung lượng thì chặn tải mới." _id="F21.05a" />
+        </outline>
+        <outline text="Thông báo từ cổng" _id="F21.06">
+          <outline text="Xác minh chữ ký, loại trùng theo sự kiện và giao dịch." _id="F21.06a" />
+        </outline>
+        <outline text="Chứng từ và đối soát" _id="F21.07">
+          <outline text="So đơn, sổ tiền và báo cáo của cổng theo ngày." _id="F21.07a" />
+        </outline>
+        <outline text="Hoàn tiền và tranh chấp" _id="F21.08">
+          <outline text="Duyệt khoản bù, giữ lịch sử và tránh hoàn hai lần." _id="F21.08a" />
+        </outline>
+        <outline text="Độ phức tạp PDF" _id="F21.09">
+          <outline text="Kiểm tra trang, chữ và OCR trước khi nhận. Xem C19." _id="F21.09a" />
+        </outline>
+        <outline text="Chi phí dự kiến" _id="F21.10">
+          <outline text="Tách token người dùng và ngân sách Lexora hỗ trợ." _id="F21.10a" />
+        </outline>
+        <outline text="Chống lạm dụng" _id="F21.11">
+          <outline text="Xem nhiều tín hiệu và cho phép đề nghị kiểm tra lại." _id="F21.11a" />
+        </outline>
+        <outline text="Ngân sách API" _id="F21.12">
+          <outline text="Báo ở 80%. Chạm trần thì dừng nhận việc mới." _id="F21.12a" />
+        </outline>
+        <outline text="Chi phí bất thường" _id="F21.13">
+          <outline text="So với bảy ngày gần nhất theo tác vụ và phiên bản." _id="F21.13a" />
+        </outline>
+        <outline text="Lãi lỗ theo nhóm" _id="F21.14">
+          <outline text="Trừ biến phí, hỗ trợ Free, nhân sự và chi phí cố định." _id="F21.14a" />
+        </outline>
+      </outline>
+      <outline text="22. Quản trị AI" _id="F22" _note="MỘT PHẦN · Có bảng ánh xạ và MLOps nền. Provider thật còn phụ thuộc cấu hình và quyền model.">
+        <outline text="Kho chỉ dẫn" _id="F22.01">
+          <outline text="Lưu tác vụ, biến, phiên bản, người soạn và duyệt." _id="F22.01a" />
+        </outline>
+        <outline text="Phòng thử nghiệm" _id="F22.02">
+          <outline text="So hai kết quả trên cùng dữ liệu mẫu và ngân sách riêng." _id="F22.02a" />
+        </outline>
+        <outline text="Đánh giá ba mức AI" _id="F22.03">
+          <outline text="Có DEV v6 cho Luna. So ba dòng model còn kế hoạch." _id="F22.03a" />
+        </outline>
+        <outline text="Thử nghiệm A/B" _id="F22.04">
+          <outline text="Giữ nhóm ổn định, chốt chỉ số và cỡ mẫu trước khi chạy." _id="F22.04a" />
+        </outline>
+        <outline text="Phản hồi người đọc" _id="F22.05">
+          <outline text="Chọn nhận định sai và duyệt nội dung được gửi." _id="F22.05a" />
+        </outline>
+        <outline text="Đo lỗi thiếu căn cứ" _id="F22.06">
+          <outline text="Chấm mẫu ngẫu nhiên, kể cả câu chưa ai báo lỗi." _id="F22.06a" />
+        </outline>
+        <outline text="Kiểm tra hồi quy" _id="F22.07">
+          <outline text="Giữ DEV tách heldout. DEV_FAIL, HELDOUT_LOCKED." _id="F22.07a" />
+        </outline>
+        <outline text="Phát hành" _id="F22.08">
+          <outline text="Đạt bộ thử rồi mới mở cho nhóm nhỏ và theo dõi." _id="F22.08a" />
+        </outline>
+        <outline text="Ngừng hỗ trợ" _id="F22.09">
+          <outline text="Lưu ngày hết hạn và danh sách tác vụ cần đổi mã." _id="F22.09a" />
+        </outline>
+        <outline text="Ngắt khẩn cấp" _id="F22.10">
+          <outline text="Dừng theo mô hình, tính năng hoặc nhà cung cấp." _id="F22.10a" />
+        </outline>
+        <outline text="Dịch vụ dự phòng" _id="F22.11">
+          <outline text="Kiểm tra dữ liệu, mức AI, giá và sự đồng ý. Xem C21." _id="F22.11a" />
+        </outline>
+        <outline text="Tiếp tục sau sự cố" _id="F22.12">
+          <outline text="Chốt lô đã gửi trước khi chạy lại. Giữ một lần trừ." _id="F22.12a" />
+        </outline>
+      </outline>
+      <outline text="23. Lộ trình P0 đến P3" _id="F23" _note="ĐÃ ĐIỀU CHỈNH · P0 đã có nhiều mã. MCP và nhiều tác nhân có bản giới hạn, chưa chứng minh P2 hoàn tất.">
+        <outline text="P0 · MVP" _id="F23.01">
+          <outline text="PDF song ngữ, RAG, trích dẫn, hạn mức, ba màn hình." _id="F23.01a" />
+        </outline>
+        <outline text="Kiểm tra P0" _id="F23.02">
+          <outline text="Đúng nguồn, tách người dùng và không trừ trùng." _id="F23.02a" />
+        </outline>
+        <outline text="P1 · Beta" _id="F23.03">
+          <outline text="Thanh toán, quản trị, ngăn lạm dụng, giám sát, MLOps." _id="F23.03a" />
+        </outline>
+        <outline text="Kiểm tra P1" _id="F23.04">
+          <outline text="Khớp sổ tiền, thu hồi quyền và quay lại bản AI cũ." _id="F23.04a" />
+        </outline>
+        <outline text="P2 · Nghiên cứu" _id="F23.05">
+          <outline text="Agentic RAG, MCP, đồ thị và bảng đối chiếu nhiều bài." _id="F23.05a" />
+        </outline>
+        <outline text="Kiểm tra P2" _id="F23.06">
+          <outline text="Truy được nguồn từng ô. Xóa quyền thì ẩn bằng chứng." _id="F23.06a" />
+        </outline>
+        <outline text="P3 · Thương mại" _id="F23.07">
+          <outline text="Nhiều nhà cung cấp, tối ưu chi phí, nhóm và tổ chức." _id="F23.07a" />
+        </outline>
+        <outline text="Kiểm tra P3" _id="F23.08">
+          <outline text="Tách tổ chức, đối soát lãi lỗ và thử chuyển dịch vụ." _id="F23.08a" />
+        </outline>
+        <outline text="Người phụ trách nhóm" _id="F23.09">
+          <outline text="Mời, phân quyền và thu hồi trong màn hình người dùng." _id="F23.09a" />
+        </outline>
+        <outline text="Ngân sách tổ chức" _id="F23.10">
+          <outline text="Kiểm cả mức nhóm và cá nhân, chỉ ghi một lần." _id="F23.10a" />
+        </outline>
+        <outline text="Nhân viên hệ thống" _id="F23.11">
+          <outline text="Hỗ trợ, vận hành, kiểm duyệt, đánh giá và tài chính." _id="F23.11a" />
+        </outline>
+        <outline text="Quản trị viên hệ thống" _id="F23.12">
+          <outline text="Quản lý quyền, mô hình và tính năng theo tổ chức." _id="F23.12a" />
+        </outline>
+        <outline text="Desktop · P0 và P1" _id="F23.13">
+          <outline text="Từ tải thủ công đến cài có kiểm soát. Xem C24 và C25." _id="F23.13a" />
+        </outline>
+        <outline text="Desktop · P2 và P3" _id="F23.14">
+          <outline text="Phân phối từng đợt và vá tài nguyên. Xem C26 và C27." _id="F23.14a" />
+        </outline>
+      </outline>
+      <outline text="24. Dùng thử đa lĩnh vực" _id="F24" _note="CHƯA MỞ CÔNG KHAI · Demo và Production cần cấu hình độc lập. Điều kiện DEV và heldout còn chưa qua.">
+        <outline text="Mọi lĩnh vực" _id="F24.01">
+          <outline text="Web và Desktop dùng cùng quy tắc chọn ngữ cảnh." _id="F24.01a" />
+        </outline>
+        <outline text="Chọn lĩnh vực" _id="F24.02">
+          <outline text="Tự nhận diện, chọn tay, nhập mới hoặc để tổng quát." _id="F24.02a" />
+        </outline>
+        <outline text="Tài liệu liên ngành" _id="F24.03">
+          <outline text="Sửa nghĩa theo đoạn. Giữ nguyên bản đã duyệt." _id="F24.03a" />
+        </outline>
+        <outline text="Tính năng dùng chung" _id="F24.04">
+          <outline text="Dịch, tìm, hỏi, Agentic RAG, MCP và bảng nghiên cứu." _id="F24.04a" />
+        </outline>
+        <outline text="Cần gạt của Admin" _id="F24.05">
+          <outline text="Xác thực lại, xem ảnh hưởng và ghi nhật ký khi đổi." _id="F24.05a" />
+        </outline>
+        <outline text="Đăng ký công khai" _id="F24.06">
+          <outline text="Xác minh email, mặc định Free và vai trò người dùng." _id="F24.06a" />
+        </outline>
+        <outline text="Tài khoản cấp sẵn" _id="F24.07">
+          <outline text="Lời mời dùng một lần, có hạn, cấp Free hoặc Plus." _id="F24.07a" />
+        </outline>
+        <outline text="Free dùng thử" _id="F24.08">
+          <outline text="200.000 token, tối đa ba PDF, dịch hết tệp đã nhận." _id="F24.08a" />
+        </outline>
+        <outline text="Plus dùng thử" _id="F24.09">
+          <outline text="800.000 token, thêm ghi chú và lưu vị trí đọc." _id="F24.09a" />
+        </outline>
+        <outline text="Giới hạn Demo" _id="F24.10">
+          <outline text="Chỉ Luna. Khóa Pro, Ultra, mua gói và công cụ ngoài." _id="F24.10a" />
+        </outline>
+        <outline text="Tách môi trường" _id="F24.11">
+          <outline text="Tài liệu, hàng đợi, phiên và sổ chi phí tách riêng." _id="F24.11a" />
+        </outline>
+        <outline text="Khi kết thúc đợt thử" _id="F24.12">
+          <outline text="Trả kết quả đã nhận. Không tự thu tiền hay chuyển tệp." _id="F24.12a" />
+        </outline>
+      </outline>
+      <outline text="25. Quản lý phiên bản" _id="F25" _note="MỘT PHẦN · Có API releases và dữ liệu phiên bản. Phát hành từng đợt và thu hồi còn kế hoạch.">
+        <outline text="Web và máy chủ" _id="F25.01">
+          <outline text="Gắn mã bản dựng với phiên bản hợp đồng API." _id="F25.01a" />
+        </outline>
+        <outline text="Desktop và trình cập nhật" _id="F25.02">
+          <outline text="Giữ phiên bản, nền tảng, kiến trúc và mã bản dựng." _id="F25.02a" />
+        </outline>
+        <outline text="Dữ liệu" _id="F25.03">
+          <outline text="Kiểm tra bản cũ còn đọc được thư viện sau khi đổi." _id="F25.03a" />
+        </outline>
+        <outline text="Bộ dịch và tài nguyên" _id="F25.04">
+          <outline text="Lưu phiên bản bộ dịch, mô hình cục bộ, OCR và ngôn ngữ." _id="F25.04a" />
+        </outline>
+        <outline text="AI và chính sách" _id="F25.05">
+          <outline text="Lưu ánh xạ, chỉ dẫn, giá, hạn mức và cờ tính năng." _id="F25.05a" />
+        </outline>
+        <outline text="Quy ước phiên bản" _id="F25.06">
+          <outline text="Ba số chỉ thay đổi lớn, tính năng mới và bản sửa lỗi." _id="F25.06a" />
+        </outline>
+        <outline text="Màn Admin" _id="F25.07">
+          <outline text="Chọn gói đã ký, ghi thay đổi và đặt mức hỗ trợ tối thiểu." _id="F25.07a" />
+        </outline>
+        <outline text="Nhân viên" _id="F25.08">
+          <outline text="Xem lỗi, tra phiếu và đề nghị dừng theo quyền." _id="F25.08a" />
+        </outline>
+        <outline text="Kênh phát hành" _id="F25.09">
+          <outline text="Internal, Beta và Stable tách khỏi Demo và Production." _id="F25.09a" />
+        </outline>
+        <outline text="Tùy chọn" _id="F25.10">
+          <outline text="Người dùng có thể bỏ qua hoặc chọn nhắc sau." _id="F25.10a" />
+        </outline>
+        <outline text="Khuyến nghị" _id="F25.11">
+          <outline text="Tải nền khi được phép. Đợi ứng dụng rảnh mới cài." _id="F25.11a" />
+        </outline>
+        <outline text="Bắt buộc" _id="F25.12">
+          <outline text="Chặn dịch vụ bị ảnh hưởng. Giữ đọc cục bộ khi an toàn." _id="F25.12a" />
+        </outline>
+        <outline text="Theo dõi" _id="F25.13">
+          <outline text="Đếm đề nghị, tải, cài, mở lại và kết quả chưa rõ." _id="F25.13a" />
+        </outline>
+        <outline text="Thu hồi" _id="F25.14">
+          <outline text="Admin dừng cấp gói, lưu lý do và phương án sửa chữa." _id="F25.14a" />
+        </outline>
+      </outline>
+      <outline text="26. Cập nhật Desktop" _id="F26" _note="U02 VÀ U03 CÓ MÃ · Desktop tra bản mới và mở trang tải. Chưa tự tải hoặc chạy bộ cài.">
+        <outline text="Điểm xuất phát" _id="F26.01">
+          <outline text="Bộ cài 1.2.0 kiểm tra bản cũ, chưa tự tải bản mới." _id="F26.01a" />
+        </outline>
+        <outline text="P0 · Kiểm tra" _id="F26.02">
+          <outline text="So phiên bản theo số, đúng nền tảng và đúng kênh." _id="F26.02a" />
+        </outline>
+        <outline text="P0 · Tải thủ công" _id="F26.03">
+          <outline text="Xem thay đổi và mở trang chính thức. Thử C24." _id="F26.03a" />
+        </outline>
+        <outline text="P1 · Tải nền" _id="F26.04">
+          <outline text="Đủ chỗ mới tải. Ghi vào vùng tạm và hỗ trợ tiếp tục." _id="F26.04a" />
+        </outline>
+        <outline text="P1 · Xác minh" _id="F26.05">
+          <outline text="Kiểm tra bản kê đã ký, thời hạn, SHA-256 và người ký." _id="F26.05a" />
+        </outline>
+        <outline text="P1 · Cài đặt" _id="F26.06">
+          <outline text="Chờ chốt lô dịch, lưu tiến độ, đóng ứng dụng. Xem C25." _id="F26.06a" />
+        </outline>
+        <outline text="P1 · Xác nhận" _id="F26.07">
+          <outline text="Kiểm tra bản dựng, thư viện và vị trí đọc khi mở lại." _id="F26.07a" />
+        </outline>
+        <outline text="P2 · Chia đợt" _id="F26.08">
+          <outline text="Ví dụ mở Stable theo 5%, 20%, 50% và 100%." _id="F26.08a" />
+        </outline>
+        <outline text="P2 · Tạm dừng" _id="F26.09">
+          <outline text="Chặn gói đã thu hồi trước khi chạy trình cài." _id="F26.09a" />
+        </outline>
+        <outline text="P2 · Phục hồi" _id="F26.10">
+          <outline text="Chỉ quay lại bản còn an toàn và đọc được dữ liệu. C26." _id="F26.10a" />
+        </outline>
+        <outline text="P3 · Tách gói" _id="F26.11">
+          <outline text="Cập nhật riêng OCR, mô hình, phông và ngôn ngữ." _id="F26.11a" />
+        </outline>
+        <outline text="P3 · Bản vá" _id="F26.12">
+          <outline text="Ghép ở vùng tạm rồi kiểm tra toàn bộ kết quả. Xem C27." _id="F26.12a" />
+        </outline>
+        <outline text="P3 · Chỉ mục" _id="F26.13">
+          <outline text="Tạo lại nếu mô hình vector đổi không gian biểu diễn." _id="F26.13a" />
+        </outline>
+        <outline text="P3 · Đo hiệu quả" _id="F26.14">
+          <outline text="So tổng byte thực tế, kể cả lượt tải đầy đủ sau lỗi." _id="F26.14a" />
+        </outline>
+      </outline>
+      <outline text="27. Nhập PDF trên Web" _id="C1" _note="KIỂM THỬ BACKEND · Có upload, checkpoint, lease và idempotency. Kiểm cùng owner và version.">
+        <outline text="01. Tầm nhìn · Đọc tài liệu từ trình duyệt" _id="C1.01">
+          <outline text="02. Nghiệp vụ · Nhận PDF thuộc sổ cá nhân" _id="C1.02">
+            <outline text="03. Chức năng · Tải tệp và theo dõi tiến độ" _id="C1.03">
+              <outline text="04. Ràng buộc · Thử lại vẫn chỉ tạo một phiên bản" _id="C1.04">
+                <outline text="05. Kiến trúc · Tách API khỏi công việc dài" _id="C1.05">
+                  <outline text="06. Phân hệ · Quản lý tài liệu và hàng đợi" _id="C1.06">
+                    <outline text="07. Mô đun · Tiếp nhận, xác thực và lập chỉ mục" _id="C1.07">
+                      <outline text="08. Thành phần · Kho riêng, job và lease" _id="C1.08">
+                        <outline text="09. Công việc · Ghi mốc từng trang, thử dừng worker" _id="C1.09">
+                          <outline text="10. Nghiệm thu · Gửi hai lần, một bản sẵn sàng và tài khoản khác bị chặn" _id="C1.10">
+                            <outline text="Kiểm cả ID bản công bố và quyền mở tệp của B." _id="C1.10a" />
+                          </outline>
+                          <outline text="Dừng sau trang 2, chạy lại và so số trang hoàn tất." _id="C1.09a" />
+                        </outline>
+                        <outline text="Mã lease chặn tiến trình cũ ghi đè kết quả mới." _id="C1.08a" />
+                      </outline>
+                      <outline text="Kiểm kích thước, định dạng và quyền trước khi trích." _id="C1.07a" />
+                    </outline>
+                    <outline text="Kho giữ PDF, worker đọc đúng bản đã kiểm tra." _id="C1.06a" />
+                  </outline>
+                  <outline text="API trả 202 sau khi ghi phiên bản và công việc." _id="C1.05a" />
+                </outline>
+                <outline text="Cùng tệp và cấu hình chỉ sinh một phiên bản." _id="C1.04a" />
+              </outline>
+              <outline text="Chọn PDF, nhận mã việc và xem tiến độ từng trang." _id="C1.03a" />
+            </outline>
+            <outline text="Chỉ chủ sổ xem được PDF và trạng thái công việc." _id="C1.02a" />
+          </outline>
+          <outline text="Người đọc mở lại báo cáo trên thiết bị khác." _id="C1.01a" />
+        </outline>
+      </outline>
+      <outline text="28. Hỏi đáp và trích dẫn" _id="C2" _note="MỘT PHẦN · Có QA và mở vùng nguồn. Ví dụ ô trùng, năm gốc và trang xoay phải kiểm theo đúng fixture.">
+        <outline text="01. Tầm nhìn · Kiểm chứng kết luận tiếng Việt" _id="C2.01">
+          <outline text="02. Nghiệp vụ · Tìm bằng chứng trong bản tiếng Anh" _id="C2.02">
+            <outline text="03. Chức năng · Nhận câu hỏi và trả đoạn có thể mở" _id="C2.03">
+              <outline text="04. Ràng buộc · Giữ đúng quyền và phiên bản khi xoay trang" _id="C2.04">
+                <outline text="05. Kiến trúc · Truy xuất lai có xác minh" _id="C2.05">
+                  <outline text="06. Phân hệ · Nghiên cứu và đọc PDF" _id="C2.06">
+                    <outline text="07. Mô đun · Ghép ngữ cảnh và định vị" _id="C2.07">
+                      <outline text="08. Thành phần · Bản ghi span và lớp tô sáng" _id="C2.08">
+                        <outline text="09. Công việc · Gắn ID với vùng nguồn, thử đổi phiên bản" _id="C2.09">
+                          <outline text="10. Nghiệm thu · Đúng đoạn khi phóng to, từ chối ID bịa hoặc đã thu hồi" _id="C2.10">
+                            <outline text="Nếu thiếu b16, phải nêu chưa xác định được năm." _id="C2.10a" />
+                          </outline>
+                          <outline text="Thử trang xoay 90 độ và hai ô cùng ghi 12%." _id="C2.09a" />
+                        </outline>
+                        <outline text="E2 trỏ tới b16 và b18 của bản v3, giữ cả hai vùng." _id="C2.08a" />
+                      </outline>
+                      <outline text="Chỉ nhận ID nằm trong ngữ cảnh của lần hỏi này." _id="C2.07a" />
+                    </outline>
+                    <outline text="Dịch vụ nghiên cứu cấp ID. Trình đọc tô vùng." _id="C2.06a" />
+                  </outline>
+                  <outline text="Tìm từ khóa và vector, gộp theo đoạn bằng RRF." _id="C2.05a" />
+                </outline>
+                <outline text="Nếu mất quyền, dừng mở kể cả khi đã có mã cũ." _id="C2.04a" />
+              </outline>
+              <outline text="Nhấp trích dẫn để xem bảng tiếng Anh trên trang 7." _id="C2.03a" />
+            </outline>
+            <outline text="Căn cứ gồm cả ô số liệu và tiêu đề năm gốc." _id="C2.02a" />
+          </outline>
+          <outline text="Người đọc cần biết mức giảm 12% so với năm nào." _id="C2.01a" />
+        </outline>
+      </outline>
+      <outline text="29. Tranh chấp hạn mức" _id="C3" _note="KIỂM THỬ BACKEND · PostgreSQL kiểm tranh hạn mức. Gửi lại cùng intent không trừ thêm.">
+        <outline text="01. Tầm nhìn · Minh bạch chi phí AI" _id="C3.01">
+          <outline text="02. Nghiệp vụ · Chỉ cấp tài nguyên trong gói" _id="C3.02">
+            <outline text="03. Chức năng · Mười yêu cầu, mỗi yêu cầu giữ 30 token" _id="C3.03">
+              <outline text="04. Ràng buộc · Có 100 token, chưa hoàn phần dư" _id="C3.04">
+                <outline text="05. Kiến trúc · Giao dịch ngắn trong PostgreSQL" _id="C3.05">
+                  <outline text="06. Phân hệ · AI Gateway và quản lý quyền" _id="C3.06">
+                    <outline text="07. Mô đun · Giữ, đo và quyết toán" _id="C3.07">
+                      <outline text="08. Thành phần · Dòng số dư và khóa chống lặp" _id="C3.08">
+                        <outline text="09. Công việc · Cho mười giao dịch xuất phát đồng thời" _id="C3.09">
+                          <outline text="10. Nghiệm thu · Chấp nhận ba yêu cầu và từ chối bảy" _id="C3.10">
+                            <outline text="Trước khi tính phí, cả hai cùng thấy còn 10 token." _id="C3.10a" />
+                          </outline>
+                          <outline text="Chờ đủ mười kết quả giữ chỗ rồi mới tính phí." _id="C3.09a" />
+                        </outline>
+                        <outline text="Khóa theo tài khoản và mã, đổi nội dung trả 409." _id="C3.08a" />
+                      </outline>
+                      <outline text="Sau đó, nếu dùng 18 trong 30, trả lại 12 token." _id="C3.07a" />
+                    </outline>
+                    <outline text="Lấy danh tính từ phiên, không cấp số dư riêng theo thiết bị." _id="C3.06a" />
+                  </outline>
+                  <outline text="Khóa cùng thứ tự, ghi sổ trước khi gọi bên ngoài." _id="C3.05a" />
+                </outline>
+                <outline text="Cùng kỳ và đủ chỗ chạy đồng thời." _id="C3.04a" />
+              </outline>
+              <outline text="Năm yêu cầu từ Web và năm từ Desktop, khác mã thao tác." _id="C3.03a" />
+            </outline>
+            <outline text="Gói hết hạn hoặc sai mô hình phải bị chặn." _id="C3.02a" />
+          </outline>
+          <outline text="Web và Desktop cùng thấy 100 token của một tài khoản." _id="C3.01a" />
+        </outline>
+      </outline>
+      <outline text="30. Tài liệu ngoại tuyến" _id="C4" _note="DESKTOP · Desktop dịch ngoại tuyến và sao lưu. Gói mới cần nghiệm thu riêng.">
+        <outline text="01. Tầm nhìn · Đọc tài liệu nhạy cảm" _id="C4.01">
+          <outline text="02. Nghiệp vụ · Giữ PDF trong máy cá nhân" _id="C4.02">
+            <outline text="03. Chức năng · Nhập bản quét và xuất bản dịch" _id="C4.03">
+              <outline text="04. Ràng buộc · Ngắt Internet, đã có model và OCR" _id="C4.04">
+                <outline text="05. Kiến trúc · Chỉ cho phép bộ xử lý cục bộ" _id="C4.05">
+                  <outline text="06. Phân hệ · Thư viện và dịch trên Windows" _id="C4.06">
+                    <outline text="07. Mô đun · Trích chữ, dịch và lưu hiệu đính" _id="C4.07">
+                      <outline text="08. Thành phần · Tesseract, VinAI và kho JSON" _id="C4.08">
+                        <outline text="09. Công việc · Chặn kết nối ngoài, ghi nhận lần thử gửi" _id="C4.09">
+                          <outline text="10. Nghiệm thu · Mở lại bản sửa, không gửi nội dung và không trừ hạn mức cloud" _id="C4.10">
+                            <outline text="Kiểm log kết nối, sổ cloud và bản ZIP phục hồi." _id="C4.10a" />
+                          </outline>
+                          <outline text="Kiểm riêng bản chuyển tiếp có lưu khóa API cá nhân." _id="C4.09a" />
+                        </outline>
+                        <outline text="Giữ PDF gốc, JSON của trang và phiên bản sửa." _id="C4.08a" />
+                      </outline>
+                      <outline text="Tra hiệu đính trước bộ nhớ dịch và suy luận." _id="C4.07a" />
+                    </outline>
+                    <outline text="Thư viện cá nhân tách khỏi tài khoản trực tuyến." _id="C4.06a" />
+                  </outline>
+                  <outline text="Bộ chọn chỉ cấp quyền cho mô hình trên máy." _id="C4.05a" />
+                </outline>
+                <outline text="Thiếu OCR thì báo thiếu, không chuyển lên cloud." _id="C4.04a" />
+              </outline>
+              <outline text="Chọn tệp, nhận dạng chữ, sửa đoạn và xuất PDF." _id="C4.03a" />
+            </outline>
+            <outline text="Chế độ cục bộ phải dùng được khi đã ngắt mạng." _id="C4.02a" />
+          </outline>
+          <outline text="Người dùng chọn bản quét cần giữ trên máy." _id="C4.01a" />
+        </outline>
+      </outline>
+      <outline text="31. Tìm bài báo qua MCP · P2" _id="C5" _note="MCP GIỚI HẠN · Tra DOI và tiêu đề đã có. Xác minh toàn văn và thư viện nghiên cứu thuộc P2.">
+        <outline text="01. Tầm nhìn · Khám phá nghiên cứu ngoài thư viện" _id="C5.01">
+          <outline text="02. Nghiệp vụ · Đánh giá nguồn trước khi lưu" _id="C5.02">
+            <outline text="03. Chức năng · Tìm kiếm, lọc theo năm và chọn bài" _id="C5.03">
+              <outline text="04. Ràng buộc · Giới hạn dữ liệu gửi ra ngoài" _id="C5.04">
+                <outline text="05. Kiến trúc · Kết nối công cụ chỉ đọc qua MCP" _id="C5.05">
+                  <outline text="06. Phân hệ · Tìm tài liệu và quản lý notebook" _id="C5.06">
+                    <outline text="07. Mô đun · Kiểm đầu vào và chuẩn hóa kết quả" _id="C5.07">
+                      <outline text="08. Thành phần · Công cụ search_papers và get_work" _id="C5.08">
+                        <outline text="09. Công việc · Thử DOI trùng, bài thiếu PDF và lỗi dịch vụ" _id="C5.09">
+                          <outline text="10. Nghiệm thu · Chỉ lưu nguồn đã chọn, chặn trích dẫn thiếu căn cứ" _id="C5.10">
+                            <outline text="Có DOI vẫn cần toàn văn để dẫn đúng trang." _id="C5.10a" />
+                          </outline>
+                          <outline text="Dùng dữ liệu mẫu, kiểm cả nội dung gửi đi." _id="C5.09a" />
+                        </outline>
+                        <outline text="Tra từ khóa trước, sau đó xác minh DOI đã chọn." _id="C5.08a" />
+                      </outline>
+                      <outline text="Gộp DOI trùng, giữ đường dẫn đến bản ghi gốc." _id="C5.07a" />
+                    </outline>
+                    <outline text="Tra cứu bên ngoài tách khỏi bước lưu vào sổ." _id="C5.06a" />
+                  </outline>
+                  <outline text="Máy chủ MCP của Lexora tra cứu API Crossref." _id="C5.05a" />
+                </outline>
+                <outline text="Loại PDF riêng, ghi chú và lịch sử trò chuyện." _id="C5.04a" />
+              </outline>
+              <outline text="Người đọc duyệt từ khóa trước khi gửi." _id="C5.03a" />
+            </outline>
+            <outline text="Xem nhan đề, tác giả, năm, DOI và nơi công bố." _id="C5.02a" />
+          </outline>
+          <outline text="Tìm bài về dịch máy cho tài liệu song ngữ." _id="C5.01a" />
+        </outline>
+      </outline>
+      <outline text="32. Hiệu đính trên hai thiết bị · P1" _id="C6" _note="KẾ HOẠCH · Hiệu đính Web nhiều thiết bị chưa có bằng chứng đủ cho kịch bản này.">
+        <outline text="01. Tầm nhìn · Giữ công sức hiệu đính" _id="C6.01">
+          <outline text="02. Nghiệp vụ · Tránh ghi đè phần đã sửa" _id="C6.02">
+            <outline text="03. Chức năng · So sánh hai bản khi lưu bị xung đột" _id="C6.03">
+              <outline text="04. Ràng buộc · Chỉ lưu khi bản gốc còn hiện hành" _id="C6.04">
+                <outline text="05. Kiến trúc · Ghi có điều kiện trong một giao dịch" _id="C6.05">
+                  <outline text="06. Phân hệ · Trình đọc và dịch vụ bản dịch" _id="C6.06">
+                    <outline text="07. Mô đun · Quản lý phiên bản và đối chiếu nội dung" _id="C6.07">
+                      <outline text="08. Thành phần · Mã đoạn và phiên bản kỳ vọng" _id="C6.08">
+                        <outline text="09. Công việc · Gửi hai lần lưu từ cùng phiên bản 4" _id="C6.09">
+                          <outline text="10. Nghiệm thu · Chỉ có một bản 5, bản nháp còn lại vẫn đọc được" _id="C6.10">
+                            <outline text="Sau khi người đọc xác nhận mới tạo bản 6." _id="C6.10a" />
+                          </outline>
+                          <outline text="Thử theo cả hai thứ tự và kiểm tra lịch sử sửa." _id="C6.09a" />
+                        </outline>
+                        <outline text="Phản hồi 409 cho biết cần đối chiếu lại bản sửa." _id="C6.08a" />
+                      </outline>
+                      <outline text="Đọc bản mới nhất sau khi nhận mã xung đột." _id="C6.07a" />
+                    </outline>
+                    <outline text="Trình đọc giữ nháp, máy chủ kiểm quyền và phiên bản." _id="C6.06a" />
+                  </outline>
+                  <outline text="So chủ, mã đoạn và phiên bản trước khi ghi." _id="C6.05a" />
+                </outline>
+                <outline text="Lần lưu đầu tạo bản 5. Yêu cầu dựa trên bản 4 đã cũ." _id="C6.04a" />
+              </outline>
+              <outline text="Máy thứ hai giữ bản nháp để người đọc đối chiếu." _id="C6.03a" />
+            </outline>
+            <outline text="Người đọc cần biết nội dung nào đã thay đổi." _id="C6.02a" />
+          </outline>
+          <outline text="Hai thiết bị cùng mở bản dịch số 4 của một đoạn." _id="C6.01a" />
+        </outline>
+      </outline>
+      <outline text="33. Mất kết nối khi AI đang trả lời" _id="C7" _note="KIỂM THỬ BACKEND · Có UNKNOWN, khôi phục trạng thái và SSE theo ID. Không tự gửi lại yêu cầu đã dispatch.">
+        <outline text="01. Tầm nhìn · Tiếp tục theo dõi mà không trả phí hai lần" _id="C7.01">
+          <outline text="02. Nghiệp vụ · Ghi đúng tài nguyên đã tiêu thụ" _id="C7.02">
+            <outline text="03. Chức năng · Mở lại trạng thái theo mã thao tác" _id="C7.03">
+              <outline text="04. Ràng buộc · Không tự tạo một lần suy luận mới" _id="C7.04">
+                <outline text="05. Kiến trúc · Tách vòng đời thao tác khỏi kết nối SSE" _id="C7.05">
+                  <outline text="06. Phân hệ · AI Gateway và dịch vụ đo sử dụng" _id="C7.06">
+                    <outline text="07. Mô đun · Khôi phục sự kiện và quyết toán" _id="C7.07">
+                      <outline text="08. Thành phần · Mã thao tác, mã lần gọi và sổ sử dụng" _id="C7.08">
+                        <outline text="09. Công việc · Ngắt mạng, mở lại và gửi trùng số đo" _id="C7.09">
+                          <outline text="10. Nghiệm thu · Chốt 18, trả 12 và không gọi lại mô hình" _id="C7.10">
+                            <outline text="Nếu chưa có số đo, cả hai thiết bị cùng báo chờ đối soát." _id="C7.10a" />
+                          </outline>
+                          <outline text="Ví dụ giữ 30 token, xác nhận đã dùng 18 token." _id="C7.09a" />
+                        </outline>
+                        <outline text="Bản ghi đã xử lý không được cộng lần thứ hai." _id="C7.08a" />
+                      </outline>
+                      <outline text="Chỉ tính phần tăng của số đo tích lũy." _id="C7.07a" />
+                    </outline>
+                    <outline text="Yêu cầu dừng mô hình và tiếp nhận số đo đến muộn." _id="C7.06a" />
+                  </outline>
+                  <outline text="Kênh truyền có thể đóng trước khi biết chi phí." _id="C7.05a" />
+                </outline>
+                <outline text="Phải kiểm quyền trước khi trả lại dữ liệu cũ." _id="C7.04a" />
+              </outline>
+              <outline text="Người đọc thấy phần đã dùng và phần chờ đối soát." _id="C7.03a" />
+            </outline>
+            <outline text="Mất mạng chưa đủ để kết luận chi phí bằng 0." _id="C7.02a" />
+          </outline>
+          <outline text="Tab đóng sau khi nhận một phần câu trả lời." _id="C7.01a" />
+        </outline>
+      </outline>
+      <outline text="34. Thu hồi nguồn khi đang hỏi" _id="C8" _note="KIỂM THỬ BACKEND · Có thu hồi trước, trong và sau trả lời. Phạm vi theo các ca đã đặt.">
+        <outline text="01. Tầm nhìn · Tôn trọng quyết định xóa nguồn" _id="C8.01">
+          <outline text="02. Nghiệp vụ · Ngăn sử dụng tiếp dữ liệu đã thu hồi" _id="C8.02">
+            <outline text="03. Chức năng · Dừng công bố câu trả lời phụ thuộc nguồn" _id="C8.03">
+              <outline text="04. Ràng buộc · Kiểm cả câu trả lời và trích dẫn đã lưu" _id="C8.04">
+                <outline text="05. Kiến trúc · Kiểm lại quyền trước khi gửi và công bố" _id="C8.05">
+                  <outline text="06. Phân hệ · Quản lý tài liệu và dịch vụ nghiên cứu" _id="C8.06">
+                    <outline text="07. Mô đun · Thu hồi quyền và vô hiệu hóa bộ nhớ đệm" _id="C8.07">
+                      <outline text="08. Thành phần · Mã phiên bản và dấu thu hồi" _id="C8.08">
+                        <outline text="09. Công việc · Xóa sau truy xuất, trước khi trả kết quả" _id="C8.09">
+                          <outline text="10. Nghiệm thu · Ẩn kết quả bị ảnh hưởng, chặn mở vùng đã xóa" _id="C8.10">
+                            <outline text="Đối soát riêng phần chi phí đã phát sinh." _id="C8.10a" />
+                          </outline>
+                          <outline text="Thử mở trích dẫn qua phiên cũ và phiên mới." _id="C8.09a" />
+                        </outline>
+                        <outline text="Truy ngược từ phiên bản tới đoạn, vector và ghi chú." _id="C8.08a" />
+                      </outline>
+                      <outline text="Chặn truy vấn từ phiên cũ trước khi dọn tệp." _id="C8.07a" />
+                    </outline>
+                    <outline text="Bộ xử lý nền dọn các bản dẫn xuất theo lịch." _id="C8.06a" />
+                  </outline>
+                  <outline text="Gắn truy vấn với phiên bản và trạng thái thu hồi." _id="C8.05a" />
+                </outline>
+                <outline text="Đoạn đã gửi ra ngoài cần xử lý theo chính sách lưu." _id="C8.04a" />
+              </outline>
+              <outline text="Báo nguồn đã thay đổi và cho chọn lại tài liệu." _id="C8.03a" />
+            </outline>
+            <outline text="Chặn đọc và ngừng cấp liên kết mới ngay khi xóa." _id="C8.02a" />
+          </outline>
+          <outline text="Người dùng xóa PDF sau khi hệ thống tìm thấy đoạn." _id="C8.01a" />
+        </outline>
+      </outline>
+      <outline text="35. Token khi dịch PDF 100 trang" _id="C9" _note="ƯỚC LƯỢNG · 100 trang là dữ liệu giả định. Token thực lấy từ usage của từng attempt.">
+        <outline text="01. Tầm nhìn · Biết trước hạn mức cần để dịch" _id="C9.01">
+          <outline text="02. Nghiệp vụ · Mỗi token đầu vào hoặc đầu ra tính một lần" _id="C9.02">
+            <outline text="03. Chức năng · Xem dự toán rồi xác nhận" _id="C9.03" _note="Nếu còn 125.000 token, tài khoản thiếu 10.000 so với trần. Có thể chọn 20 lô bằng nhau và giữ 108.000 token trước khi dịch.">
+              <outline text="04. Ràng buộc · Chỉ dịch văn bản cần thiết" _id="C9.04">
+                <outline text="05. Kiến trúc · Chia 25 lô và dùng chung AI Gateway" _id="C9.05">
+                  <outline text="06. Phân hệ · Ước lượng đầu ra theo cặp ngôn ngữ" _id="C9.06" _note="Giả sử một lô chứa 2.000 token nguồn và 200 token bổ sung. Ba tệp 100 trang có 20.000, 50.000 hoặc 80.000 token nguồn cho dự toán lần lượt là 48.000, 120.000 hoặc 192.000 token. Hệ số 1,3 chỉ dùng để minh họa.">
+                    <outline text="07. Mô đun · Giữ trước theo trần đầu ra" _id="C9.07">
+                      <outline text="08. Thành phần · Sổ token theo tài khoản và kỳ" _id="C9.08">
+                        <outline text="09. Công việc · Cộng số đo của 25 lô, loại bản ghi trùng" _id="C9.09" _note="Nếu đã xác nhận dừng sau 10 lô với 22.000 token vào và 26.000 ra, trừ 48.000, trả 87.000 và còn 152.000. Chờ đối soát nếu chưa đủ số đo.">
+                          <outline text="10. Nghiệm thu · Trừ 120.000, trả lại 15.000 token" _id="C9.10" _note="Nếu đầu ra chỉ có 60.000 token, thực trừ 115.000, trả 20.000 và còn 85.000. Khi mở lại bản dịch có sẵn mà không gọi mô hình, không trừ thêm.">
+                            <outline text="Còn 80.000 token. Mở lại tệp không trừ thêm." _id="C9.10a" />
+                          </outline>
+                          <outline text="Nếu đầu ra đúng dự toán, trừ 55.000 cộng 65.000." _id="C9.09a" />
+                        </outline>
+                        <outline text="Trong khi dịch, Web và Desktop còn 65.000 token." _id="C9.08a" />
+                      </outline>
+                      <outline text="55.000 cộng 25 lần 3.200 bằng 135.000 token." _id="C9.07a" />
+                    </outline>
+                    <outline text="Giả sử 50.000 nhân 1,3 bằng 65.000 token." _id="C9.06a" />
+                  </outline>
+                  <outline text="Mỗi lô thêm 200 token. Đầu vào là 55.000." _id="C9.05a" />
+                </outline>
+                <outline text="50.000 token nguồn sau khi bỏ đoạn đã có bản dịch." _id="C9.04a" />
+              </outline>
+              <outline text="Dự kiến 120.000 token, tối đa 135.000." _id="C9.03a" />
+            </outline>
+            <outline text="Không thu thêm theo trang hay theo lần gọi API." _id="C9.02a" />
+          </outline>
+          <outline text="Người đọc chọn 100 trang, còn 200.000 token." _id="C9.01a" />
+        </outline>
+      </outline>
+      <outline text="36. Chi phí API và giá thuê bao" _id="C10" _note="ĐỀ XUẤT GIÁ · Giá và điểm hòa vốn ngày 18/12. Chưa có dịch vụ thuê bao đang thu tiền.">
+        <outline text="01. Tầm nhìn · Giá bán cần bù chi phí mỗi tháng" _id="C10.01">
+          <outline text="02. Nghiệp vụ · Phân biệt token với tiền API" _id="C10.02" _note="Giá chuẩn ngày 18/12/2026, tỷ giá dự trù 27.000 đồng/USD. Xem https://developers.openai.com/api/docs/pricing">
+            <outline text="03. Chức năng · Xem chi phí một PDF 100 trang" _id="C10.03" _note="55.000 token vào và 65.000 token ra. Lexora AI Pro tốn 10.260 đồng, Lexora AI Ultra tốn 20.520 đồng.">
+              <outline text="04. Ràng buộc · Hạn mức con nằm trong tổng gói" _id="C10.04">
+                <outline text="05. Kiến trúc · Lưu số đo và giá mỗi lần gọi" _id="C10.05" _note="Theo thứ tự Plus, Pro và Ultra. Free dùng đủ tốn 1.710 đồng trước khi bù phần vượt.">
+                  <outline text="06. Phân hệ · Tách API, vận hành và thanh toán" _id="C10.06" _note="Dự trù vận hành cho Free 1.000, Plus 4.000, Pro 10.000 và Ultra 35.000 đồng mỗi tháng.">
+                    <outline text="07. Mô đun · Lấy giá bán trừ biến phí từng gói" _id="C10.07">
+                      <outline text="08. Thành phần · Nhóm sáu Plus, ba Pro, một Ultra" _id="C10.08" _note="Gồm 2,71 triệu cho Free và 3 triệu cố định.">
+                        <outline text="09. Công việc · So sánh ba mức tiêu thụ token" _id="C10.09" _note="Dùng một phần, dùng đủ như C9 và cận chi phí đầu ra. Thêm 15 triệu tiền công cần 350 khách khi dùng đủ.">
+                          <outline text="10. Nghiệm thu · 100 khách còn dư 230.500 đồng" _id="C10.10" _note="Doanh thu 9,8 triệu, API 4.189.500 đồng. Phần hỗ trợ Free tính riêng ở C11.">
+                            <outline text="Thêm 15 triệu tiền công cần 350 khách trả phí." _id="C10.10a" />
+                          </outline>
+                          <outline text="Hòa vốn ở 70, 100 hoặc 150 khách trả phí." _id="C10.09a" />
+                        </outline>
+                        <outline text="Mỗi nhóm góp 594.050 đồng. Cần bù 5,71 triệu." _id="C10.08a" />
+                      </outline>
+                      <outline text="Còn 26.210, 59.255 và 259.025 đồng mỗi khách." _id="C10.07a" />
+                    </outline>
+                    <outline text="Dự phòng 5% doanh thu cho phí và hoàn tiền." _id="C10.06a" />
+                  </outline>
+                  <outline text="Phí API lần lượt là 6.840, 24.795 và 132.525 đồng." _id="C10.05a" />
+                </outline>
+                <outline text="Xem F03.09 và F03.10 để kiểm tra từng mô hình." _id="C10.04a" />
+              </outline>
+              <outline text="Lexora AI tốn 0,038 USD, khoảng 1.026 đồng." _id="C10.03a" />
+            </outline>
+            <outline text="Lexora AI tốn 8.550 đồng mỗi triệu token như C9." _id="C10.02a" />
+          </outline>
+          <outline text="Plus 39.000, Pro 99.000, Ultra 449.000 đồng." _id="C10.01a" />
+        </outline>
+      </outline>
+      <outline text="37. Free · Tải PDF và dịch hết tệp" _id="C11" _note="CHÍNH SÁCH CÓ MÃ · Ba PDF và trợ cấp có điều kiện. Áp dụng trần ngân sách trước khi nhận việc.">
+        <outline text="01. Tầm nhìn · Không để người đọc nhận bản dịch dở" _id="C11.01">
+          <outline text="02. Nghiệp vụ · Còn token và chưa đủ ba lượt tải" _id="C11.02">
+            <outline text="03. Chức năng · Cho phép nhận tệp thứ hai" _id="C11.03">
+              <outline text="04. Ràng buộc · Hoàn tất đúng tệp đang dịch" _id="C11.04">
+                <outline text="05. Kiến trúc · Kiểm tra lượt và token trên máy chủ" _id="C11.05">
+                  <outline text="06. Phân hệ · Tách phần Lexora chi trả" _id="C11.06" _note="Phần hỗ trợ dự toán 342 đồng theo tỷ lệ C9. Không thu tiền hoặc trừ vào kỳ sau.">
+                    <outline text="07. Mô đun · Ghi nhận tệp hợp lệ đúng một lần" _id="C11.07">
+                      <outline text="08. Thành phần · Khóa theo tài khoản, kỳ và tác vụ" _id="C11.08">
+                        <outline text="09. Công việc · Thử bằng, vượt và hết ba lượt" _id="C11.09" _note="Nếu tệp đầu dùng đúng 200.000 hoặc vượt tới 260.000, hoàn tất bản dịch rồi chặn tệp thứ hai.">
+                          <outline text="10. Nghiệm thu · Dịch xong, còn 0, chặn tải thêm" _id="C11.10">
+                            <outline text="Gợi ý Plus, Pro, Ultra hoặc chờ tháng sau." _id="C11.10a" />
+                          </outline>
+                          <outline text="Ba tệp 40.000 vẫn chặn tệp thứ tư dù còn token." _id="C11.09a" />
+                        </outline>
+                        <outline text="Hai máy cùng tải phải kiểm tra lại lần lượt." _id="C11.08a" />
+                      </outline>
+                      <outline text="Gửi lại cùng mã không tốn lượt. Xóa không hoàn." _id="C11.07a" />
+                    </outline>
+                    <outline text="Dùng 80.000 còn lại và hỗ trợ thêm 40.000." _id="C11.06a" />
+                  </outline>
+                  <outline text="Web và Desktop cùng dùng một bộ đếm theo kỳ." _id="C11.05a" />
+                </outline>
+                <outline text="Không áp dụng cho hỏi đáp mới hoặc dịch lại." _id="C11.04a" />
+              </outline>
+              <outline text="Tệp thứ hai cũng cần 120.000 token." _id="C11.03a" />
+            </outline>
+            <outline text="Tệp đầu dùng 120.000, còn 80.000 và hai lượt." _id="C11.02a" />
+          </outline>
+          <outline text="Free chỉ dùng Lexora AI với 200.000 token/tháng." _id="C11.01a" />
+        </outline>
+      </outline>
+      <outline text="38. Khôi phục hàng đợi dịch" _id="C12" _note="KIỂM THỬ BACKEND · Có worker checkpoint và lease. Phải giữ bút toán của lô đã gửi.">
+        <outline text="01. Tầm nhìn · Người đọc nhận bản dịch đúng hạn" _id="C12.01">
+          <outline text="02. Nghiệp vụ · Đo từ lúc công việc sẵn sàng" _id="C12.02">
+            <outline text="03. Chức năng · Xem tuổi hàng đợi và số việc tồn" _id="C12.03">
+              <outline text="04. Ràng buộc · Chờ quá 120 giây liên tục 5 phút" _id="C12.04">
+                <outline text="05. Kiến trúc · Tách tín hiệu theo từng dịch vụ" _id="C12.05">
+                  <outline text="06. Phân hệ · Nhân viên trực xác nhận sự cố" _id="C12.06">
+                    <outline text="07. Mô đun · Khôi phục việc chưa gửi" _id="C12.07">
+                      <outline text="08. Thành phần · Giữ mã công việc và từng lô" _id="C12.08">
+                        <outline text="09. Công việc · Đo lại sau khi phục hồi" _id="C12.09">
+                          <outline text="10. Nghiệm thu · Đóng sự cố sau khi đối soát" _id="C12.10">
+                            <outline text="Mỗi lô chỉ trừ một lần, lưu nguyên nhân và cách xử lý." _id="C12.10a" />
+                          </outline>
+                          <outline text="Dưới 60 giây liên tục 5 phút và số việc tồn giảm." _id="C12.09a" />
+                        </outline>
+                        <outline text="Không ghi nợ hai lần cho cùng kết quả." _id="C12.08a" />
+                      </outline>
+                      <outline text="Lô đã gửi phải đối soát trước khi thử lại." _id="C12.07a" />
+                    </outline>
+                    <outline text="Kiểm tra kết nối và giới hạn nhà cung cấp." _id="C12.06a" />
+                  </outline>
+                  <outline text="Theo dõi API, worker và Gateway." _id="C12.05a" />
+                </outline>
+                <outline text="Gửi một cảnh báo nếu đến 9 giờ 05 vẫn quá ngưỡng." _id="C12.04a" />
+              </outline>
+              <outline text="Nhân viên trực xem số worker còn nhận việc." _id="C12.03a" />
+            </outline>
+            <outline text="Việc lâu nhất đã chờ 130 giây lúc 9 giờ." _id="C12.02a" />
+          </outline>
+          <outline text="Mô hình nhanh nhưng tệp chưa bắt đầu dịch." _id="C12.01a" />
+        </outline>
+      </outline>
+      <outline text="39. Đổi phiên bản mô hình" _id="C13" _note="MỘT PHẦN · Có bảng ánh xạ có revision. Nghiệm thu model trước khi kích hoạt cần bổ sung.">
+        <outline text="01. Tầm nhìn · Đổi phiên bản mà vẫn giữ tên hiển thị" _id="C13.01">
+          <outline text="02. Nghiệp vụ · Quản trị viên chọn mã đích mới" _id="C13.02">
+            <outline text="03. Chức năng · Xem phạm vi ảnh hưởng" _id="C13.03">
+              <outline text="04. Ràng buộc · Đủ khả năng, quyền và đơn giá" _id="C13.04">
+                <outline text="05. Kiến trúc · Lưu cấu hình theo phiên bản" _id="C13.05">
+                  <outline text="06. Phân hệ · Đánh giá cùng dữ liệu và chỉ dẫn" _id="C13.06">
+                    <outline text="07. Mô đun · So sánh với ngưỡng 95%" _id="C13.07">
+                      <outline text="08. Thành phần · Chặn phát hành và lưu kết quả" _id="C13.08">
+                        <outline text="09. Công việc · Thử lại sau khi sửa" _id="C13.09">
+                          <outline text="10. Nghiệm thu · Kiểm tra cả đường quay lại" _id="C13.10">
+                            <outline text="Giữ giá lịch sử, dùng bản đã duyệt cho việc mới." _id="C13.10a" />
+                          </outline>
+                          <outline text="Chỉ mở thử 5% khi mọi tiêu chí đều đạt." _id="C13.09a" />
+                        </outline>
+                        <outline text="Cấu hình hiện tại vẫn phục vụ người dùng." _id="C13.08a" />
+                      </outline>
+                      <outline text="Bản thử chỉ đúng 18 trong 20, tức 90%." _id="C13.07a" />
+                    </outline>
+                    <outline text="Bản cũ dẫn đúng 20 trong 20 trích dẫn." _id="C13.06a" />
+                  </outline>
+                  <outline text="Công việc đang chạy giữ nguyên bản ban đầu." _id="C13.05a" />
+                </outline>
+                <outline text="Thiếu một điều kiện thì dừng." _id="C13.04a" />
+              </outline>
+              <outline text="Dịch, hỏi đáp, Agentic RAG và trợ lý MCP." _id="C13.03a" />
+            </outline>
+            <outline text="Dòng khởi điểm là Terra 6.1, mã gpt-6.1-terra." _id="C13.02a" />
+          </outline>
+          <outline text="Người dùng vẫn chọn Lexora AI Pro." _id="C13.01a" />
+        </outline>
+      </outline>
+      <outline text="40. Đình chỉ và khôi phục" _id="C14" _note="KIỂM THỬ QUYỀN · Có đình chỉ, khôi phục và grant Staff. Không tự mở quyền nguồn cho Admin.">
+        <outline text="01. Tầm nhìn · Bảo vệ tài khoản mà vẫn giữ dữ liệu" _id="C14.01">
+          <outline text="02. Nghiệp vụ · Phân biệt hai cách chặn" _id="C14.02">
+            <outline text="03. Chức năng · Xác nhận người và lý do" _id="C14.03">
+              <outline text="04. Ràng buộc · Bảo vệ quản trị viên cuối cùng" _id="C14.04">
+                <outline text="05. Kiến trúc · Máy chủ thu hồi phiên" _id="C14.05">
+                  <outline text="06. Phân hệ · Kiểm tra lại trước khi gửi từng lô" _id="C14.06">
+                    <outline text="07. Mô đun · Vô hiệu hóa khi đang đình chỉ" _id="C14.07">
+                      <outline text="08. Thành phần · Ghi nhật ký thay đổi" _id="C14.08">
+                        <outline text="09. Công việc · Khôi phục và đăng nhập lại" _id="C14.09">
+                          <outline text="10. Nghiệm thu · Chỉ phiên mới hoạt động" _id="C14.10">
+                            <outline text="Giữ số dư và lượt tải theo kỳ, không xóa tài liệu." _id="C14.10a" />
+                          </outline>
+                          <outline text="Thử lại cả phiên cũ và phiên mới." _id="C14.09a" />
+                        </outline>
+                        <outline text="Lưu người thao tác, lý do, thời điểm và trạng thái." _id="C14.08a" />
+                      </outline>
+                      <outline text="Hủy lịch tự mở khi hết thời hạn cũ." _id="C14.07a" />
+                    </outline>
+                    <outline text="Dừng lô chưa gửi và đối soát lô đã gửi." _id="C14.06a" />
+                  </outline>
+                  <outline text="Chặn cả hai thiết bị khi gọi dịch vụ trực tuyến." _id="C14.05a" />
+                </outline>
+                <outline text="Từ chối lệnh khiến hệ thống mất quyền quản trị." _id="C14.04a" />
+              </outline>
+              <outline text="Quản trị viên xác thực lại trước khi thực hiện." _id="C14.03a" />
+            </outline>
+            <outline text="Đình chỉ có hạn. Vô hiệu hóa cần người mở lại." _id="C14.02a" />
+          </outline>
+          <outline text="Người dùng đang mở Web và Desktop." _id="C14.01a" />
+        </outline>
+      </outline>
+      <outline text="41. Dùng AI cho bốn tác vụ" _id="C15" _note="MỘT PHẦN · Dịch, QA và Chat dùng gateway. Chưa thử ba model thật cho mọi tác vụ.">
+        <outline text="01. Tầm nhìn · Giữ lựa chọn AI khi đổi tính năng" _id="C15.01">
+          <outline text="02. Nghiệp vụ · Dùng chung hạn mức theo tháng" _id="C15.02">
+            <outline text="03. Chức năng · Dịch đoạn rồi hỏi theo nguồn" _id="C15.03">
+              <outline text="04. Ràng buộc · Agentic RAG có giới hạn" _id="C15.04">
+                <outline text="05. Kiến trúc · Trợ lý gọi công cụ qua MCP" _id="C15.05">
+                  <outline text="06. Phân hệ · Tách phí công cụ và token AI" _id="C15.06">
+                    <outline text="07. Mô đun · Gộp theo công việc và từng bước" _id="C15.07">
+                      <outline text="08. Thành phần · Đối chiếu theo giá Terra 6.1" _id="C15.08">
+                        <outline text="09. Công việc · Thử giữ thêm 3.000 token Pro" _id="C15.09">
+                          <outline text="10. Nghiệm thu · Đối chiếu cả hai số dư" _id="C15.10">
+                            <outline text="Tổng còn 112.000, trong đó Pro còn 2.000." _id="C15.10a" />
+                          </outline>
+                          <outline text="Từ chối vì hạn mức Pro chỉ còn 2.000 token." _id="C15.09a" />
+                        </outline>
+                        <outline text="0,0294 USD, khoảng 794 đồng trước phụ phí." _id="C15.08a" />
+                      </outline>
+                      <outline text="8.900 vào và 4.100 ra, tổng 13.000 token." _id="C15.07a" />
+                    </outline>
+                    <outline text="Tra DOI không gọi mô hình thì không trừ token." _id="C15.06a" />
+                  </outline>
+                  <outline text="Duyệt từ khóa. Gợi ý và tổng hợp tốn 2.000 token." _id="C15.05a" />
+                </outline>
+                <outline text="Hai vòng dùng 4.600 token, tối đa ba vòng." _id="C15.04a" />
+              </outline>
+              <outline text="Dịch 4.400 và hỏi đáp 2.000 token." _id="C15.03a" />
+            </outline>
+            <outline text="Hạn mức Pro nằm trong tổng gói." _id="C15.02a" />
+          </outline>
+          <outline text="Cả ba mức đều có thể dùng nếu đủ quyền." _id="C15.01a" />
+        </outline>
+      </outline>
+      <outline text="42. Đối chiếu 20 công trình" _id="C16" _note="KẾ HOẠCH P2 · Chưa có nghiệm thu đối chiếu 20 công trình.">
+        <outline text="01. Tầm nhìn · So sánh đúng điều kiện" _id="C16.01">
+          <outline text="02. Nghiệp vụ · Phân loại nguồn trước khi so" _id="C16.02">
+            <outline text="03. Chức năng · Duyệt các cột trong bảng" _id="C16.03">
+              <outline text="04. Ràng buộc · Giữ đơn vị và cách đo" _id="C16.04">
+                <outline text="05. Kiến trúc · Lưu nguồn cho từng ô" _id="C16.05">
+                  <outline text="06. Phân hệ · Kiểm tra dữ liệu còn thiếu" _id="C16.06">
+                    <outline text="07. Mô đun · Đối chiếu các con số" _id="C16.07">
+                      <outline text="08. Thành phần · Lưu tiến độ theo bài và cột" _id="C16.08">
+                        <outline text="09. Công việc · Chạy tiếp phần còn thiếu" _id="C16.09">
+                          <outline text="10. Nghiệm thu · Nêu rõ điều cần kiểm chứng" _id="C16.10">
+                            <outline text="Đề nghị đo cùng chỉ số trên cùng tập câu hỏi." _id="C16.10a" />
+                          </outline>
+                          <outline text="Kiểm tra lại quyền, bỏ qua ô đã hoàn tất." _id="C16.09a" />
+                        </outline>
+                        <outline text="Hoàn tất 12 bài thì hết token. Tám bài còn chờ." _id="C16.08a" />
+                      </outline>
+                      <outline text="Cùng 85% vẫn chưa đủ căn cứ kết luận ngang nhau." _id="C16.07a" />
+                    </outline>
+                    <outline text="Bài C chưa có toàn văn. Để trống kết quả." _id="C16.06a" />
+                  </outline>
+                  <outline text="Mở lại đúng tài liệu, phiên bản, trang và đoạn." _id="C16.05a" />
+                </outline>
+                <outline text="A dùng Recall@5, B dùng Recall@10." _id="C16.04a" />
+              </outline>
+              <outline text="Phương pháp, dữ liệu, chỉ số, kết quả và bằng chứng." _id="C16.03a" />
+            </outline>
+            <outline text="Tách bản trùng và bài mới chỉ có DOI." _id="C16.02a" />
+          </outline>
+          <outline text="Người đọc chọn 20 công trình và câu hỏi nghiên cứu." _id="C16.01a" />
+        </outline>
+      </outline>
+      <outline text="43. Thu hồi nguồn trong đồ thị" _id="C17" _note="KẾ HOẠCH P2 · Thu hồi nguồn cơ bản có mã. Đồ thị tri thức nghiên cứu vẫn là mục tiêu.">
+        <outline text="01. Tầm nhìn · Giữ được căn cứ của ghi chú" _id="C17.01">
+          <outline text="02. Nghiệp vụ · Phân biệt bài và phiên bản" _id="C17.02">
+            <outline text="03. Chức năng · Xem quan hệ giữa các bài" _id="C17.03">
+              <outline text="04. Ràng buộc · Chặn nguồn A vừa bị thu hồi" _id="C17.04">
+                <outline text="05. Kiến trúc · Tra các kết quả phụ thuộc" _id="C17.05">
+                  <outline text="06. Phân hệ · Kiểm tra lại bằng chứng B" _id="C17.06">
+                    <outline text="07. Mô đun · Gỡ phần chỉ có A làm căn cứ" _id="C17.07">
+                      <outline text="08. Thành phần · Dựng lại danh mục tham khảo" _id="C17.08">
+                        <outline text="09. Công việc · Thử xuất rồi nhập lại RIS" _id="C17.09">
+                          <outline text="10. Nghiệm thu · Bản xuất mới chỉ còn nguồn hợp lệ" _id="C17.10">
+                            <outline text="Không còn A, quan hệ có căn cứ ở B vẫn mở được." _id="C17.10a" />
+                          </outline>
+                          <outline text="Kiểm tra tác giả, dấu tiếng Việt và DOI." _id="C17.09a" />
+                        </outline>
+                        <outline text="Duyệt trường thiếu và tên gần giống trước khi xuất." _id="C17.08a" />
+                      </outline>
+                      <outline text="Ẩn liên kết, đánh dấu nội dung cần xem lại." _id="C17.07a" />
+                    </outline>
+                    <outline text="B còn quyền và chứng minh được quan hệ thì giữ." _id="C17.06a" />
+                  </outline>
+                  <outline text="Tìm ô, liên kết, ghi chú và bản xuất dùng A." _id="C17.05a" />
+                </outline>
+                <outline text="Ngăn mở A ngay, kể cả trong phiên cũ." _id="C17.04a" />
+              </outline>
+              <outline text="Đọc đoạn cho thấy A và B cùng dùng một phương pháp." _id="C17.03a" />
+            </outline>
+            <outline text="Gộp hai bản ghi cùng DOI, giữ riêng bản toàn văn." _id="C17.02a" />
+          </outline>
+          <outline text="Mỗi quan hệ cần ít nhất một bằng chứng còn quyền." _id="C17.01a" />
+        </outline>
+      </outline>
+      <outline text="44. Nâng gói giữa kỳ" _id="C18" _note="KẾ HOẠCH P1 · Chưa có luồng thu tiền và nâng gói định kỳ hoàn chỉnh.">
+        <outline text="01. Tầm nhìn · Thanh toán đúng phần được dùng" _id="C18.01">
+          <outline text="02. Nghiệp vụ · Tính phần chênh theo thời gian" _id="C18.02">
+            <outline text="03. Chức năng · Cho khách duyệt trước khi trả" _id="C18.03">
+              <outline text="04. Ràng buộc · Chưa xác nhận thì giữ gói cũ" _id="C18.04">
+                <outline text="05. Kiến trúc · Xác nhận sự kiện tại máy chủ" _id="C18.05">
+                  <outline text="06. Phân hệ · Đối chiếu giao dịch tại cổng" _id="C18.06">
+                    <outline text="07. Mô đun · Loại trùng trước khi cấp" _id="C18.07">
+                      <outline text="08. Thành phần · Ghi tiền và quyền cùng lúc" _id="C18.08">
+                        <outline text="09. Công việc · Phát lại và đảo thứ tự sự kiện" _id="C18.09">
+                          <outline text="10. Nghiệm thu · Chỉ có một khoản 30.000 đồng" _id="C18.10">
+                            <outline text="Cấp đúng 600.000 token, không cộng riêng 50.000." _id="C18.10a" />
+                          </outline>
+                          <outline text="Gửi hai lần thành công rồi một báo lỗi cũ." _id="C18.09a" />
+                        </outline>
+                        <outline text="Giữ số dư cũ, chỉ thêm phần chênh đã duyệt." _id="C18.08a" />
+                      </outline>
+                      <outline text="Khóa theo giao dịch, nghiệp vụ và kỳ." _id="C18.07a" />
+                    </outline>
+                    <outline text="Hai mã sự kiện có thể trỏ cùng một khoản thu." _id="C18.06a" />
+                  </outline>
+                  <outline text="Kiểm tra chữ ký, mã đơn, số tiền và kỳ." _id="C18.05a" />
+                </outline>
+                <outline text="Không cấp quyền chỉ dựa vào trình duyệt." _id="C18.04a" />
+              </outline>
+              <outline text="Bổ sung 600.000 token, trong đó Pro tối đa 50.000." _id="C18.03a" />
+            </outline>
+            <outline text="Chênh 60.000 đồng. Nửa kỳ thu 30.000 đồng." _id="C18.02a" />
+          </outline>
+          <outline text="Plus 39.000 đồng, Pro 99.000 đồng mỗi tháng." _id="C18.01a" />
+        </outline>
+      </outline>
+      <outline text="45. Bảo đảm chi phí cho tệp Free" _id="C19" _note="MỘT PHẦN · Có trần trợ cấp token. Dự phòng chi phí bằng tiền và đối soát hóa đơn còn thiếu.">
+        <outline text="01. Tầm nhìn · Đọc được trọn bản dịch đã nhận" _id="C19.01">
+          <outline text="02. Nghiệp vụ · Kiểm tra trước khi nhận" _id="C19.02">
+            <outline text="03. Chức năng · Giải thích dự toán" _id="C19.03">
+              <outline text="04. Ràng buộc · Dành ngân sách cho việc đã nhận" _id="C19.04">
+                <outline text="05. Kiến trúc · Kiểm tra lượt và tiền cùng lúc" _id="C19.05">
+                  <outline text="06. Phân hệ · Theo dõi trần ngân sách" _id="C19.06">
+                    <outline text="07. Mô đun · Dừng nhận thêm khi chạm trần" _id="C19.07">
+                      <outline text="08. Thành phần · Giữ nguyên mã công việc" _id="C19.08">
+                        <outline text="09. Công việc · Gửi lại sự kiện và thử tải mới" _id="C19.09">
+                          <outline text="10. Nghiệm thu · Hoàn tất tệp và số dư về 0" _id="C19.10">
+                            <outline text="Phần vượt không thành nợ và không trừ kỳ sau." _id="C19.10a" />
+                          </outline>
+                          <outline text="Không trừ hai lần. Chặn lượt tiếp theo khi hết token." _id="C19.09a" />
+                        </outline>
+                        <outline text="Tiếp tục sau sự cố từ lô chưa hoàn thành." _id="C19.08a" />
+                      </outline>
+                      <outline text="Yêu cầu chưa nhận không mất lượt tải." _id="C19.07a" />
+                    </outline>
+                    <outline text="Báo khi dùng 80%, tính cả chi phí đã cam kết." _id="C19.06a" />
+                  </outline>
+                  <outline text="Hai thiết bị không thể cùng giữ số dư cuối." _id="C19.05a" />
+                </outline>
+                <outline text="Phần vượt dự toán khoảng 342 đồng theo C9." _id="C19.04a" />
+              </outline>
+              <outline text="Người dùng còn 80.000, Lexora hỗ trợ 40.000." _id="C19.03a" />
+            </outline>
+            <outline text="Xem kích thước, mật độ chữ, số trang và OCR." _id="C19.02a" />
+          </outline>
+          <outline text="Free còn 80.000 token, tệp cần 120.000." _id="C19.01a" />
+        </outline>
+      </outline>
+      <outline text="46. Sửa lỗi dẫn nhầm cột" _id="C20" _note="MỘT PHẦN · Có QA kiểm ID và vùng. Nghiệm thu nội dung vẫn phụ thuộc DEV và heldout.">
+        <outline text="01. Tầm nhìn · Người đọc kiểm tra được số liệu" _id="C20.01">
+          <outline text="02. Nghiệp vụ · Nhận phản hồi có đồng ý" _id="C20.02">
+            <outline text="03. Chức năng · Chuyển phiếu cho người chấm" _id="C20.03">
+              <outline text="04. Ràng buộc · Bảo vệ nội dung cá nhân" _id="C20.04">
+                <outline text="05. Kiến trúc · Gắn lỗi với cấu hình" _id="C20.05">
+                  <outline text="06. Phân hệ · So sánh trong phòng thử" _id="C20.06">
+                    <outline text="07. Mô đun · Đo độ chính xác trích dẫn" _id="C20.07">
+                      <outline text="08. Thành phần · Chặn thử nghiệm A/B" _id="C20.08">
+                        <outline text="09. Công việc · Sửa rồi chạy lại toàn bộ bộ thử" _id="C20.09">
+                          <outline text="10. Nghiệm thu · Chỉ mở thử nếu đạt mọi tiêu chí" _id="C20.10">
+                            <outline text="Theo dõi cả lỗi nguồn, độ trễ và chi phí." _id="C20.10a" />
+                          </outline>
+                          <outline text="Dùng mẫu độc lập và kiểm tra lỗi cũ." _id="C20.09a" />
+                        </outline>
+                        <outline text="Lưu kết quả, giữ nguyên bản đang phục vụ." _id="C20.08a" />
+                      </outline>
+                      <outline text="Bản B đúng 18 trên 20, dưới ngưỡng 95%." _id="C20.07a" />
+                    </outline>
+                    <outline text="Giữ nguyên dữ liệu, chỉ thay chỉ dẫn." _id="C20.06a" />
+                  </outline>
+                  <outline text="Tra mã mô hình, chỉ dẫn và phiên bản chỉ mục." _id="C20.05a" />
+                </outline>
+                <outline text="Chỉ giữ ví dụ được phép dùng trong bộ thử." _id="C20.04a" />
+              </outline>
+              <outline text="Phân biệt lỗi tìm nguồn và lỗi hiểu bảng." _id="C20.03a" />
+            </outline>
+            <outline text="Người đọc chọn nhận định và nội dung được gửi." _id="C20.02a" />
+          </outline>
+          <outline text="Câu trả lời chỉ đúng trang nhưng sai cột." _id="C20.01a" />
+        </outline>
+      </outline>
+      <outline text="47. Chuyển nhà cung cấp an toàn" _id="C21" _note="KẾ HOẠCH P3 · Chưa có bằng chứng chuyển provider Production an toàn.">
+        <outline text="01. Tầm nhìn · Duy trì công việc trong phạm vi cho phép" _id="C21.01">
+          <outline text="02. Nghiệp vụ · Xác định bên chịu chi phí" _id="C21.02">
+            <outline text="03. Chức năng · Ngắt đích gặp sự cố" _id="C21.03">
+              <outline text="04. Ràng buộc · Kiểm tra đồng ý và khả năng" _id="C21.04">
+                <outline text="05. Kiến trúc · Tra cấu hình dự phòng" _id="C21.05">
+                  <outline text="06. Phân hệ · Đối soát phần đang chờ" _id="C21.06">
+                    <outline text="07. Mô đun · Tiếp tục từ bước an toàn" _id="C21.07">
+                      <outline text="08. Thành phần · Ghi chi phí từng đích thực" _id="C21.08">
+                        <outline text="09. Công việc · Thử cả tài khoản Free" _id="C21.09">
+                          <outline text="10. Nghiệm thu · Đúng quyền và không trừ trùng" _id="C21.10">
+                            <outline text="Không lộ dữ liệu của B, không trừ gói cá nhân." _id="C21.10a" />
+                          </outline>
+                          <outline text="Nếu không còn Luna, giữ việc để tiếp tục sau." _id="C21.09a" />
+                        </outline>
+                        <outline text="Cùng mã gốc, tách lần gọi và phiên bản giá." _id="C21.08a" />
+                      </outline>
+                      <outline text="Tổ chức A cho phép chuyển, B phải tạm dừng." _id="C21.07a" />
+                    </outline>
+                    <outline text="Không tự gửi lại lô chưa rõ kết quả." _id="C21.06a" />
+                  </outline>
+                  <outline text="Cùng mức AI, đúng công cụ và còn ngân sách." _id="C21.05a" />
+                </outline>
+                <outline text="Không gửi ra ngoài nếu dịch vụ chưa được duyệt." _id="C21.04a" />
+              </outline>
+              <outline text="Quản trị viên dừng lần gọi mới và giữ tiến độ." _id="C21.03a" />
+            </outline>
+            <outline text="Dùng ngân sách của đúng tổ chức đã chọn." _id="C21.02a" />
+          </outline>
+          <outline text="Tài khoản thuộc hai tổ chức có chính sách khác nhau." _id="C21.01a" />
+        </outline>
+      </outline>
+      <outline text="48. Mở Demo trước buổi gặp mentor" _id="C22" _note="CHƯA NGHIỆM THU · Chưa mở công khai. DEV_FAIL và heldout còn khóa.">
+        <outline text="01. Tầm nhìn · Thử Lexora trước buổi trình bày" _id="C22.01">
+          <outline text="02. Nghiệp vụ · Đặt lịch và ngân sách đợt thử" _id="C22.02">
+            <outline text="03. Chức năng · Chọn Demo trên màn quản trị" _id="C22.03">
+              <outline text="04. Ràng buộc · Chỉ mở Free và Plus dùng thử" _id="C22.04">
+                <outline text="05. Kiến trúc · Tách Demo khỏi Production" _id="C22.05">
+                  <outline text="06. Phân hệ · Mở hai đường vào" _id="C22.06">
+                    <outline text="07. Mô đun · Kiểm tra quyền ngay tại máy chủ" _id="C22.07">
+                      <outline text="08. Thành phần · Khép đợt thử có kiểm soát" _id="C22.08">
+                        <outline text="09. Công việc · Thử chuyển và quay lại" _id="C22.09">
+                          <outline text="10. Nghiệm thu · Không lẫn tài khoản và chi phí" _id="C22.10">
+                            <outline text="Không tự thu phí, chuyển PDF hoặc tái dùng phiên thử." _id="C22.10a" />
+                          </outline>
+                          <outline text="Nếu chưa đủ điều kiện thì giữ chế độ cũ." _id="C22.09a" />
+                        </outline>
+                        <outline text="Ngừng nhận mới, hoàn tất tệp đang dịch trong Demo." _id="C22.08a" />
+                      </outline>
+                      <outline text="Chặn gọi Pro, Ultra và thanh toán dù truy cập trực tiếp." _id="C22.07a" />
+                    </outline>
+                    <outline text="Tự đăng ký Free hoặc kích hoạt lời mời một lần." _id="C22.06a" />
+                  </outline>
+                  <outline text="Kiểm tra cả phiên, tài liệu, khóa và hàng đợi." _id="C22.05a" />
+                </outline>
+                <outline text="Cả hai chỉ dùng Lexora AI với Luna." _id="C22.04a" />
+              </outline>
+              <outline text="Xác thực lại, xác nhận và ghi lý do chuyển chế độ." _id="C22.03a" />
+            </outline>
+            <outline text="Admin chọn thời hạn, số chỗ và tính năng được mở." _id="C22.02a" />
+          </outline>
+          <outline text="Người tham gia có tài khoản riêng, không cần thẻ." _id="C22.01a" />
+        </outline>
+      </outline>
+      <outline text="49. Một từ trong nhiều lĩnh vực" _id="C23" _note="MỘT PHẦN · Có nguồn hai ngành và demo y khoa. Chưa suy rộng mọi domain.">
+        <outline text="01. Tầm nhìn · Đọc được tài liệu thuộc mọi ngành" _id="C23.01">
+          <outline text="02. Nghiệp vụ · Xác định ngữ cảnh theo nguồn" _id="C23.02">
+            <outline text="03. Chức năng · Chọn tổng quát hoặc chuyên ngành" _id="C23.03">
+              <outline text="04. Ràng buộc · Giữ số, đơn vị và điều kiện" _id="C23.04">
+                <outline text="05. Kiến trúc · Dùng quy trình chung" _id="C23.05">
+                  <outline text="06. Phân hệ · Truyền ngữ cảnh cho tác vụ" _id="C23.06">
+                    <outline text="07. Mô đun · Thử từ recall trong hai nguồn" _id="C23.07">
+                      <outline text="08. Thành phần · Lưu phiên bản theo lĩnh vực" _id="C23.08">
+                        <outline text="09. Công việc · Thử ngành chưa có từ điển" _id="C23.09">
+                          <outline text="10. Nghiệm thu · Mở đúng nguồn theo từng ngành" _id="C23.10">
+                            <outline text="Đánh giá riêng từng nhóm. Không suy rộng từ một PDF." _id="C23.10a" />
+                          </outline>
+                          <outline text="Dùng cấu hình tổng quát và thông báo cho người đọc." _id="C23.09a" />
+                        </outline>
+                        <outline text="Đổi nghĩa ở một đoạn, không ghi đè bản đã duyệt." _id="C23.08a" />
+                      </outline>
+                      <outline text="Phân biệt chỉ số truy xuất và khả năng nhớ lại." _id="C23.07a" />
+                    </outline>
+                    <outline text="Dùng cho dịch, tìm kiếm, hỏi đáp và công cụ ở P2." _id="C23.06a" />
+                  </outline>
+                  <outline text="Tách xử lý PDF khỏi quy tắc thuật ngữ chuyên ngành." _id="C23.05a" />
+                </outline>
+                <outline text="Không thay đổi quyền dữ liệu hay hạn mức của gói." _id="C23.04a" />
+              </outline>
+              <outline text="Cho phép nhập ngành mới và tài liệu liên ngành." _id="C23.03a" />
+            </outline>
+            <outline text="Người dùng có thể sửa gợi ý lĩnh vực." _id="C23.02a" />
+          </outline>
+          <outline text="Không giới hạn ở bộ từ điển y khoa." _id="C23.01a" />
+        </outline>
+      </outline>
+      <outline text="50. Kiểm tra bản mới trên Windows" _id="C24" _note="U02 U03 CÓ MÃ · Tra phiên bản và mở link HTTPS. Bản đóng gói U05 còn cần thử.">
+        <outline text="01. Tầm nhìn · Biết khi nào có bản mới" _id="C24.01">
+          <outline text="02. Nghiệp vụ · Tự quyết định thời điểm tải" _id="C24.02">
+            <outline text="03. Chức năng · Xem bản được đề nghị" _id="C24.03">
+              <outline text="04. Ràng buộc · Đúng máy và đúng kênh" _id="C24.04">
+                <outline text="05. Kiến trúc · Tra API chỉ đọc" _id="C24.05">
+                  <outline text="06. Phân hệ · So từng thành phần số" _id="C24.06">
+                    <outline text="07. Mô đun · Kiểm tra đường tải" _id="C24.07">
+                      <outline text="08. Thành phần · Để người dùng tự chạy bộ cài" _id="C24.08">
+                        <outline text="09. Công việc · Thử cùng bản, bản cũ và mất mạng" _id="C24.09">
+                          <outline text="10. Nghiệm thu · Đọc tiếp được khi ngoại tuyến" _id="C24.10">
+                            <outline text="Chỉ có đề nghị hợp lệ mới mở trang tải." _id="C24.10a" />
+                          </outline>
+                          <outline text="Mất mạng thì báo chưa kiểm tra được." _id="C24.09a" />
+                        </outline>
+                        <outline text="Không tự tải hoặc tự khởi chạy trong P0." _id="C24.08a" />
+                      </outline>
+                      <outline text="Chỉ mở trang HTTPS thuộc danh sách đã duyệt." _id="C24.07a" />
+                    </outline>
+                    <outline text="1.10.0 mới hơn 1.9.0, không so chuỗi ký tự." _id="C24.06a" />
+                  </outline>
+                  <outline text="Gửi nền tảng, kiến trúc, kênh và phiên bản." _id="C24.05a" />
+                </outline>
+                <outline text="Windows x64 dùng Stable không tự nhận Beta." _id="C24.04a" />
+              </outline>
+              <outline text="Hiển thị 1.3.0 và tóm tắt thay đổi." _id="C24.03a" />
+            </outline>
+            <outline text="Chọn kiểm tra hoặc tiếp tục đọc tài liệu." _id="C24.02a" />
+          </outline>
+          <outline text="Xem phiên bản đang chạy trong mục Giới thiệu." _id="C24.01a" />
+        </outline>
+      </outline>
+      <outline text="51. Cài khi đang dịch PDF" _id="C25" _note="KẾ HOẠCH P1 · Chưa có tự cài khi chờ hoàn tất tác vụ.">
+        <outline text="01. Tầm nhìn · Giữ nguyên công việc đang chạy" _id="C25.01">
+          <outline text="02. Nghiệp vụ · Chờ điểm dừng an toàn" _id="C25.02">
+            <outline text="03. Chức năng · Tải vào thư mục tạm" _id="C25.03">
+              <outline text="04. Ràng buộc · Loại gói không đáng tin cậy" _id="C25.04">
+                <outline text="05. Kiến trúc · Kiểm tra tệp trước khi chạy" _id="C25.05">
+                  <outline text="06. Phân hệ · Lưu tiến độ và chốt lô" _id="C25.06">
+                    <outline text="07. Mô đun · Bàn giao cho tiến trình phụ" _id="C25.07">
+                      <outline text="08. Thành phần · Kiểm tra sau khi mở lại" _id="C25.08">
+                        <outline text="09. Công việc · Thử sai chữ ký và mất mạng" _id="C25.09">
+                          <outline text="10. Nghiệm thu · Xác nhận mở được bản dịch" _id="C25.10">
+                            <outline text="Giữ vị trí đọc, không gửi lại lô đã chốt." _id="C25.10a" />
+                          </outline>
+                          <outline text="Dù mã băm đúng, sai nhà phát hành vẫn bị chặn." _id="C25.09a" />
+                        </outline>
+                        <outline text="Đúng mã bản dựng, dịch vụ nội bộ và thư viện." _id="C25.08a" />
+                      </outline>
+                      <outline text="Chờ ứng dụng thoát, kiểm tra lại rồi chạy bộ cài." _id="C25.07a" />
+                    </outline>
+                    <outline text="Dừng nhận việc mới, sao lưu phần sẽ thay đổi." _id="C25.06a" />
+                  </outline>
+                  <outline text="So SHA-256, chữ ký Windows và nhà phát hành." _id="C25.05a" />
+                </outline>
+                <outline text="Bản kê phải còn hạn, có chữ ký và đúng thứ tự." _id="C25.04a" />
+              </outline>
+              <outline text="Kiểm tra chỗ trống và đúng gói khi nối lại." _id="C25.03a" />
+            </outline>
+            <outline text="Không đóng ứng dụng giữa lô dịch." _id="C25.02a" />
+          </outline>
+          <outline text="Người dùng tiếp tục đọc trong khi tải nền." _id="C25.01a" />
+        </outline>
+      </outline>
+      <outline text="52. Dừng phát hành và phục hồi" _id="C26" _note="KẾ HOẠCH P2 · Phát hành theo đợt, dừng và phục hồi chưa được nghiệm thu.">
+        <outline text="01. Tầm nhìn · Hạn chế số máy bị ảnh hưởng" _id="C26.01">
+          <outline text="02. Nghiệp vụ · Phân phối theo nhóm ổn định" _id="C26.02">
+            <outline text="03. Chức năng · Đo kết quả mở lại" _id="C26.03">
+              <outline text="04. Ràng buộc · So với ngưỡng đề xuất 99%" _id="C26.04">
+                <outline text="05. Kiến trúc · Thu hồi bản có lỗi" _id="C26.05">
+                  <outline text="06. Phân hệ · Xử lý máy đã nâng cấp" _id="C26.06">
+                    <outline text="07. Mô đun · Chọn bản an toàn, tương thích" _id="C26.07">
+                      <outline text="08. Thành phần · Giữ dữ liệu khi không tương thích" _id="C26.08">
+                        <outline text="09. Công việc · Thử lỗi sau chuyển đổi" _id="C26.09">
+                          <outline text="10. Nghiệm thu · Không lặp cập nhật bị lỗi" _id="C26.10">
+                            <outline text="Mở đúng PDF, bản dịch, từ điển và vị trí đọc." _id="C26.10a" />
+                          </outline>
+                          <outline text="Không ép Inno Setup cài đè bản thấp hơn." _id="C26.09a" />
+                        </outline>
+                        <outline text="Khóa ghi, bảo toàn chỉnh sửa và chờ bản vá mới." _id="C26.08a" />
+                      </outline>
+                      <outline text="Chuyển lại tối đa một lần nếu đọc được dữ liệu." _id="C26.07a" />
+                    </outline>
+                    <outline text="Kiểm tra mốc dữ liệu, bản cũ và bản sao." _id="C26.06a" />
+                  </outline>
+                  <outline text="Ngăn máy chưa cài chạy cả gói đã tải." _id="C26.05a" />
+                </outline>
+                <outline text="Dừng tăng tỷ lệ. Mất dữ liệu thì dừng ngay." _id="C26.04a" />
+              </outline>
+              <outline text="98 trong 100 máy khởi động thành công." _id="C26.03a" />
+            </outline>
+            <outline text="Ví dụ bắt đầu 5%, sau đó 20%, 50% và 100%." _id="C26.02a" />
+          </outline>
+          <outline text="Thử nội bộ và Beta trước kênh Stable." _id="C26.01a" />
+        </outline>
+      </outline>
+      <outline text="53. Cập nhật riêng tài nguyên AI" _id="C27" _note="KẾ HOẠCH P3 · Chưa cập nhật riêng tài nguyên mô hình và OCR.">
+        <outline text="01. Tầm nhìn · Giảm lượng tải về máy" _id="C27.01">
+          <outline text="02. Nghiệp vụ · Chọn gói cần thay" _id="C27.02">
+            <outline text="03. Chức năng · Chọn bản vá hoặc gói đầy đủ" _id="C27.03">
+              <outline text="04. Ràng buộc · Giữ tài nguyên đang dùng" _id="C27.04">
+                <outline text="05. Kiến trúc · Dựng kết quả trong vùng tạm" _id="C27.05">
+                  <outline text="06. Phân hệ · Kiểm tra khả năng nhận dạng" _id="C27.06">
+                    <outline text="07. Mô đun · Xử lý bản vá hỏng" _id="C27.07">
+                      <outline text="08. Thành phần · Đo tổng byte đã tải" _id="C27.08">
+                        <outline text="09. Công việc · Thử mất mạng khi đang ghép" _id="C27.09">
+                          <outline text="10. Nghiệm thu · Chỉ chuyển khi gói mới đạt" _id="C27.10">
+                            <outline text="Tiết kiệm 108 MB nếu thành công ngay lần đầu." _id="C27.10a" />
+                          </outline>
+                          <outline text="Khởi động lại vẫn dùng được gói đã xác minh." _id="C27.09a" />
+                        </outline>
+                        <outline text="Thành công tốn 12 MB. Vá lỗi rồi tải lại tốn 132 MB." _id="C27.08a" />
+                      </outline>
+                      <outline text="Giữ gói cũ, đề nghị tải đầy đủ khi đủ chỗ." _id="C27.07a" />
+                    </outline>
+                    <outline text="Chạy thử OCR trên một trang mẫu trước khi đổi." _id="C27.06a" />
+                  </outline>
+                  <outline text="Kiểm tra toàn bộ gói theo bản kê đã ký." _id="C27.05a" />
+                </outline>
+                <outline text="Lô dịch hiện tại tiếp tục theo phiên bản cũ." _id="C27.04a" />
+              </outline>
+              <outline text="Chỉ vá khi đúng bản gốc." _id="C27.03a" />
+            </outline>
+            <outline text="Đối chiếu mốc tương thích với Desktop." _id="C27.02a" />
+          </outline>
+          <outline text="Không tải lại mô hình dịch chỉ vì đổi OCR." _id="C27.01a" />
+        </outline>
+      </outline>
+      <outline text="54. Chat AI và học tập" _id="F27" _note="MÃ VÀ GIỚI HẠN · Main đã gộp Chat AI. Các cờ mặc định tắt và bằng chứng DEV cần được giữ rõ.">
+        <outline text="Phạm vi hội thoại" _id="F27.01">
+          <outline text="Chat chung, PDF, trang hoặc đoạn được cấp quyền." _id="F27.01a" />
+        </outline>
+        <outline text="SSE và tiếp tục" _id="F27.02">
+          <outline text="Theo dõi tiến độ, mở lại theo ID sự kiện sau mất mạng." _id="F27.02a" />
+        </outline>
+        <outline text="Bộ nhớ" _id="F27.03">
+          <outline text="Mặc định tắt, tối đa 20.000 ký tự, 500 mỗi mục." _id="F27.03a" />
+        </outline>
+        <outline text="Chat tạm" _id="F27.04">
+          <outline text="Dành cho phiên hiện tại, hết hạn sau một giờ." _id="F27.04a" />
+        </outline>
+        <outline text="Khối tương tác" _id="F27.05">
+          <outline text="Quy trình, nhánh, kim tự tháp và biểu đồ có kiểu." _id="F27.05a" />
+        </outline>
+        <outline text="Luyện tập PDF" _id="F27.06">
+          <outline text="Đáp án và giải thích gắn với nguồn đã kiểm quyền." _id="F27.06a" />
+        </outline>
+        <outline text="Đề xuất và xác nhận" _id="F27.07">
+          <outline text="Giữ phiên bản, tham số và thời hạn trước khi làm." _id="F27.07a" />
+        </outline>
+        <outline text="Công cụ cô lập" _id="F27.08">
+          <outline text="Worker riêng, container không mạng, thao tác định trước." _id="F27.08a" />
+        </outline>
+        <outline text="MCP" _id="F27.09">
+          <outline text="Fixture hoặc Crossref, chỉ metadata, duyệt từ khóa." _id="F27.09a" />
+        </outline>
+        <outline text="Nhiều tác nhân" _id="F27.10">
+          <outline text="Graph giới hạn, có cờ và ngân sách từng bước." _id="F27.10a" />
+        </outline>
+        <outline text="Mô hình và chi phí" _id="F27.11">
+          <outline text="Dùng gateway, không để API key trong trình duyệt." _id="F27.11a" />
+        </outline>
+        <outline text="DEV v6" _id="F27.12">
+          <outline text="280/300 hành vi. DEV_FAIL, HELDOUT_LOCKED." _id="F27.12a" />
+        </outline>
+      </outline>
+      <outline text="55. Trạng thái và chất lượng main" _id="F28" _note="ĐỐI CHIẾU MỚI · Xem chương 19 đến 24 cùng phần đầu báo cáo. Chỉ số DEV không tự suy ra Production.">
+        <outline text="Revision" _id="F28.01">
+          <outline text="503a129, fetch và đối chiếu ngày 20/12/2026." _id="F28.01a" />
+        </outline>
+        <outline text="SOLID" _id="F28.02">
+          <outline text="Có cổng nhỏ, còn Any và truy cập private repository." _id="F28.02a" />
+        </outline>
+        <outline text="Design Patterns" _id="F28.03">
+          <outline text="Strategy, Adapter, State và Command có căn cứ." _id="F28.03a" />
+        </outline>
+        <outline text="Tên mẫu cần phân biệt" _id="F28.04">
+          <outline text="Application factory chưa là Factory Method theo GoF." _id="F28.04a" />
+        </outline>
+        <outline text="Clean Code" _id="F28.05">
+          <outline text="Worker trên 200 dòng cần tách theo bất biến." _id="F28.05a" />
+        </outline>
+        <outline text="Kiểm thử" _id="F28.06">
+          <outline text="Log PostgreSQL riêng, provider giả, 0 ngân sách API." _id="F28.06a" />
+        </outline>
+        <outline text="Chất lượng AI" _id="F28.07">
+          <outline text="283/300 ngữ nghĩa, 280/300 hành vi, chưa qua gate." _id="F28.07a" />
+        </outline>
+        <outline text="P0 đến P3" _id="F28.08">
+          <outline text="Ưu tiên nghiệm thu, vận hành, mở rộng và tổ chức." _id="F28.08a" />
+        </outline>
+      </outline>
+      <outline text="56. Hỏi và mở nguồn trong Chat" _id="C28" _note="CÓ MÃ · CẦN NGHIỆM THU · Theo dõi một câu hỏi từ lựa chọn nguồn tới trích dẫn và quyết toán. Không mặc định mọi câu DEV đã đúng.">
+        <outline text="01. Tầm nhìn · Giải thích có thể kiểm lại" _id="C28.01">
+          <outline text="02. Nghiệp vụ · Chỉ dùng nguồn được phép" _id="C28.02">
+            <outline text="03. Chức năng · Hỏi qua Chat AI" _id="C28.03">
+              <outline text="04. Ràng buộc · Giữ ngữ cảnh đúng phạm vi" _id="C28.04">
+                <outline text="05. Kiến trúc · Chat, Retrieval và Gateway" _id="C28.05">
+                  <outline text="06. Phân hệ · Phiên, nguồn và bút toán" _id="C28.06">
+                    <outline text="07. Mô đun · Context và grounded" _id="C28.07">
+                      <outline text="08. Thành phần · SSE và lưu sự kiện" _id="C28.08">
+                        <outline text="09. Công việc · Thu hồi và gửi lặp" _id="C28.09">
+                          <outline text="10. Nghiệm thu · Đúng nguồn, một lần tính" _id="C28.10">
+                            <outline text="Kiểm dữ liệu, quyền và bút toán. DEV còn gate mở." _id="C28.10a" />
+                          </outline>
+                          <outline text="Gửi lại, mở citation, thu hồi quyền rồi thử đọc." _id="C28.09a" />
+                        </outline>
+                        <outline text="Mất mạng thì tiếp tục theo ID đã nhận." _id="C28.08a" />
+                      </outline>
+                      <outline text="Đoạn nguồn còn hợp lệ trước khi công bố." _id="C28.07a" />
+                    </outline>
+                    <outline text="Mỗi lượt gắn run, operation và version." _id="C28.06a" />
+                  </outline>
+                  <outline text="Tìm đoạn, kiểm nguồn, giữ token trước dispatch." _id="C28.05a" />
+                </outline>
+                <outline text="Đổi PDF thì không lấy lịch sử nguồn cũ." _id="C28.04a" />
+              </outline>
+              <outline text="Tạo lượt với khóa chống lặp." _id="C28.03a" />
+            </outline>
+            <outline text="Chọn đúng PDF, trang hoặc đoạn của tài khoản." _id="C28.02a" />
+          </outline>
+          <outline text="Đọc bảng Market Days rồi hỏi doanh thu tháng 4." _id="C28.01a" />
+        </outline>
+      </outline>
+      <outline text="57. Câu điền khuyết có nguồn" _id="C29" _note="CÓ MÃ · CẦN NGHIỆM THU · Đọc bậc từ nhu cầu học tới kiểm dữ liệu. Khối hiển thị được chưa chứng minh câu trả lời đúng.">
+        <outline text="01. Tầm nhìn · Học ngay trong lúc đọc" _id="C29.01">
+          <outline text="02. Nghiệp vụ · Bài tập có căn cứ" _id="C29.02">
+            <outline text="03. Chức năng · Chọn và hỏi tiếp" _id="C29.03">
+              <outline text="04. Ràng buộc · Không chạy HTML mô hình" _id="C29.04">
+                <outline text="05. Kiến trúc · Practice và UI blocks" _id="C29.05">
+                  <outline text="06. Phân hệ · Chat và Reader dùng chung" _id="C29.06">
+                    <outline text="07. Mô đun · Practice và lesson" _id="C29.07">
+                      <outline text="08. Thành phần · Tham chiếu hỏi tiếp" _id="C29.08">
+                        <outline text="09. Công việc · Thử đúng, sai và đặt lại" _id="C29.09">
+                          <outline text="10. Nghiệm thu · Hiểu và mở lại nguồn" _id="C29.10">
+                            <outline text="Tách kiểm thao tác với điểm chất lượng nội dung." _id="C29.10a" />
+                          </outline>
+                          <outline text="Kiểm giải thích, mobile và giữ đoạn đang soạn." _id="C29.09a" />
+                        </outline>
+                        <outline text="Gửi lựa chọn cùng phiên bản khối đã lưu." _id="C29.08a" />
+                      </outline>
+                      <outline text="Nguồn, đáp án và phiên bản khối được lưu." _id="C29.07a" />
+                    </outline>
+                    <outline text="Bài tập ở Chat toàn màn hình hoặc trong Reader." _id="C29.06a" />
+                  </outline>
+                  <outline text="Máy chủ kiểm khối, bản dịch và nguồn." _id="C29.05a" />
+                </outline>
+                <outline text="Trình duyệt chỉ kết xuất dữ liệu có kiểu." _id="C29.04a" />
+              </outline>
+              <outline text="Làm bài rồi hỏi về phần chưa hiểu." _id="C29.03a" />
+            </outline>
+            <outline text="Cả đáp án và phương án nhiễu cần giải thích được." _id="C29.02a" />
+          </outline>
+          <outline text="Người học muốn ôn lại ý chính trong PDF." _id="C29.01a" />
+        </outline>
+      </outline>
+      <outline text="58. Xác nhận công cụ và MCP" _id="C30" _note="CÓ MÃ · CẦN NGHIỆM THU · Công cụ đã có phạm vi giới hạn. Mở rộng nhiều nguồn và vận hành thật vẫn thuộc giai đoạn sau.">
+        <outline text="01. Tầm nhìn · Tính hoặc tìm có kiểm soát" _id="C30.01">
+          <outline text="02. Nghiệp vụ · Duyệt phạm vi trước khi làm" _id="C30.02">
+            <outline text="03. Chức năng · Đề xuất rồi xác nhận" _id="C30.03">
+              <outline text="04. Ràng buộc · Giữ quyền và ngân sách" _id="C30.04">
+                <outline text="05. Kiến trúc · Graph và worker riêng" _id="C30.05">
+                  <outline text="06. Phân hệ · Sandbox hoặc research" _id="C30.06">
+                    <outline text="07. Mô đun · Proposals và research" _id="C30.07">
+                      <outline text="08. Thành phần · Container và MCP stdio" _id="C30.08">
+                        <outline text="09. Công việc · Thử từ chối và quá hạn" _id="C30.09">
+                          <outline text="10. Nghiệm thu · Kết quả có giới hạn rõ" _id="C30.10">
+                            <outline text="Metadata không chứng minh toàn văn. Chưa chạy mã tùy ý." _id="C30.10a" />
+                          </outline>
+                          <outline text="Không có tác động khi chưa được xác nhận hợp lệ." _id="C30.09a" />
+                        </outline>
+                        <outline text="Container không mạng. Crossref chỉ DOI, tiêu đề." _id="C30.08a" />
+                      </outline>
+                      <outline text="Khớp đề xuất với tin nhắn và hội thoại gốc." _id="C30.07a" />
+                    </outline>
+                    <outline text="Phép tính định trước hoặc tra metadata thư mục." _id="C30.06a" />
+                  </outline>
+                  <outline text="API không trực tiếp dùng socket Docker." _id="C30.05a" />
+                </outline>
+                <outline text="Đề xuất hết hạn sau 10 phút, kiểm lại tham số." _id="C30.04a" />
+              </outline>
+              <outline text="Người dùng chấp nhận hoặc từ chối trong chat." _id="C30.03a" />
+            </outline>
+            <outline text="Chỉ gửi từ khóa hoặc dữ liệu đã xác nhận." _id="C30.02a" />
+          </outline>
+          <outline text="Người đọc muốn kiểm mức tăng hoặc tìm bài liên quan." _id="C30.01a" />
+        </outline>
+      </outline>
+      <outline text="59. SOLID theo mã hiện tại" _id="F29" _note="ĐÁNH GIÁ MAIN 503a129 · Đọc nguyên tắc, bằng chứng rồi giới hạn. Chi tiết và liên kết mã ở chương 19 và engineering-main.md.">
+        <outline text="S · Một trách nhiệm" _id="F29.01" _note="LibraryPolicy kiểm quyền. IngestionWorker.process_one_job dài 214 dòng, TranslationWorker.process_one_job dài 244. Giữ lease, checkpoint và transaction khi tách.">
+          <outline text="Policy nhỏ, worker trên 200 dòng cần tách theo bước." _id="F29.01a" />
+        </outline>
+        <outline text="O · Mở rộng" _id="F29.02" _note="backend/translation/provider.py có MockBatchProvider và LunaBatchProvider. Chat.__init__ tạo ChatProvider. Registry chỉ thêm khi có nhu cầu thay thế.">
+          <outline text="BatchProvider thay cách dịch. Chat còn tạo provider trực tiếp." _id="F29.02a" />
+        </outline>
+        <outline text="L · Thay thế hợp đồng" _id="F29.03" _note="Outcome và Usage kiểm token. Thiếu usage sau dispatch phải giữ UNKNOWN, không coi là thành công 0 token.">
+          <outline text="Mock và thật cần giữ cùng kết quả, lỗi và usage." _id="F29.03a" />
+        </outline>
+        <outline text="I · Cổng nhỏ" _id="F29.04" _note="TranslationProvider, StructuredTranslationClient và OfflineModel có phạm vi nhỏ. Ưu tiên tách Ledger, Clock, Search ở nơi cần kiểm thử riêng.">
+          <outline text="Desktop có Protocol nhỏ. Chat còn nhận gateway lớn." _id="F29.04a" />
+        </outline>
+        <outline text="D · Đảo chiều phụ thuộc" _id="F29.05" _note="Chat gọi repo._operation và repo._release. LexoraDatabase gộp nhiều nghiệp vụ. Dùng phương thức công khai mà vẫn giữ thứ tự khóa.">
+          <outline text="Có injection. Chat còn gọi private repository và SQL." _id="F29.05a" />
+        </outline>
+      </outline>
+      <outline text="60. Mười Design Patterns" _id="F30" _note="ĐÁNH GIÁ MAIN 503a129 · Có căn cứ cho một số mẫu. Mười tên được đánh giá, không đặt mục tiêu dùng đủ mọi mẫu.">
+        <outline text="Strategy" _id="F30.01" _note="backend/translation/provider.py">
+          <outline text="BatchProvider có Mock và Luna qua hợp đồng translate." _id="F30.01a" />
+        </outline>
+        <outline text="Adapter" _id="F30.02" _note="backend/ai/responses.py và adapter dịch trong Desktop.">
+          <outline text="Responses chuyển HTTP thành Outcome và Usage." _id="F30.02a" />
+        </outline>
+        <outline text="Observer" _id="F30.03" _note="backend/chat/store.py và router.py">
+          <outline text="SSE thông báo từ event lưu bền và tiếp tục theo ID." _id="F30.03a" />
+        </outline>
+        <outline text="Facade" _id="F30.04" _note="songngu/translation/workflow.py và backend/qa/service.py">
+          <outline text="PageWorkflow và Questions điều phối qua điểm vào gọn." _id="F30.04a" />
+        </outline>
+        <outline text="Factory Method" _id="F30.05" _note="create_web_app lắp app, chưa có lớp con ghi đè phương thức tạo.">
+          <outline text="Application factory có mã. Chưa có mẫu GoF kế thừa." _id="F30.05a" />
+        </outline>
+        <outline text="State" _id="F30.06" _note="held, dispatched, unknown, settled, released và graph.">
+          <outline text="Gateway và Chat có trạng thái cùng luật chuyển." _id="F30.06a" />
+        </outline>
+        <outline text="Chain of Responsibility" _id="F30.07" _note="Giữ tên pipeline cho chuỗi xác thực, quyền, hạn mức và kiểm kết quả.">
+          <outline text="Có pipeline kiểm tra. Chưa có chuỗi handler GoF." _id="F30.07a" />
+        </outline>
+        <outline text="Template Method" _id="F30.08" _note="PageWorkflow và worker phối hợp các thành phần.">
+          <outline text="Composition tổ chức bước. Chưa có khuôn lớp cha." _id="F30.08a" />
+        </outline>
+        <outline text="Decorator" _id="F30.09" _note="Không gán tên Decorator chỉ vì có đo lường hoặc kiểm quyền.">
+          <outline text="Chưa đủ bằng chứng cho một mẫu Decorator riêng." _id="F30.09a" />
+        </outline>
+        <outline text="Command" _id="F30.10" _note="Đề xuất công cụ cần xác nhận, đúng tham số và còn hạn.">
+          <outline text="Turn, operation và job lưu bền, có chống lặp." _id="F30.10a" />
+        </outline>
+      </outline>
+      <outline text="61. Clean Code và nợ kỹ thuật" _id="F31" _note="ĐÁNH GIÁ MAIN 503a129 · Các đề nghị sửa theo nhu cầu và rủi ro. Giữ hành vi, transaction và thứ tự khóa khi tái cấu trúc.">
+        <outline text="Tên và kiểu" _id="F31.01" _note="Ưu tiên nơi người đọc khó xác định run, connection và dữ liệu của dịch vụ.">
+          <outline text="Giảm c, r, Row và Any tại các biên quan trọng." _id="F31.01a" />
+        </outline>
+        <outline text="Kích thước hàm" _id="F31.02" _note="Số dòng là dấu hiệu để đọc kỹ, không tự chứng minh một hàm sai.">
+          <outline text="payload 222 dòng, verify 213 dòng ở chat/content.py." _id="F31.02a" />
+        </outline>
+        <outline text="Tách trách nhiệm" _id="F31.03" _note="Giữ regression cho worker bị dừng, thu hồi quyền và kết quả gửi lặp.">
+          <outline text="Tách lấy lease, xử lý và công bố theo bất biến." _id="F31.03a" />
+        </outline>
+        <outline text="Phụ thuộc private" _id="F31.04" _note="Chat đang gọi repo._operation và repo._release.">
+          <outline text="Tạo phương thức nghiệp vụ công khai cho ledger." _id="F31.04a" />
+        </outline>
+        <outline text="Import tùy chọn" _id="F31.05" _note="Bắt ImportError có thể che lỗi import bên trong. Chưa ghi đây là sự cố đã xảy ra.">
+          <outline text="Kiểm router bắt buộc trong smoke bản dựng." _id="F31.05a" />
+        </outline>
+        <outline text="Dữ liệu mẫu" _id="F31.06" _note="Hàm seed dài 188 dòng. Tách cấu hình dev khỏi nghiệp vụ người dùng.">
+          <outline text="Tách seed_dev_fixtures khỏi lớp DB khi bảo trì." _id="F31.06a" />
+        </outline>
+        <outline text="Kiểm quyền nhiều thời điểm" _id="F31.07" _note="Lặp kiểm quyền có lý do vì quyền có thể thay đổi khi đang chờ.">
+          <outline text="Giữ kiểm trước tìm, gửi, công bố và mở lại." _id="F31.07a" />
+        </outline>
+      </outline>
+      <outline text="62. Quality và điều kiện nghiệm thu" _id="F32" _note="ĐÁNH GIÁ MAIN 503a129 · Đọc kết quả cùng phạm vi, mẫu số và giới hạn. Có mã và test đạt chưa đủ để mở Production.">
+        <outline text="Kiểm thử main" _id="F32.01" _note="36 tệp theo workflow, 8 phút 6 giây. Mock provider, 0 ngân sách API.">
+          <outline text="721 đạt, 2 bỏ qua, 0 lỗi trên PostgreSQL riêng." _id="F32.01a" />
+        </outline>
+        <outline text="Kiểm tra tĩnh" _id="F32.02" _note="Không suy từ lint sang chất lượng ngữ nghĩa hoặc coverage.">
+          <outline text="Ruff backend đạt. Chưa đo coverage mới." _id="F32.02a" />
+        </outline>
+        <outline text="AI DEV v6" _id="F32.03" _note="Số liệu từ báo cáo main, không chạy lại model trả phí trong lần này.">
+          <outline text="283/300 ngữ nghĩa, 280/300 đầy đủ hành vi." _id="F32.03a" />
+        </outline>
+        <outline text="Gate còn mở" _id="F32.04" _note="Trạng thái DEV_FAIL, HELDOUT_LOCKED theo protocol v6.">
+          <outline text="Abstain 29/30, hai ca review. Heldout còn khóa." _id="F32.04a" />
+        </outline>
+        <outline text="Trích dẫn" _id="F32.05" _note="Giữ mẫu số, corpus và revision. Không suy ra độ đúng mọi tài liệu.">
+          <outline text="614/614 chính xác và 425/425 bao phủ trên DEV." _id="F32.05a" />
+        </outline>
+        <outline text="Chịu lỗi" _id="F32.06" _note="Không gọi toàn hệ thống exactly-once khi mạng có thể mất phản hồi.">
+          <outline text="Test replay, mất ACK, UNKNOWN và thu hồi nguồn." _id="F32.06a" />
+        </outline>
+        <outline text="Hiệu năng" _id="F32.07" _note="Đo độ trễ, hàng đợi, lỗi theo số phiên, loại PDF và độ dài.">
+          <outline text="Chưa xác nhận SLA và tải Production." _id="F32.07a" />
+        </outline>
+        <outline text="Điều kiện mở rộng" _id="F32.08" _note="Tách chỉ số kỹ thuật, AI, giao diện và môi trường triển khai.">
+          <outline text="P0 chốt gate, P1 vận hành, P2 công cụ, P3 tổ chức." _id="F32.08a" />
+        </outline>
+      </outline>
+    </outline>
+  </body>
+</opml>

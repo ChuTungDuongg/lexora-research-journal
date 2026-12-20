@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "21 slides, 16 main, 600 seconds, embedded fonts ready offline",
+    "16:9 uniform scaling at 1920, 1366, 1280 and phone 390; no page overflow",
+    "arrows, Space, Home, End, appendix, contents, pinned sources, notes and Escape",
+    "separate presenter window, synchronized navigation, 10-minute clock and reset",
+    "inline edit, local persistence, Ctrl+S export, original remains unchanged",
+    "mouse wheel and horizontal swipe"
+  ],
+  "issues": [],
+  "javascript_errors": [],
+  "slides": 21,
+  "main_slides": 16,
+  "main_seconds": 600,
+  "offline": true
+}

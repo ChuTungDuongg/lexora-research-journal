@@ -1,0 +1,121 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lexora · Ba màn hình hệ thống</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f6;color:#122f45;font:15px/1.54 "Segoe UI",Arial,sans-serif}header{background:#102f45;color:white}header>div,main,footer{width:min(1140px,94%);margin:auto}header>div,.flex,nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header>div,.spread{justify-content:space-between}header>div{padding:16px 0}header strong{letter-spacing:-1px;font-size:27px}header span{color:#93e2d5;font-size:11px;text-transform:uppercase;letter-spacing:2px}button,select,input{font:inherit;font-weight:600;max-width:100%;color:inherit;border:1px solid #c3d3d6;border-radius:8px;background:white;padding:8px 13px}button{cursor:pointer}button:hover:not(:disabled),button.on,.go{background:#00746b;border-color:#00746b;color:white}button:disabled{opacity:.48;cursor:default}nav button{background:transparent;border-color:#496273;font-size:14px}nav button.on{color:#103544;background:#a8eddb}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,4vw,35px);letter-spacing:-1.1px;line-height:1.23}h2{font-size:20px}h3{font-size:16px}main{padding-top:26px}.grid,.stats{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin:15px 0}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}section,.stat{background:white;border:1px solid #dbe4e6;border-radius:15px;padding:21px;min-width:0}.stat{padding:15px 20px}.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.stat small,small,footer,p{color:#4e6575}small{font-size:13px}.tag,.alert,.pill{color:#00665d;font-weight:700;font-size:12px}.tag{letter-spacing:1.6px;text-transform:uppercase}.pill{background:#e1f5ee;padding:4px 10px;border-radius:20px;display:inline-block}.alert,.panel{padding:15px;border-radius:10px;background:#ecf7f6;margin:10px 0;font-size:14px}.warn{background:#fff0dc;color:#884518}.danger{color:#a13d28}.panel{border:1px solid #c4e1df}.scroll{overflow:auto}table{text-align:left;border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}td,th{padding:11px;border-bottom:1px solid #e1e9e9}th{font-size:12px;color:#4f6973;background:#f4f8f8}tr.active{background:#f2fbf8}td button{font-size:13px;padding:5px 12px}label{display:inline-block;margin:5px 8px 5px 0}input{width:145px}input[type=checkbox]{width:17px;height:17px;accent-color:#00746b;vertical-align:middle}progress{accent-color:#008075;width:100%}footer{padding:20px 0;font-size:13px}.hero{background:#12374b;color:white}.hero p,.hero small{color:#bad3df}.hero select{color:#12374b}.log{font-size:14px;border-top:1px solid #dfebed;padding:9px 0}.log span{color:#00746b;font-weight:700;margin-right:9px}code{font-size:14px}button:focus-visible,select:focus-visible{outline:3px solid #db9116}@media(max-width:720px){.stats,.grid{grid-template-columns:1fr}.stats{gap:6px}.stat{padding:10px 14px}.stat b{font-size:19px}nav{gap:5px}nav button{padding:8px;font-size:12px}section{padding:15px}body{font-size:14px}.flex{gap:7px}}
+</style><header><div><div class="flex"><strong>Lexora</strong><span> / Bản mô phỏng</span></div><nav aria-label="Đổi vai trò trong bản mô phỏng"></nav></div></header>
+<main></main><footer>Chỉ dùng dữ liệu giả định. Các thao tác diễn ra trong trình duyệt, không gọi API, không thu tiền và không thay đổi tài khoản thật. Tải lại trang để bắt đầu lại.</footer>
+<script>
+const $=s=>document.querySelector(s),fmt=n=>Math.round(n).toLocaleString('vi-VN'),names=['Người dùng','Quản trị viên hệ thống','Nhân viên hệ thống'],ai=['Lexora AI','Lexora AI Pro','Lexora AI Ultra'],fam=['Luna','Terra','Sol'],ver=['6.0','6.1','6.2'],model=['gpt-6-luna','gpt-6.1-terra','gpt-6.2-sol'],rate=[.1,1,2],features=['Dịch đoạn','Hỏi đáp RAG','Agentic RAG · P2','Trợ lý MCP · P2'],use=[[2000,2400],[1600,400],[3800,800],[1500,500]],plans=['Free','Plus','Pro','Ultra'],statusName=['Hoạt động','Đình chỉ 24 giờ','Vô hiệu hóa'],groups=['Hỗ trợ · A17','Trực vận hành','Đánh giá AI','Xem tổng chi phí']
+let role=1,account=0,grant=[true,true,false,false],version=[0,0,0],previous=[null,null,null],edit=1,draft=1,valid=false,notes='',log=[],budget=5000000,cost=4189500,incident=0,plan=2,tier=1,op=0,sessions=[[200000,0,0],[800000,0,0],[125000,15000,0],[10000000,400000,100000]],message='',logged=true,history=[]
+const destination=(i,v=version[i])=>v?'demo-'+fam[i].toLowerCase()+'-B':model[i],price=(i,v=version[i])=>rate[i]*(v?1.1:1),cash=(i,v=version[i])=>fmt(.38*price(i,v)*27000)+' đ',logit=s=>log.unshift('<span>'+String(log.length+1).padStart(2,'0')+' · '+names[role]+'</span>'+s),stat=(a,b,c)=>'<div class="stat"><small>'+a+'</small><b>'+b+'</b><small>'+c+'</small></div>',btn=(a,b,c='',d=false)=>'<button type="button" '+(d?'disabled ':'')+' class="'+c+'" onclick="'+b+'">'+a+'</button>',select=(id,list,chosen,fn)=>'<select id="'+id+'" aria-label="'+({tier:'Mức AI',op:'Tính năng',plan:'Gói thuê bao',draft:'Đích mới',reason:'Lý do'})[id]+'" onchange="'+fn+'">'+list.map((s,i)=>'<option value="'+i+'" '+(i==chosen?'selected':'')+'>'+s+'</option>').join('')+'</select>',area=()=>'<div class="stats">'+stat('Hàng đợi dịch',incident===2?'48 giây':'130 giây',incident===2?'Ổn định trong 5 phút':'Quá 120 giây trong 5 phút')+stat('Hỏi đáp · p95','3,2 giây','Đến token đầu tiên · 150 lượt')+stat('Tỷ lệ lỗi','0,67%','1 lỗi trên 150 lượt')+'</div>'
+function switchRole(i){role=i;render()}
+function choose(i){if(role!==1)return;edit=i;draft=1-version[i];valid=false;notes='';render()}
+function evaluateDraft(ok){if(role!==1)return;valid=ok;notes=ok?'Đạt bộ thử mẫu cho bốn tính năng. Trích đúng 20/20. Có thể mở thử trong nhóm mô phỏng.':'Chặn phát hành. Chỉ 18/20 trích dẫn đúng (90%), cần ít nhất 95%.';logit(ai[edit]+' · '+notes);render()}
+function publish(revert){
+ if(role!==1||(!revert&&!valid)||(revert&&previous[edit]===null))return
+ let old=destination(edit),v=version[edit];version[edit]=revert?previous[edit]:draft;previous[edit]=revert?null:v
+ logit((revert?'Khôi phục ':'Mở thử ')+ai[edit]+' · '+old+' → '+destination(edit)+' · Áp dụng cho bốn tác vụ mới của tài khoản mẫu.');choose(edit)
+}
+function state(i){if(role!==1||i===account||i===1&&account!==0)return;let why=$('#reason').selectedOptions[0].text;logit('A17 · '+statusName[account]+' → '+statusName[i]+' · '+why);account=i;logged=false;render()}
+function limit(){if(role!==1)return;let n=Number($('#budget').value);if(!Number.isSafeInteger(n)||n<1||n>1e12){$('#budget').reportValidity();return}budget=n;logit('Đặt ngân sách tháng '+fmt(n)+' đồng.');render()}
+function change(i){if(role!==1)return;grant[i]=!grant[i];logit((grant[i]?'Cấp ':'Thu hồi ')+groups[i]+' · Mai');render()}
+function ack(){if(role!==2||!grant[1]||incident>=2)return;incident++;logit(incident===1?'Nhận sự cố hàng đợi.':'Khôi phục worker, kiểm tra không trừ trùng và đóng sự cố.');render()}
+function admin(){let pct=100*cost/budget
+return '<div class="stats">'+stat('Chi phí API tháng mẫu',fmt(cost)+' đ',pct>=80?'Đã chạm ngưỡng cảnh báo 80%':'Dưới ngưỡng cảnh báo')+stat('Ngân sách đã dùng',pct.toFixed(1).replace('.',',')+'%','Dự toán '+fmt(budget)+' đ')+stat('Hàng đợi dịch',incident===2?'48 giây':'130 giây',['Cần xử lý · C12','Nhân viên đã nhận','Đã phục hồi'][incident])+'</div>'+
+'<section><div class="flex spread"><h2>Ánh xạ mô hình</h2><span class="pill">4 tính năng dùng chung</span></div><p>Đổi mã đích cho các yêu cầu mới. Tên người dùng thấy và hạn mức theo gói được giữ nguyên.</p><div class="scroll"><table><thead><tr><th>Tên hiển thị</th><th>Dòng</th><th>Phiên bản</th><th>Mã đích hiện tại</th><th>Chi phí PDF C9</th><th>Thao tác</th></tr></thead><tbody>'+ai.map((a,i)=>'<tr class="'+(i===edit?'active':'')+'"><td><b>'+a+'</b></td><td>'+fam[i]+'</td><td>'+(version[i]?'B · mô phỏng':ver[i])+'</td><td><code>'+destination(i)+'</code></td><td>'+cash(i)+'</td><td>'+btn('Chỉnh sửa','choose('+i+')',i===edit?'on':'')+'</td></tr>').join('')+'</tbody></table></div>'+
+'<div class="panel"><div class="tag">MLOps · '+ai[edit]+'</div><div class="flex spread"><label>Đích đề nghị '+select('draft',[model[edit],destination(edit,1)],draft,'draft=+this.value;valid=false;notes=\'\';render()')+'</label><b>PDF 100 trang &nbsp; '+cash(edit)+' → '+cash(edit,draft)+'</b></div><small>Bản B là ví dụ giả định có giá cao hơn 10%. Mã demo không dùng để gọi API.</small><p>Kiểm tra cả dịch, hỏi đáp, Agentic RAG và trợ lý MCP trước khi mở thử.</p><div class="flex">'+btn('Thử lỗi 18/20','evaluateDraft(false)','',draft===version[edit])+btn('Thử đạt 20/20','evaluateDraft(true)','',draft===version[edit])+btn('Mở thử','publish(false)','go',!valid)+btn('Quay lại bản cũ','publish(true)','',previous[edit]===null)+'</div>'+(notes?'<div role="status" class="alert '+(!valid?'warn':'')+'">'+notes+'</div>':'')+'</div><small>Nhóm thử gồm tài khoản mẫu A17. Chi phí C9 dựa trên 55.000 token vào, 65.000 token ra và 27.000 đồng/USD.</small></section>'+
+'<div class="grid"><section><h2>Tài khoản A17</h2><p>Minh An · '+statusName[account]+'</p><label>Lý do '+select('reason',['Xác minh sự cố','Yêu cầu của chủ tài khoản','Đã xác minh danh tính'],account?2:0,'')+'</label><div class="flex">'+btn('Đình chỉ 24 giờ','state(1)','',!!account)+btn('Vô hiệu hóa','state(2)','danger',account===2)+btn('Khôi phục','state(0)','',!account)+'</div></section>'+
+'<section><h2>Phân quyền nhân viên</h2><p>Mai · Chỉ cấp quyền trong ca trực mẫu</p>'+groups.map((g,i)=>'<label><input type="checkbox" onchange="change('+i+')" '+(grant[i]?'checked':'')+'> '+g+'</label>').join('')+'</section></div>'+
+'<section><h2>Ngân sách tháng và giám sát</h2><div class="flex"><label>Ngân sách (đồng) <input type="number" min="1" max="1000000000000" required id="budget" value="'+budget+'"></label>'+btn('Lưu ngân sách','limit()')+'</div><progress value="'+Math.min(100,pct)+'" max="100"></progress>'+area()+'</section>'+
+'<section style="margin-top:14px"><h2>Nhật ký quản trị</h2>'+(log.slice(0,8).map(a=>'<div class="log">'+a+'</div>').join('')||'<small>Chưa có thay đổi trong phiên này.</small>')+'<h3>Đối soát tài khoản A17</h3>'+(history.map(a=>'<div class="log">'+a+'</div>').join('')||'<small>Thực hiện một tác vụ ở màn hình người dùng để xem mã đích và chi phí.</small>')+'</section>'}
+function staff(){return '<p>Mai · Quyền có hiệu lực trong ca trực mẫu. Quản trị viên có thể thu hồi từng quyền.</p>'+(grant[1]?area()+'<section><h2>Sự cố C12 · Hàng đợi dịch</h2><p>'+['Việc lâu nhất đã chờ hơn hai phút liên tục trong năm phút.','Worker mất kết nối. Chỉ chạy lại phần chưa gửi, đối soát các lô đã gọi.','Thời gian chờ dưới 60 giây trong năm phút. Số việc tồn giảm, không trừ trùng.'][incident]+'</p>'+btn(['Nhận sự cố','Mô phỏng phục hồi và đối soát','Đã đóng'][incident],'ack()','go',incident===2)+'</section>':'')+
+'<div class="grid">'+(grant[0]?'<section><h2>Phiếu hỗ trợ A17</h2><p>Minh An · '+statusName[account]+'</p>'+btn('Gửi đề nghị xem xét','if(role===2&&grant[0]){logit(\'Đề nghị xem xét A17\');this.textContent=\'Đã đề nghị\';this.disabled=true}')+'</section>':'')+(grant[2]?'<section><h2>Đánh giá mẫu</h2>'+btn('Chạy bộ thử trích dẫn','this.textContent=\'18/20 đúng · Chưa đạt 95%\'')+'</section>':'')+(grant[3]?'<section><h2>Chi phí API tháng mẫu</h2>'+fmt(cost)+' đồng</section>':'')+'</div>'+(grant.some(Boolean)?'':'<div class="alert">Chưa được cấp quyền cho ca này.</div>')}
+function runTask(){if(trial)return;
+ if(role!==0||account||!logged||tier>Math.max(0,plan-1))return
+ const [a,b]=use[op],n=a+b,s=sessions[plan]
+ if(s[0]<n||tier&&s[tier]<n)message='Hạn mức còn lại không đủ. Hãy chọn mức AI khác, nâng gói hoặc đợi kỳ mới.'
+ else{s[0]-=n;if(tier)s[tier]-=n;message=features[op]+' · '+ai[tier]+' · Đã dùng '+fmt(n)+' token.';let fee=(a+5*b)*price(tier)*.027;history.unshift(features[op]+' · '+ai[tier]+' · '+destination(tier)+' · '+fmt(n)+' token · '+fmt(fee)+' đ');cost+=fee}
+ render()
+}
+function user(){
+ if(account||!logged)return '<section><h2>'+statusName[account]+'</h2><p>Phiên trước đã bị thu hồi. '+(account?'Tạm dừng truy cập trực tuyến.':'Đăng nhập lại để tiếp tục với số dư đã lưu.')+'</p>'+btn('Đăng nhập lại','logged=true;render()','go',!!account)+'</section>'
+ let s=sessions[plan];return '<div class="flex spread"><p>Minh An · Notebook nghiên cứu · A17</p><label>Thử quyền theo gói '+select('plan',plans,plan,'plan=+this.value;tier=Math.max(0,plan-1);message=\'\';render()')+'</label></div><div class="stats">'+stat('Tổng còn lại',fmt(s[0]),'token trong tháng')+stat('Mức đã chọn',ai[tier],tier?fmt(s[tier])+' token trong tổng gói':'Dùng tổng gói')+stat('Tác vụ mẫu',fmt(use[op][0]+use[op][1]),'token dự kiến')+'</div><section class="hero"><h2>Đọc và nghiên cứu</h2><p>Chọn một mức AI rồi lần lượt thử bốn tác vụ. Hai mục P2 minh họa tính năng dự kiến sau MVP.</p><label>Tính năng '+select('op',features,op,'op=+this.value;message=\'\';render()')+'</label><label>Mức AI '+select('tier',ai.slice(0,Math.max(1,plan)),tier,'tier=+this.value;message=\'\';render()')+'</label><p>'+['Dịch một đoạn ngắn trong PDF đã có.','Tìm câu trả lời kèm bằng chứng từ nguồn được chọn.','Tìm và kiểm tra bằng chứng qua hai vòng truy xuất.','Chỉ gửi từ khóa “truy xuất đa ngôn ngữ” khi bạn duyệt. Tra DOI riêng không trừ token AI.'][op]+'</p>'+btn(op===3?'Duyệt từ khóa và chạy thử':'Chạy thử','runTask()','go')+(message?'<div class="alert" role="status">'+message+'</div>':'')+'</section><div class="alert">Mỗi gói dùng một số dư mẫu riêng. Chọn Pro và Lexora AI Pro để thử C15. Sau bốn tác vụ, tổng còn 112.000 token, trong đó Pro còn 2.000.</div>'}
+function render(){$('nav').innerHTML=names.map((a,i)=>btn(a,'switchRole('+i+')',role===i?'on':'')).join('');$('main').innerHTML='<div class="tag">0'+(role+1)+' &nbsp; / &nbsp; '+names[role]+'</div><h1>'+['Không gian nghiên cứu','Quản trị hệ thống','Ca trực vận hành'][role]+'</h1>'+[user,admin,staff][role]()}
+render()
+</script>
+<style>
+.mode{border-top:4px solid #0a8577;margin:14px 0}.mode h2{margin:2px 0}.flip{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid #b8cfce;border-radius:30px;background:white;color:#143b50}.flip i{position:relative;width:49px;height:26px;border-radius:16px;background:#087e73}.flip i:after{content:"";border-radius:50%;background:white;position:absolute;left:4px;top:4px;width:18px;height:18px}.flip[aria-checked=true] i{background:#925219}.flip[aria-checked=true] i:after{left:27px}.flip:hover:not(:disabled){background:#edf7f6;color:#103544}.bigline{font-size:19px;font-weight:600;line-height:1.4}.pick{min-height:130px}textarea{width:100%;min-height:70px;font:inherit;padding:10px;border-radius:7px;border:1px solid #a8bbc1}.sample{background:#f2f7f9;padding:12px;border-radius:10px}.sample strong{display:block;color:#00746b}.hero .alert{color:#12374b}button[role=switch] em{font-style:normal;color:#627380;font-weight:400}.trial-banner{margin:14px 0;padding:10px 16px;border-left:4px solid #008475;background:#dff1ed;font-size:14px}.trial-banner.prod{background:#fff0db;border-color:#90541c}
+</style>
+<script>
+const originalRender=render
+let trial=true,confirming=false,join=-1,invite=1,inviteOpen=true,serial=1,publicJoin=true,trialAccounts=[],field=0,activity='',prodField=0
+const subjects=['Tổng quát','Y khoa','Công nghệ thông tin','Kinh tế','Luật','Liên ngành','Ngành khác'],examples=[
+['A source is available.','Có một nguồn tài liệu.','Nguồn có sẵn.'],
+['Recall was tested after 24 hours.','Khả năng nhớ lại được kiểm tra sau 24 giờ.','Khoảng thời gian là 24 giờ.'],
+['Recall@5 reached 85%.','Độ bao phủ của năm kết quả đầu đạt 85%.','Chỉ số được đo trên năm kết quả đầu.'],
+['The rate rose from 5% to 7%.','Tỷ lệ tăng từ 5% lên 7%.','Chênh lệch là hai điểm phần trăm.'],
+['Article 3 excludes Annex A.','Điều 3 loại trừ Phụ lục A.','Phần ngoại lệ là Phụ lục A.'],
+['The model compares two clinical datasets.','Mô hình so sánh hai bộ dữ liệu lâm sàng.','Có hai bộ dữ liệu.'],
+['The study includes two examples.','Nghiên cứu gồm hai ví dụ.','Tác giả nêu hai ví dụ.']]
+function setMode(yes){
+ if(role!==1||!confirming)return
+ if(yes){
+  trial=!trial;join=-1;activity='';message='';field=0
+  logit('Đổi chế độ → '+(trial?'Demo':'Production')+' · Kiểm tra cách ly và xác nhận trong bản mô phỏng.')
+ }
+ confirming=false;render()
+}
+function issue(){
+ if(role!==1||!trial)return
+ invite=Number($('#issued').value);if(![0,1].includes(invite))return
+ serial++;inviteOpen=true;logit('Tạo lời mời mẫu D'+serial+' · '+plans[invite]);render()
+}
+function adminTrial(){
+return '<section class="mode"><div class="flex spread"><div><div class="tag">C22 · Trước buổi gặp mentor</div><h2>Chế độ phục vụ</h2></div><button id="flip" class="flip" role="switch" aria-label="Bật Production" aria-checked="'+!trial+'" onclick="confirming=true;render()">'+(trial?'Demo':'<em>Demo</em>')+'<i></i>'+(!trial?'Production':'<em>Production</em>')+'</button></div>'+
+(confirming?'<div class="alert warn">Chuyển sang '+(trial?'Production':'Demo')+' trong bản mô phỏng? Phiên thử sẽ đóng. Giữ riêng số dư, tài liệu và giao dịch của từng môi trường. Không thu tiền.<div class="flex" style="margin-top:10px">'+btn('Xác nhận chuyển','setMode(true)','go')+btn('Hủy','setMode(false)')+'</div></div>':'')+
+(trial?'<p>Tài khoản khách chỉ sử dụng Lexora AI với Luna. Gói Pro, Ultra và thanh toán bị khóa. Mô phỏng trong một phiên, không gửi email.</p><div class="flex spread"><label><input type="checkbox" onchange="publicJoin=this.checked;render()" '+(publicJoin?'checked':'')+'> Cho tự đăng ký Free</label><div class="flex"><label>Cấp tài khoản <select id="issued"><option value="0">Free</option><option value="1" '+(invite?'selected':'')+'>Plus</option></select></label>'+btn('Tạo lời mời','issue()','go')+'</div></div><div class="alert">Lời mời D'+serial+' · '+plans[invite]+' · '+(inviteOpen?'Có thể kích hoạt một lần trên màn Người dùng':'Đã kích hoạt')+' · '+trialAccounts.length+' tài khoản mẫu</div><small>Đợt thử kết thúc khi chuyển chế độ. Các bảng quản trị bên dưới dùng bộ dữ liệu A17 riêng để kiểm thử cấu hình Production.</small>':'<p>Production giả lập cho phép kiểm tra mọi gói trên tài khoản A17. Không kết nối dịch vụ thật.</p>')+'</section>'
+}
+function enterTrial(kind){
+ if(!trial||role!==0||join!==-1)return
+ if((kind===0&&!publicJoin)||(kind===1&&!inviteOpen))return
+ let i=kind?invite:0
+ if(kind)inviteOpen=false
+ let j=kind===0?trialAccounts.findIndex(x=>x.public):-1
+ if(j<0){j=trialAccounts.length;trialAccounts.push({public:!kind,plan:i,balance:i?800000:200000,count:0,notes:[],seen:[]})}
+ join=j;field=trialAccounts[j].last||0;activity='';render()
+}
+function trySample(k){
+ const a=trialAccounts[join]
+ if(role!==0||!trial||!a||![0,1,2].includes(k))return
+ if(k===2){if(!a.plan)return;a.notes.push(examples[field][1]);activity='Đã lưu ghi chú vào tài khoản mẫu.'}
+ else if(k===1&&!a.seen.includes(field))activity='Dịch mẫu này trước để mở nguồn.'
+ else if(k===0&&a.seen.includes(field))activity=examples[field][1]+' · Mở lại bản có sẵn, không trừ thêm.'
+ else if(a.balance===0||(!a.plan&&k===0&&a.count>=3))activity='Đã hết hạn mức dùng thử. Liên hệ người tổ chức hoặc đợi kỳ mới.'
+ else{
+  let n=k?2000:120000
+  if(a.balance<n&&(a.plan||k))activity='Không đủ số dư cho tác vụ mẫu.'
+  else{
+   let sponsor=Math.max(n-a.balance,0);a.balance=Math.max(0,a.balance-n)
+   if(k===0){a.count++;a.seen.push(field)}
+   activity=examples[field][k+1]+' · '+(k?'Nguồn mẫu, trang 1':'Bản dịch mẫu')+' · '+fmt(n)+' token'+(sponsor?' · Lexora hỗ trợ '+fmt(sponsor):'')
+  }
+ }
+ render()
+}
+function fieldSelect(n,fn){return '<label>Lĩnh vực <select id="field" onchange="'+fn+'">'+subjects.map((f,i)=>'<option value="'+i+'" '+(n===i?'selected':'')+'>'+f+'</option>').join('')+'</select></label>'}
+function guest(){
+ if(join<0)return '<h2>Trải nghiệm Lexora trước buổi demo</h2><p>Chọn một cách vào. Dữ liệu và bước xác minh đều được mô phỏng trên thiết bị này.</p><div class="grid"><section><div class="tag">Tự đăng ký</div><h2>Free</h2><p class="pick">Xác minh email giả lập. Mỗi tháng có 200.000 token và tối đa ba PDF khi còn số dư. Bạn vẫn được dịch trọn tệp đã nhận.</p>'+btn(publicJoin?'Đăng ký và xác minh mẫu':'Tạm đóng đăng ký','enterTrial(0)','go',!publicJoin)+'</section><section><div class="tag">Tài khoản cấp sẵn · D'+serial+'</div><h2>'+plans[invite]+'</h2><p class="pick">Kích hoạt lời mời một lần do quản trị viên cấp. '+(invite?'Plus có 800.000 token, ghi chú và lưu vị trí đọc.':'Free dùng hạn mức công khai.')+'</p>'+btn(inviteOpen?'Kích hoạt tài khoản mẫu':'Lời mời đã dùng','enterTrial(1)','go',!inviteOpen)+'</section></div>'+trialAccounts.map((a,i)=>btn('Mở lại '+plans[a.plan]+' · '+(i+1),'join='+i+';field=trialAccounts[join].last||0;activity=\'\';render()')).join(' ')
+ const a=trialAccounts[join]
+ return '<div class="flex spread"><h2>'+plans[a.plan]+' dùng thử · Lexora AI</h2>'+btn('Đổi tài khoản','join=-1;activity=\'\';render()')+'</div><div class="stats">'+stat('Số dư',fmt(a.balance),'token trong tháng')+stat('PDF đã nhận',a.count+(a.plan?'':' / 3'),'Mỗi lĩnh vực có một PDF mẫu')+stat('Mức AI','Lexora AI','Không yêu cầu thẻ thanh toán')+'</div><section>'+fieldSelect(field,'field=+this.value;if(trialAccounts[join].plan)trialAccounts[join].last=field;activity=\'\';render()')+'<div class="sample"><strong>PDF mẫu · Trang 1</strong><div class="bigline">'+examples[field][0]+'</div></div><p>Minh họa chi phí trọn tệp theo C9 với 120.000 token và một câu hỏi 2.000 token. Chỉ hiển thị một câu trích.</p><div class="flex">'+btn(a.seen.includes(field)?'Xem lại bản dịch':'Dịch PDF mẫu','trySample(0)','go')+btn('Hỏi ý chính và xem nguồn','trySample(1)')+(a.plan?btn('Lưu ghi chú','trySample(2)'):'')+'</div>'+(activity?'<div class="alert" role="status">'+activity+'</div>':'')+(a.notes.length?'<h3>Ghi chú</h3>'+a.notes.join('<br>'):'')+'</section>'
+}
+render=function(){
+ originalRender()
+ const main=$('main'),h=main.querySelector('h1')
+ if(role!==1)confirming=false
+ if(role===0&&trial){main.innerHTML='<div class="tag">01 / Người dùng</div><h1>Không gian nghiên cứu</h1>'+guest()}
+ if(role===1)h.insertAdjacentHTML('afterend',adminTrial())
+ if(role===0&&!trial&&logged&&!account)h.insertAdjacentHTML('afterend',fieldSelect(prodField,'prodField=+this.value;render()')+'<p>'+examples[prodField][0]+'</p>')
+ main.insertAdjacentHTML('afterbegin','<div class="trial-banner '+(trial?'':'prod')+'"><b>'+(trial?'Demo · Free và Plus':'Production · Kiểm thử nội bộ')+'</b> &nbsp; / &nbsp; Mô phỏng ngoại tuyến · Không tạo tài khoản thật</div>')
+}
+render()
+</script>
+</html>
