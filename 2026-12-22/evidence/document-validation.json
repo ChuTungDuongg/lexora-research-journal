@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-22T01:08:08+07:00",
+  "scope": "documentation_only",
+  "local_markdown_links_checked": 107,
+  "broken_local_links": [],
+  "previous_snapshot_files_unchanged": 56,
+  "source_records_checked": 39,
+  "privacy_scan_findings": 0,
+  "language_review_files": [
+    "README.md",
+    "2026-12-22/evidence/experiment-summary.md",
+    "2026-12-22/README.md",
+    "2026-12-22/research/agentic-rag-and-autonomy.md",
+    "2026-12-22/research/ai-agent-engineering-lessons.md",
+    "2026-12-22/research/evaluation-and-user-experience.md",
+    "2026-12-22/research/infrastructure-decisions.md"
+  ],
+  "mermaid_diagrams": 3,
+  "mermaid_parse_and_render": "passed",
+  "additional_luna_inference": 0,
+  "additional_ai_grading": 0,
+  "product_code_edits": 0,
+  "note": "Validation reads existing evidence and checks documents. It does not rerun product tests or certify product readiness."
+}

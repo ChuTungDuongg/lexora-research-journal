@@ -1,0 +1,435 @@
+{
+  "title": "Nguồn đối chiếu nhật ký Lexora 22/12/2026",
+  "evidence_captured_at": "2026-12-22T00:56:06+07:00",
+  "git_observed_at": "2026-12-22T00:57:46+07:00",
+  "source_count": 39,
+  "method": "Read existing checkpoints, reports, product documentation and Git history. No new inference, grading, database mutation or product tests.",
+  "privacy": "Raw local evidence is not published. No personal account metadata, local machine paths, keys, balances or account quotas are included.",
+  "product": {
+    "repository": "https://github.com/ChuTungDuongg/Lexora-notebook",
+    "main": "1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb",
+    "local_candidate_commit": "ef3feef2a7c8a3d403027732ac427e8ec1f98a0bc80ae5aed2d75d5c5de0ecd1",
+    "local_branch": "codex/reader-rc3",
+    "candidate_status": "one local commit ahead of main; no remote branch at observation; not merged",
+    "local_worktree_clean": true
+  },
+  "sources": [
+    {
+      "id": "E01",
+      "label": "architecture-audit-detail.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "architecture-audit-detail.md",
+      "sha256": "3f13454965f762de9b70b3651bb4e67ffd1d6017b330445203f4486171b67a45",
+      "bytes": 10614,
+      "modified_at": "2026-12-21T12:12:51+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E02",
+      "label": "architecture-report.md",
+      "kind": "local_experiment_report",
+      "original_name": "architecture-report.md",
+      "sha256": "687aa44ae43a7fe024b6f0bb08fc8db4a5c947dd70ee406a6a761c89b2e6e12a",
+      "bytes": 9277,
+      "modified_at": "2026-12-21T12:20:28+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E03",
+      "label": "dialogue23-reader-correlation.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "dialogue23-reader-correlation.md",
+      "sha256": "bcd833824c56912f9737ada2b20c5b63c217191e6856f3c9d286d3dadbbe2f06",
+      "bytes": 2342,
+      "modified_at": "2026-12-21T12:42:55+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E04",
+      "label": "dialogue23-semantic-grounding-diagnostic.json",
+      "kind": "offline_diagnostic",
+      "original_name": "dialogue23-semantic-grounding-diagnostic.json",
+      "sha256": "e26153d1096e976ec53e28df1926381d5ddc951c74bf26fcf793c311c72c46b8",
+      "bytes": 1999,
+      "modified_at": "2026-12-21T12:29:02+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E05",
+      "label": "dialogue23-validation-report.md",
+      "kind": "local_experiment_report",
+      "original_name": "dialogue23-validation-report.md",
+      "sha256": "7e65f6dd300f23105c6bae7c9b14ff208a2bfd77613d3506e3c6a4ede016c5ae",
+      "bytes": 6468,
+      "modified_at": "2026-12-21T12:32:17+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E06",
+      "label": "dialogue24-grounding-controls.json",
+      "kind": "offline_diagnostic",
+      "original_name": "dialogue24-grounding-controls.json",
+      "sha256": "ac9f0208e1eb72e1d55c4816f81ef4a8d26578bacbaecccc676169861db95d2e",
+      "bytes": 2297,
+      "modified_at": "2026-12-21T12:41:35+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E07",
+      "label": "dialogue25-grounding-controls.json",
+      "kind": "offline_diagnostic",
+      "original_name": "dialogue25-grounding-controls.json",
+      "sha256": "114421cbdb4fd9bccbff63ba610808f0b751bba181d14aa698ce1af6d38b227c",
+      "bytes": 2020,
+      "modified_at": "2026-12-21T13:42:51+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E08",
+      "label": "dialogue25-grounding-diagnostic.json",
+      "kind": "offline_diagnostic",
+      "original_name": "dialogue25-grounding-diagnostic.json",
+      "sha256": "3b49eab1a7feafd7258dcb2e85213dea4176085d05aaede93fc43b1f5389629e",
+      "bytes": 3819,
+      "modified_at": "2026-12-21T13:47:01+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E09",
+      "label": "dialogue26-stabilization-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "dialogue26-stabilization-report.json",
+      "sha256": "70d6e03a34267bd647f05fa533ddc9b23bc2c57eff83921a20e2ef93c1070a5e",
+      "bytes": 21879,
+      "modified_at": "2026-12-21T13:50:09+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E10",
+      "label": "judged-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "judged-report.json",
+      "sha256": "39657530ac4eda0fbb00d7e56dc8fa061c6d00950b1753d0ce40258b0676bb6a",
+      "bytes": 4279,
+      "modified_at": "2026-12-21T15:00:48+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E11",
+      "label": "dialogue28-manual-proof.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "dialogue28-manual-proof.json",
+      "sha256": "44f2ecf9e5ac1aaaaccd3a013d4bf62373cf6049294bab651e21e00ce6e7109e",
+      "bytes": 305,
+      "modified_at": "2026-12-21T14:10:48+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E12",
+      "label": "phase-live-checkpoint.md",
+      "kind": "local_checkpoint",
+      "original_name": "phase-live-checkpoint.md",
+      "sha256": "721ab550344d724b1ef820f046772537a837d22f41dbfc561996cb67c0abac01",
+      "bytes": 17188,
+      "modified_at": "2026-12-21T14:13:44+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E13",
+      "label": "Reader initial report offline",
+      "kind": "local_experiment_report",
+      "original_name": "report.json",
+      "sha256": "82c8c8b42af20e1ff7690bff5a31d7e9db24400693b7b0583e8563a83db6c55d",
+      "bytes": 2636,
+      "modified_at": "2026-12-21T11:30:34+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E14",
+      "label": "stabilization-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "stabilization-report.json",
+      "sha256": "01890043737e9d1072e5c1e38e1953a5ddd73d1f19635f47187f5774d1164cbb",
+      "bytes": 3614,
+      "modified_at": "2026-12-21T14:12:39+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E15",
+      "label": "targeted-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "targeted-report.json",
+      "sha256": "8dd28cc45a41683329bc4644dab24fc56b3e6119380db9650a4386b8357cf831",
+      "bytes": 2049,
+      "modified_at": "2026-12-21T11:57:55+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E16",
+      "label": "Reader initial report 50-case inventory",
+      "kind": "local_experiment_report",
+      "original_name": "report.json",
+      "sha256": "9959ced6e1bc45b494a0e2529b18524e731570369f746dc4326036cb73cd74df",
+      "bytes": 11224,
+      "modified_at": "2026-12-21T11:33:07+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E17",
+      "label": "validation-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "validation-report.json",
+      "sha256": "bca78ae052dc750f0e994c09846d76b446790d0501376caee4330efaf92f9874",
+      "bytes": 4512,
+      "modified_at": "2026-12-21T12:31:53+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E18",
+      "label": "quota-pause-report.json",
+      "kind": "local_experiment_report",
+      "original_name": "quota-pause-report.json",
+      "sha256": "109db99d2a2cd57fa7f1f104df63fa53e04b9097ed58f32715b7b9dc0a78675f",
+      "bytes": 5310,
+      "modified_at": "2026-12-21T12:48:21+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E19",
+      "label": "acceptance-v1.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "acceptance-v1.md",
+      "sha256": "98f1bc28fe5aaa3ea2f3be655dca06ec373b7fa38c308c437a7d80c4b63e48fc",
+      "bytes": 2379,
+      "modified_at": "2026-12-21T14:26:34+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E20",
+      "label": "neon-handoff.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "neon-handoff.md",
+      "sha256": "acb01be0a6a511267aca3457196b391790b104edd57a2ef513655f44f0768635",
+      "bytes": 11678,
+      "modified_at": "2026-12-21T15:34:11+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E21",
+      "label": "proof.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "proof.json",
+      "sha256": "0a0557f048f122e35a7d1284ae6998a23993798e3d5a1079103412527cfcaed4",
+      "bytes": 153,
+      "modified_at": "2026-12-21T15:58:52+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E22",
+      "label": "rc1-evidence-hydration-recovery.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "rc1-evidence-hydration-recovery.json",
+      "sha256": "563314f63b2395f3798047e2fc8b42e2e9b0afae8e54d2926dba0321b81f0490",
+      "bytes": 2282,
+      "modified_at": "2026-12-21T15:30:34+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E23",
+      "label": "rc1-evidence.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "rc1-evidence.json",
+      "sha256": "4f23a67cf294f6bc742025ec982589e634ecc9829d5319fe7acc1ad31635c04f",
+      "bytes": 2282,
+      "modified_at": "2026-12-21T15:28:14+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E24",
+      "label": "Reader prototype checkpoint",
+      "kind": "local_checkpoint",
+      "original_name": "checkpoint.md",
+      "sha256": "174ceb72f66e684ad91781ed0f695dc107777eff871aa65a80bb21f661b3d7fc",
+      "bytes": 10277,
+      "modified_at": "2026-12-21T18:12:07+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E25",
+      "label": "Manual stabilization checkpoint",
+      "kind": "local_checkpoint",
+      "original_name": "checkpoint.md",
+      "sha256": "0dfbd8a90f56db296fc015855b7358fcff57e1ec243c3026f9a1f788a0f4d6aa",
+      "bytes": 4239,
+      "modified_at": "2026-12-21T18:45:24+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E26",
+      "label": "rc2-offline-grounding-controls-v2.json",
+      "kind": "offline_diagnostic",
+      "original_name": "rc2-offline-grounding-controls-v2.json",
+      "sha256": "6f30ad0ce35a973c84eb28dccaca75bf90c45ca5d117f34b652afe1b4ece9def",
+      "bytes": 3229,
+      "modified_at": "2026-12-21T16:19:10+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E27",
+      "label": "rc2-offline-grounding-controls.json",
+      "kind": "offline_diagnostic",
+      "original_name": "rc2-offline-grounding-controls.json",
+      "sha256": "b72d37a2efef10ec8dc83d9520007d994aba22c83d56ea5388bfc613dc029e7c",
+      "bytes": 2687,
+      "modified_at": "2026-12-21T16:18:38+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E28",
+      "label": "Agentic RAG checkpoint",
+      "kind": "local_checkpoint",
+      "original_name": "checkpoint.md",
+      "sha256": "e1240ebf9e08c601a6c920d3f293637d613f9bb16b1c3d1c62746bfb3135036f",
+      "bytes": 18382,
+      "modified_at": "2026-12-22T00:54:56+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E29",
+      "label": "targeted-plan.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "targeted-plan.json",
+      "sha256": "b0fe034bed4c5d037433d49a733d42b2219d831a07c36a69e68c9fd77fedcbc3",
+      "bytes": 1815,
+      "modified_at": "2026-12-21T15:16:31+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E30",
+      "label": "targeted-plan.json",
+      "kind": "local_supporting_evidence",
+      "original_name": "targeted-plan.json",
+      "sha256": "6baa7f3e3863ad2591ba4d384fc66a06f84c6f856a5afd620d2e748f97464b62",
+      "bytes": 1913,
+      "modified_at": "2026-12-21T15:12:49+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E31",
+      "label": "AGENTS.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "AGENTS.md",
+      "sha256": "a88ee6ff03e0224bf7fbd2c8047bddea8500b0f4bc8cd367bf7ba2378308cc75",
+      "bytes": 1028,
+      "modified_at": "2026-12-20T05:45:33+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E32",
+      "label": "README.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "README.md",
+      "sha256": "60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f",
+      "bytes": 1450,
+      "modified_at": "2026-12-20T05:45:33+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E33",
+      "label": "AGENTS.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "AGENTS.md",
+      "sha256": "a88ee6ff03e0224bf7fbd2c8047bddea8500b0f4bc8cd367bf7ba2378308cc75",
+      "bytes": 1028,
+      "modified_at": "2026-12-20T05:45:33+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E34",
+      "label": "README.md",
+      "kind": "local_supporting_evidence",
+      "original_name": "README.md",
+      "sha256": "60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f",
+      "bytes": 1450,
+      "modified_at": "2026-12-20T05:45:33+07:00",
+      "publication": "summary_and_hash_only"
+    },
+    {
+      "id": "E35",
+      "label": "chat-ai-evaluation.md",
+      "kind": "public_product_document",
+      "original_name": "chat-ai-evaluation.md",
+      "sha256": "abcf992cb30537604aefd65b9bee7c6993e62f7af16eac5bc90010e80444a306",
+      "bytes": 31844,
+      "modified_at": "2026-12-21T23:28:13+07:00",
+      "publication": "summary_and_hash_only",
+      "url": "https://github.com/ChuTungDuongg/Lexora-notebook/blob/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb/docs/chat-ai-evaluation.md"
+    },
+    {
+      "id": "E36",
+      "label": "chat-resume.md",
+      "kind": "public_product_document",
+      "original_name": "chat-resume.md",
+      "sha256": "9a0b00caba05efc10d1ca537fef104330f08f5d209633588a53ba56435867c5c",
+      "bytes": 15563,
+      "modified_at": "2026-12-21T23:28:13+07:00",
+      "publication": "summary_and_hash_only",
+      "url": "https://github.com/ChuTungDuongg/Lexora-notebook/blob/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb/docs/chat-resume.md"
+    },
+    {
+      "id": "E37",
+      "label": "reader-evaluation-report.md",
+      "kind": "public_product_document",
+      "original_name": "reader-evaluation-report.md",
+      "sha256": "d0aeeaa1bd3fe4323da7fe38d2bb00bd33b92b75332f09026d7863222b22dc21",
+      "bytes": 4566,
+      "modified_at": "2026-12-21T23:28:13+07:00",
+      "publication": "summary_and_hash_only",
+      "url": "https://github.com/ChuTungDuongg/Lexora-notebook/blob/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb/docs/reader-evaluation-report.md"
+    },
+    {
+      "id": "E38",
+      "label": "reader-evaluation.md",
+      "kind": "public_product_document",
+      "original_name": "reader-evaluation.md",
+      "sha256": "e4a7cdf32954d17ef3503d8aae3c9a0706a199ef153a7d9f4097e14be7cede68",
+      "bytes": 11540,
+      "modified_at": "2026-12-21T23:28:13+07:00",
+      "publication": "summary_and_hash_only",
+      "url": "https://github.com/ChuTungDuongg/Lexora-notebook/blob/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb/docs/reader-evaluation.md"
+    },
+    {
+      "id": "E39",
+      "label": "reader-human-evaluation.md",
+      "kind": "public_product_document",
+      "original_name": "reader-human-evaluation.md",
+      "sha256": "ff913bde137c13287de391827e6908d9f582fd4c661a5f8072515318917c54f7",
+      "bytes": 2609,
+      "modified_at": "2026-12-21T23:28:13+07:00",
+      "publication": "summary_and_hash_only",
+      "url": "https://github.com/ChuTungDuongg/Lexora-notebook/blob/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb/docs/reader-human-evaluation.md"
+    }
+  ],
+  "references": [
+    {
+      "title": "Building effective agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
+    },
+    {
+      "title": "RAG evaluators",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators?view=foundry-classic"
+    },
+    {
+      "title": "Redis EXPIRE",
+      "url": "https://redis.io/docs/latest/commands/expire/"
+    },
+    {
+      "title": "Apache Kafka Introduction",
+      "url": "https://kafka.apache.org/intro/"
+    },
+    {
+      "title": "PostgreSQL 17 SELECT",
+      "url": "https://www.postgresql.org/docs/17/sql-select.html"
+    }
+  ]
+}

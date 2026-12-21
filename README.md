@@ -4,11 +4,26 @@ Nhật ký nghiên cứu và phát triển **Lexora**, ứng dụng giúp ngư�
 
 **[Source code sản phẩm Lexora →](https://github.com/ChuTungDuongg/Lexora-notebook)**
 
-**[Bộ tài liệu mới nhất · 21/12/2026 →](2026-12-21/README.md)**
+**[Nhật ký mới nhất · 22/12/2026 →](2026-12-22/README.md)**
+
+**[Bộ proposal, pitch và sprint · snapshot 21/12/2026 →](2026-12-21/README.md)**
 
 **[Pitch 10 phút · HTML](2026-12-21/pitch/Lexora-Pitch-10-Minutes.html)** · **[Proposal PDF](2026-12-21/proposal/Lexora-VSF-Engineering-Report.pdf)** · **[Lịch sprint](2026-12-21/sprints/Lexora-Dev-Sprints.pdf)**
 
-Repo này lưu câu hỏi nghiên cứu, quyết định, tài liệu và bằng chứng theo ngày. Code chạy sản phẩm nằm ở repo **Lexora-notebook** phía trên. Bộ tài liệu mới nhất đối chiếu [main `503a129`](https://github.com/ChuTungDuongg/Lexora-notebook/tree/503a129cd4a7b48f7e7733653a55416d36d1e5f535b8bc2fa547a5ea65dd6d32) ngày 20/12/2026. Các cập nhật tài liệu sang ngày 21/12 không đồng nghĩa có thêm tính năng trong code.
+Repo này lưu câu hỏi nghiên cứu, quyết định, tài liệu và bằng chứng theo ngày. Code chạy sản phẩm nằm ở repo **Lexora-notebook** phía trên. Nhật ký 22/12 đối chiếu [main `1b6c8cdd`](https://github.com/ChuTungDuongg/Lexora-notebook/tree/1b6c8cdd8994ba424e209c8a37787ae55587028c07ffa9e445e86ea068f050cb), bản merge tối 21/12, với nhánh Agentic RAG local chưa push và chưa merge. Bộ proposal, pitch và sprint ngày 21/12 vẫn giữ nguyên mốc `503a129` của chính bộ tài liệu đó.
+
+## Nghiên cứu mới nhất
+
+**[Từ một AI trả lời đúng đến một trợ lý thực sự hữu ích cho người dùng](2026-12-22/README.md)** nhìn lại khoảng cách giữa điểm evaluation và hành trình học thực tế. Nhật ký đi từ yêu cầu dạy lại, sơ đồ, quiz và kế hoạch 10 phút đến cách phân chia quyền quyết định giữa mô hình và backend.
+
+Case Market Days cho thấy truy xuất đúng chưa đảm bảo câu cuối đủ ý. Bản thử mới trả lại được so sánh doanh thu nhưng vẫn thiếu một phần giải thích. Hỏi lại tương tác đã có Luna thật, còn lỗi khôi phục và tiếp tục công việc. Các kết quả live, offline và phần chưa đạt được tách trong [phụ lục bằng chứng](2026-12-22/evidence/experiment-summary.md). Bài cũng ghi lại thiếu sót trong cách làm việc với AI Coding Agent và trách nhiệm tự đọc, kiểm chứng thay đổi.
+
+| Đọc trong | Tài liệu ngày 22/12 |
+|---|---|
+| 3–5 phút | [Nhật ký chính và câu hỏi cho mentor](2026-12-22/README.md) |
+| Theo chủ đề | [Evaluation và trải nghiệm](2026-12-22/research/evaluation-and-user-experience.md), [Agentic RAG và autonomy](2026-12-22/research/agentic-rag-and-autonomy.md) |
+| Đọc sâu | [Kiểm chứng bảng và cách làm engineering](2026-12-22/research/ai-agent-engineering-lessons.md), [quyết định hạ tầng](2026-12-22/research/infrastructure-decisions.md) |
+| Đối chiếu | [Số liệu, phiên bản và giới hạn](2026-12-22/evidence/experiment-summary.md), [danh mục nguồn](2026-12-22/evidence/source-index.json) |
 
 ![Lexora Web đặt PDF gốc, bản dịch và phần hỏi đáp cạnh nhau](2026-12-21/demo/lexora-web-reader-bilingual.jpg)
 
@@ -18,7 +33,7 @@ Repo này lưu câu hỏi nghiên cứu, quyết định, tài liệu và bằng
 
 |Thời gian đọc|Nội dung|Điều có thể kiểm tra|
 |---|---|---|
-|1 phút|README này và [trạng thái hiện tại](2026-12-21/research/main-state.md)|Dự án làm gì, phần nào có mã và phần nào còn giới hạn.|
+|1 phút|[Nhật ký 22/12](2026-12-22/README.md) và [mốc GitHub, local](2026-12-22/evidence/experiment-summary.md)|Điều đã học, phần đã merge và phần mới thử local.|
 |10 phút|[Pitch HTML](2026-12-21/pitch/Lexora-Pitch-10-Minutes.html) và [lời thuyết trình](2026-12-21/pitch/Lexora-Pitch-Speaker-Notes.md)|Ví dụ cụ thể, tính năng, so sánh sản phẩm, kiến trúc, SOLID, mẫu thiết kế và cách làm việc.|
 |Đọc sâu|[Proposal 188 trang](2026-12-21/proposal/Lexora-VSF-Engineering-Report.pdf)|Phân rã sản phẩm, trạng thái code, thiết kế, chất lượng, rủi ro và lộ trình.|
 |Xem toàn cảnh|[Mindmap PDF](2026-12-21/mindmap/Lexora-Mindmap.pdf), [XMind](2026-12-21/mindmap/Lexora-Top-Down.xmind), [bản chữ](2026-12-21/mindmap/ban-do.md)|63 nhánh, 30 ví dụ bậc thang và chú giải cách đọc.|
@@ -35,7 +50,7 @@ Ví dụ một PDF tiếng Anh ghi doanh thu tháng 4 là 1.500 USD nhưng chưa
 |Đọc PDF song ngữ|PDF gốc, bản dịch và trợ lý trong Reader, có phạm vi cả tài liệu, trang hoặc đoạn chọn.|Ảnh demo dùng nội dung đã lưu. PDF phức tạp cần kiểm riêng.|
 |Hỏi đáp theo tài liệu|Tìm đoạn bằng PostgreSQL toàn văn, dẫn nguồn, luồng sự kiện và mở lại hội thoại.|Chưa có bằng chứng chất lượng đại diện cho mọi ngành. Chưa dùng embedding hoặc pgvector trong đường chạy hiện tại.|
 |Học từ tài liệu|Khối bài tập tương tác, đáp án, giải thích và nguồn.|Chất lượng nội dung AI phải chấm riêng với việc giao diện hoạt động.|
-|Desktop Windows|Dịch cục bộ bằng VinAI, hiệu đính, xuất PDF và sao lưu.|Phạm vi Desktop và Web có khác nhau. Hiệu đính trực tiếp trên Web thuộc P1.|
+|Desktop và hiệu đính|Desktop dịch cục bộ bằng VinAI, hiệu đính, xuất PDF và sao lưu. Bản main tối 21/12 đã tích hợp thêm hiệu đính và xuất trong Reader Web.|Bộ proposal ngày 21/12 giữ mô tả theo mốc cũ. Cần đọc cùng commit và cờ cấu hình của bản chạy.|
 |Quyền và tài khoản|Người dùng, admin hệ thống và nhân viên có quyền theo phạm vi.|Có màn hình không đồng nghĩa tất cả quy trình vận hành đã hoàn chỉnh.|
 |Mô hình và chi phí|Ánh xạ ba nhãn mô hình, hạn mức token, giữ tạm và chốt sử dụng, xử lý gửi lặp.|Thanh toán thuê bao định kỳ chưa hoàn chỉnh. Tên gói và giá trong proposal là đề xuất.|
 |Công cụ, MCP và nhiều tác nhân|Có bản giới hạn và cờ cấu hình.|MCP hiện có metadata như tiêu đề, DOI. Không đảm bảo toàn văn. Công cụ chỉ chạy tác vụ định trước có xác nhận.|
@@ -78,7 +93,9 @@ Notion tổ chức trang và công việc, đồng thời có AI dịch và tìm
 
 Đọc [bảng so sánh có nguồn chính thức](2026-12-21/research/competitive-comparison.md) với **Notion, NotebookLM, DeepL và ChatPDF**. Bảng phân biệt khả năng được mô tả, phần đã có của Lexora và kế hoạch đối chứng P0 đến P3. Proposal trình bày tại trang 19–20, mindmap tại nhánh **F02**, pitch tại slide **6** và phụ lục **E**.
 
-## Đã kiểm thử đến đâu?
+## Bằng chứng của bộ tài liệu ngày 21/12
+
+Các mốc dưới đây thuộc snapshot đã lưu. Đọc [đối chiếu ngày 22/12](2026-12-22/evidence/experiment-summary.md) để xem các vòng Reader, kết quả DEV giữa vòng và nhánh local. Các số liệu không được cộng hoặc dùng thay cho nhau.
 
 |Bằng chứng|Kết quả ghi nhận|Cách hiểu|
 |---|---|---|
@@ -87,7 +104,7 @@ Notion tổ chức trang và công việc, đồng thời có AI dịch và tìm
 |[Kiểm bộ PDF](2026-12-21/evidence/pdfs-validation.json)|188 trang proposal, 65 trang mindmap, 12 trang sprint và 15 ô đánh dấu.|Không có lỗi vùng chữ, liên kết nội bộ hoặc cảnh báo biên dịch trong lần kiểm. Cả ba PDF dùng pdfLaTeX.|
 |[Kiểm pitch](2026-12-21/evidence/pitch-validation.json)|16 slide chính, 600 giây và 5 phụ lục, chạy ngoại tuyến.|Đã kiểm điều hướng, ghi chú, sửa chữ, xuất HTML và tỷ lệ 16:9 ở nhiều kích thước.|
 
-Quy trình AI hiện vẫn ghi **DEV_FAIL** và **HELDOUT_LOCKED**, tức chưa vượt đủ điều kiện và bộ kiểm tra cuối độc lập chưa được mở. Còn ca thiếu căn cứ chưa đạt và ca cần duyệt. Vì vậy repo không đánh dấu P0 hoàn tất hoặc suy ra mức độ hoàn thành từ số dòng code.
+Báo cáo DEV v6 của ứng viên đã chấm đủ vẫn giữ **DEV_FAIL** và **HELDOUT_LOCKED**. Ứng viên sau mới chấm 120/300 ca với 112 ca đạt đầy đủ, nên chưa có điểm toàn bộ mới. Các hồ sơ Reader có kết quả riêng và human evaluation còn chờ. Repo không đánh dấu P0 hoàn tất hoặc suy ra mức độ hoàn thành từ số dòng code.
 
 ## Thiết kế phần mềm được phân tích thế nào?
 
@@ -116,7 +133,8 @@ Mỗi ngày tạo thư mục **`YYYY-MM-DD/` ngay tại root**, dùng [mẫu nh�
 |---|---|---|
 |[18/12/2026](2026-12-18/README.md)|Các PDF, XMind và gói SongNgu ban đầu do chủ dự án cung cấp.|Tài liệu đầu vào, giữ nguyên để đối chiếu lịch sử.|
 |[20/12/2026](2026-12-20/README.md)|Snapshot hồ sơ đồng bộ main và kết quả kiểm kỹ thuật.|Bản lưu trước bổ sung so sánh. Đọc bản 21/12 để dùng tài liệu mới nhất.|
-|[21/12/2026](2026-12-21/README.md)|Pitch viết lại, so sánh sản phẩm, PDF và mindmap đồng bộ, ảnh demo và bằng chứng.|Bộ tài liệu mới nhất trong repo.|
+|[21/12/2026](2026-12-21/README.md)|Pitch viết lại, so sánh sản phẩm, PDF và mindmap đồng bộ, ảnh demo và bằng chứng.|Snapshot tài liệu giữ nguyên.|
+|[22/12/2026](2026-12-22/README.md)|Bài học evaluation, trải nghiệm, Agentic RAG, dữ liệu bảng, hạ tầng và cách làm với coding agent.|Nhật ký mới nhất. Phân biệt main đã merge và commit local chưa push.|
 
 Ngày của tài liệu đầu vào và snapshot được ghi theo bản đã nhận hoặc bàn giao. Việc nhập chúng vào repo mới không có nghĩa repo đã được duy trì hằng ngày từ trước. Những ngày tiếp theo sẽ ghi tiến độ thực tế thay vì tạo sẵn kết quả.
 
@@ -126,7 +144,12 @@ lexora-research-journal/
 ├── JOURNAL-TEMPLATE.md
 ├── 2026-12-18/               # Tài liệu SongNgu ban đầu
 ├── 2026-12-20/               # Snapshot trước bổ sung so sánh
-└── 2026-12-21/               # Bộ mới nhất
+├── 2026-12-22/               # Nhật ký nghiên cứu mới nhất
+│   ├── README.md            # Bài đọc ngắn cho mentor
+│   ├── research/            # Phân tích chuyên sâu và sơ đồ Mermaid
+│   ├── evidence/            # Kết quả, nguồn và giới hạn đã biên tập
+│   └── MANIFEST-SHA256.json
+└── 2026-12-21/               # Snapshot bộ tài liệu trình bày
     ├── README.md            # Nhật ký và mục lục ngày
     ├── proposal/            # Hồ sơ PDF
     ├── mindmap/             # PDF, XMind, OPML và cây dữ liệu
@@ -144,5 +167,6 @@ lexora-research-journal/
 - [Bộ nguồn hồ sơ](2026-12-21/sources/Lexora-VSF-Complete-Portfolio.zip) chứa nguồn TeX, cây sơ đồ, các chương Markdown, công cụ dựng và bằng chứng. Dựng bằng **pdfLaTeX**, theo README trong gói.
 - [Bộ nguồn pitch](2026-12-21/pitch/Lexora-Pitch-Source.zip) chứa nội dung, CSS, JavaScript, ảnh và phông. HTML bàn giao chạy độc lập.
 - [SHA-256 của bộ ngày 21/12](2026-12-21/MANIFEST-SHA256.json) dùng để đối chiếu các tệp đã lưu.
+- [SHA-256 của nhật ký ngày 22/12](2026-12-22/MANIFEST-SHA256.json) đối chiếu bài viết và bằng chứng mới. Các snapshot ngày trước giữ nguyên.
 
 Người phụ trách **[ChuTungDuongg](https://github.com/ChuTungDuongg)**. Nguồn triển khai chính **[Lexora-notebook](https://github.com/ChuTungDuongg/Lexora-notebook)**. Kết quả và giới hạn trong repo luôn cần đọc cùng phiên bản mã được ghi nhận.

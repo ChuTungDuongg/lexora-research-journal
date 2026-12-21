@@ -1,0 +1,11 @@
+{
+  "evidence/document-validation.json": "b733252dfbec5b88dd68a6d670c259b388a54e025e5d3bfd2f8f80579b1105d6",
+  "evidence/experiment-summary.md": "05b1ce58fb78e93b0574b7c9a60ecf6ce60bf62afab9a05edd81961adacfdfd8",
+  "evidence/reader-report-observations.json": "66ebbd1f7b3af2ba1c67fb162d7c04e40d49ab7cb40c8183f30b1db1b769ef0a",
+  "evidence/source-index.json": "91d6147a27636c85edfb532546c7efa2de19d108b926ac9daa34d4166b289fb3",
+  "README.md": "e1115a4433460625e89831e8b2ab2bee901d3d88bdd078e9f428431e4f6be124",
+  "research/agentic-rag-and-autonomy.md": "13e48b69e1b53bd1b147cbe53591fa133f1b0fdb5efe40593a1819a74adc240d",
+  "research/ai-agent-engineering-lessons.md": "ef83a8c23a542c9046744af332df2a621c4379c19164047a6e689dd7002c85f2",
+  "research/evaluation-and-user-experience.md": "898d303d028ea957d7370c63621bc29b3d32fcaca494f822bfceea8f8b03c9ac",
+  "research/infrastructure-decisions.md": "41c76c436a2983dcd9e3ddcb3e32404569443b424ff4563cdcc8239d0092894e"
+}
